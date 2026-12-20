@@ -1,0 +1,6927 @@
+# G4 中文名（model paper section 39）。status: candidate；translator: agent draft (claude-opus-5-5, 2026-12-16 初稿，2026-12-18 规范化)；未经人工或专家审核。
+# 每行“英文<TAB>中文”。查找顺序：星 ID（math:decl/…、math:dir/…）→ 完整 Lean 名 → 整句英文名 → 由声明名拆出的英文词拼接（任一词缺失则保留英文）。
+# “## words” 之前是整句；之后是拼接用的单词，同一个词在两节中可以不同（目录 Complex 是“复分析”，名称中的 Complex 是“复形”）。
+# 单词没有中文时表示拼接时省略该词（如 Is）。拼接时多词条目优先（最长匹配，如 Nat Trans→自然变换），中文与拉丁字母、数字相接处加空格。
+# 用语：At→在一点，Within At→在集合内一点，Equiv→同构（类型间的 Equiv 本身仍为等价），Embedding→嵌入，ContDiff→Cⁿ，Heyting→海廷；名称中不用 $…$，用 ℝ ℂ ℤ ℚ 等 Unicode 记号。
+Algebra	代数
+Category	范畴
+Grp	群范畴
+Module Cat	模范畴
+Direct Sum	直和
+Field	域
+GCDMonoid	最大公因子幺半群
+Group	群
+Action	作用
+Hom	同态
+Subgroup	子群
+Submonoid	子幺半群
+Group With Zero	含零群
+Homology	同调
+Embedding	单射嵌入
+Short Complex	短复形
+Lie	李
+Module	模
+Submodule	子模
+Order	序
+Monoid	幺半群
+Unbundled	非捆绑结构
+Polynomial	多项式
+Ring	环
+Star	星
+Algebraic Geometry	代数几何
+Elliptic Curve	椭圆曲线
+Morphisms	态射
+Algebraic Topology	代数拓扑
+Model Category	模型范畴
+Simplicial Set	单纯集
+Anodyne Extensions	无挠扩张
+Analysis	分析学
+Analytic	解析
+Box Integral	盒积分
+CStar Algebra	C*-代数
+Continuous Functional Calculus	连续函数演算
+Calculus	微积分
+FDeriv	Fréchet 导数
+Complex	复分析
+Convex	凸性
+Distribution	分布
+Fourier	傅里叶分析
+Inner Product Space	内积空间
+Projection	投影
+Normed	赋范
+Operator	算子
+Special Functions	特殊函数
+Basic	基础
+Batteries	Batteries 工具库
+Category Theory	范畴论
+Abelian	阿贝尔
+Adjunction	伴随
+Bicategory	双范畴
+Functor	函子
+Modification	修饰
+Natural Transformation	自然变换
+Effective Epi	有效满态射
+Fibered Category	纤维范畴
+Galois	伽罗瓦
+Limits	极限
+Preserves	保持
+Shapes	形状
+Pullback	拉回
+Localization	局部化
+Monad	单子
+Monoidal	幺半范畴
+Morphism Property	态射性质
+Object Property	对象性质
+Preadditive	预加性
+Presentable	可表现
+Shift	平移
+Sites	景
+Hypercover	超覆盖
+Sieves	筛
+Triangulated	三角范畴
+Combinatorics	组合学
+Additive	加性组合
+Enumerative	计数组合
+Matroid	拟阵
+Quiver	箭图
+Set Family	集族
+Simple Graph	简单图
+Computability	可计算性
+Turing Machine	图灵机
+Control	控制结构
+Data	数据结构
+Nat	自然数
+Dynamics	动力系统
+Field Theory	域论
+Geometry	几何学
+Cone	锥
+Euclidean	欧氏几何
+Sphere	球面
+Manifold	流形
+Is Manifold	流形结构
+Vector Bundle	向量丛
+Group Theory	群论
+Free Group	自由群
+Group Action	群作用
+Group Extension	群扩张
+Perm	置换
+Init	Lean 核心与标准库
+Linear Algebra	线性代数
+Affine Space	仿射空间
+Bilinear Form	双线性型
+Dimension	维数
+Dual	对偶
+Matrix	矩阵
+Quadratic Form	二次型
+Root System	根系
+Logic	逻辑
+Measure Theory	测度论
+Covering	覆盖
+Function	函数
+Integral	积分
+Interval Integral	区间积分
+Measurable Space	可测空间
+Measure	测度
+Typeclasses	类型类
+Outer Measure	外测度
+Model Theory	模型论
+Number Theory	数论
+Modular Forms	模形式
+Number Field	数域
+Defs	定义
+Filter	滤子
+Heyting	海廷代数
+Succ Pred	后继与前驱
+Probability	概率论
+Distributions	概率分布
+Kernel	核
+Representation Theory	表示论
+Ring Theory	环论
+Coalgebra	余代数
+Extension	扩张
+Graded Algebra	分次代数
+Ideal	理想
+Valuation	赋值
+Set Theory	集合论
+Cardinal	基数
+Ordinal	序数
+Std	Std 标准库
+Topology	拓扑学
+Compactness	紧性
+Connected	连通性
+Continuous Map	连续映射
+EMetric Space	扩展度量空间
+Fiber Bundle	纤维丛
+Homotopy	同伦
+Metric Space	度量空间
+Pseudo	伪度量
+Separation	分离公理
+Sets	集合
+Uniform Space	一致空间
+Dirichlet's approximation theorem	狄利克雷逼近定理
+Commandino's theorem	科曼迪诺定理
+Ceva's theorem	塞瓦定理
+Akra–Bazzi theorem	Akra–Bazzi 定理
+Open mapping theorem (complex analysis)	开映射定理（复分析）
+Von Staudt–Clausen theorem	冯·施陶特–克劳森定理
+Lebesgue's density theorem	勒贝格密度定理
+Besicovitch covering theorem	贝西科维奇覆盖定理
+Tietze extension theorem	蒂策扩张定理
+Uncountability of the continuum	连续统不可数
+König's theorem (set theory)	柯尼希定理（集合论）
+Mitchell's embedding theorem	米切尔嵌入定理
+Beck's monadicity theorem	贝克单子性定理
+Schur's lemma	舒尔引理
+Bourbaki–Witt theorem	布尔巴基–维特定理
+Lucas's theorem	卢卡斯定理
+Hadamard three-lines theorem	阿达马三线定理
+Borel–Carathéodory theorem	博雷尔–卡拉泰奥多里定理
+De Moivre's theorem	棣莫弗定理
+Morera's theorem	莫雷拉定理
+Abel's theorem	阿贝尔定理
+Jordan–Hölder theorem	若尔当–赫尔德定理
+Helly's theorem	黑利定理
+Radon's theorem	拉东定理
+Boolean prime ideal theorem	布尔素理想定理
+Tangent-secant theorem	切割线定理
+Thales's theorem	泰勒斯定理
+British flag theorem	英国国旗定理
+Apollonius's theorem	阿波罗尼奥斯定理
+Geometric mean theorem	射影定理
+Pythagorean theorem	勾股定理
+Stewart's theorem	斯图尔特定理
+Exterior angle theorem	外角定理
+Ptolemy's theorem	托勒密定理
+Intersecting chords theorem	相交弦定理
+Intersecting secants theorem	割线定理
+CPCTC	全等三角形对应部分相等
+Primitive element theorem	本原元定理
+Erdős–Ko–Rado theorem	埃尔德什–柯–拉多定理
+Multinomial theorem	多项式定理
+Łoś' theorem	沃什定理
+Cauchy–Hadamard theorem	柯西–阿达马定理
+Cantor–Bernstein–Schroeder theorem	康托尔–伯恩斯坦–施罗德定理
+Cantor's theorem	康托尔定理
+Euler's theorem on homogeneous functions	齐次函数的欧拉定理
+Hindman's theorem	欣德曼定理
+Going-up and going-down theorems	上升与下降定理
+Krull's principal ideal theorem	克鲁尔主理想定理
+Beatty's theorem	贝亚蒂定理
+Cantor's intersection theorem	康托尔交集定理
+Fermat's theorem (stationary points)	费马定理（驻点）
+Wedderburn–Artin theorem	韦德伯恩–阿廷定理
+Myhill–Nerode theorem	迈希尔–尼罗德定理
+Birkhoff's representation theorem	伯克霍夫表示定理
+Lie's theorem	李定理
+Hellinger&ndash;Toeplitz theorem	黑林格–特普利茨定理
+Closed graph theorem	闭图像定理
+Rank–nullity theorem	秩–零化度定理
+Rademacher's theorem	拉德马赫定理
+Sylvester's determinant theorem	西尔维斯特行列式定理
+Binomial inverse theorem	二项逆定理
+Schroeder–Bernstein theorem for measurable spaces	可测空间的施罗德–伯恩斯坦定理
+Carathéodory's extension theorem	卡拉泰奥多里延拓定理
+Poincaré recurrence theorem	庞加莱回复定理
+Radon–Nikodym theorem	拉东–尼科迪姆定理
+Steinhaus theorem	施坦豪斯定理
+Lebesgue's decomposition theorem	勒贝格分解定理
+Carathéodory's theorem (measure theory)	卡拉泰奥多里定理（测度论）
+Lévy continuity theorem	莱维连续性定理
+Hahn decomposition theorem	哈恩分解定理
+Continuous mapping theorem	连续映射定理
+Slutsky's theorem	斯卢茨基定理
+Minkowski's theorem	闵可夫斯基定理
+Monotone convergence theorem	单调收敛定理
+Vitali convergence theorem	维塔利收敛定理
+Egorov's theorem	叶戈罗夫定理
+Dini's theorem	迪尼定理
+Vieta's formulas	韦达定理
+Schwartz–Zippel theorem	施瓦茨–齐佩尔定理
+Euler's theorem	欧拉定理
+Euler's partition theorem	欧拉分拆定理
+Glaisher's theorem	格莱舍定理
+Kleene's recursion theorem	克莱尼递归定理
+Smn theorem	s-m-n 定理
+Bertrand's postulate	伯特兰公设
+Euclid's theorem	欧几里得定理
+Bézout's identity	裴蜀等式
+Dirichlet's theorem on arithmetic progressions	狄利克雷算术级数定理
+Zeckendorf's theorem	齐肯多夫定理
+Gelfand–Mazur theorem	盖尔范德–马祖尔定理
+Cantor's isomorphism theorem	康托尔同构定理
+Mahler's theorem	马勒定理
+Solutions to Pell's equation	佩尔方程的解
+Mason–Stothers theorem	梅森–斯托瑟斯定理
+Gauss–Lucas theorem	高斯–卢卡斯定理
+Pentagonal number theorem	五边形数定理
+Weierstrass preparation theorem	魏尔斯特拉斯预备定理
+Fernique's theorem	费尼克定理
+Ionescu-Tulcea theorem	约内斯库-图尔恰定理
+Bayes' theorem	贝叶斯定理
+Poisson limit theorem	泊松极限定理
+Ostrowski's theorem	奥斯特洛夫斯基定理
+Tutte theorem	塔特定理
+Stirling's theorem	斯特林公式
+Focal subgroup theorem	焦子群定理
+Schur–Zassenhaus theorem	舒尔–扎森豪斯定理
+Nielsen–Schreier theorem	尼尔森–施赖尔定理
+Lasker–Noether theorem	拉斯克–诺特定理
+Metrization theorems	度量化定理
+Vitali covering theorem	维塔利覆盖定理
+Lebesgue differentiation theorem	勒贝格微分定理
+Banach–Alaoglu theorem	巴拿赫–阿劳格鲁定理
+Fermat's little theorem	费马小定理
+Wilson's theorem	威尔逊定理
+Binomial theorem	二项式定理
+Ax–Grothendieck theorem	阿克斯–格罗滕迪克定理
+Chevalley–Warning theorem	谢瓦莱–沃宁定理
+Krein–Milman theorem	克赖因–米尔曼定理
+Birkhoff–Von Neumann theorem	伯克霍夫–冯·诺依曼定理
+Gershgorin circle theorem	格什戈林圆盘定理
+Whitney embedding theorem	惠特尼嵌入定理
+Darboux's theorem (analysis)	达布定理（分析）
+Cauchy's theorem (group theory)	柯西定理（群论）
+Well-ordering theorem	良序定理
+Szpilrajn extension theorem	什皮尔拉伊恩扩张定理
+Knaster–Tarski theorem	克纳斯特–塔斯基定理
+Kleene fixed-point theorem	克莱尼不动点定理
+Hahn embedding theorem	哈恩嵌入定理
+Basel problem	巴塞尔问题
+Tychonoff's theorem	吉洪诺夫定理
+Prokhorov's theorem	普罗霍罗夫定理
+Independence of the axiom of choice	选择公理的独立性
+Jacobson density theorem	雅各布森稠密性定理
+Wedderburn's little theorem	韦德伯恩小定理
+Mellin inversion theorem	梅林反演定理
+Dimension theorem for vector spaces	向量空间维数定理
+Niven's theorem	尼云定理
+Rational root theorem	有理根定理
+M. Riesz extension theorem	M. 里斯延拓定理
+Squeeze theorem	夹逼定理
+Bolzano–Weierstrass theorem	波尔查诺–魏尔斯特拉斯定理
+key-value map	键值映射
+abelianization	阿贝尔化
+structure of finitely generated abelian groups	有限生成阿贝尔群的结构
+additive subgroups of $\R$	ℝ 的加法子群
+affine space	仿射空间
+rupture field	破裂域
+affine groups	仿射群
+isometries of a Euclidean affine space	欧氏仿射空间的等距
+group of isometries of a Euclidean affine space	欧氏仿射空间的等距群
+affine function	仿射函数
+affine subspace	仿射子空间
+Ahlswede-Zhang identity	阿尔斯韦德–张恒等式
+the category of algebras over a ring	环上代数的范畴
+associative algebra over a commutative ring	交换环上的结合代数
+algebraic extension	代数扩张
+tensor product of algebras	代数的张量积
+existence of algebraic closure of a field	域的代数闭包的存在性
+locally ringed space	局部环化空间
+presheafed space	预层空间
+scheme	概形
+sheafed space	层空间
+alternating map	交错映射
+analytic function	解析函数
+principle of isolated zeros	孤立零点原理
+principle of analytic continuation	解析延拓原理
+alternating series	交错级数
+comparison of a series and an integral	级数与积分的比较
+arithmetic functions	算术函数
+array	数组
+Baire theorem	贝尔定理
+difference list	差分列表
+Behrend's construction	贝伦德构造
+tree	树
+Borel sigma-algebra	博雷尔 σ-代数
+Bornology	有界性结构
+Arzela-Ascoli theorem	阿尔泽拉–阿斯科利定理
+completeness of spaces of bounded continuous functions	有界连续函数空间的完备性
+normed space of bounded continuous functions	有界连续函数赋范空间
+Riemann sums	黎曼和
+Smooth bundle metric	光滑丛度量
+(smooth) direct sum of vector bundles	向量丛的（光滑）直和
+Riemannian/bundle metric	黎曼度量／丛度量
+(smooth) trivial vector bundle	（光滑）平凡向量丛
+cardinal	基数
+aleph numbers	阿列夫数
+beth numbers	贝特数
+abelian category	阿贝尔范畴
+adjunction	伴随
+category	范畴
+comma category	逗号范畴
+functor	函子
+Grothendieck topology	格罗滕迪克拓扑
+isomorphism	同构
+limits	极限
+monad	单子
+monoidal category	幺半范畴
+Cartesian closed	笛卡尔闭
+natural transformation	自然变换
+small category	小范畴
+Yoneda embedding	米田嵌入
+Cauchy filter	柯西滤子
+Cauchy sequence	柯西序列
+chain complex	链复形
+characteristic p	特征 p
+characteristic zero	特征零
+0-manifolds are discrete spaces	0 维流形是离散空间
+translation number defines a homeomorphism up to semiconjugacy	平移数在半共轭意义下确定同胚
+translation numbers define a group action up to semiconjugacy	平移数在半共轭意义下确定群作用
+translation number	平移数
+Clifford algebra	克利福德代数
+cluster point	聚点
+Hales-Jewett theorem	黑尔斯–朱伊特定理
+van der Waerden theorem	范德瓦尔登定理
+classification of abelian simple groups	阿贝尔单群的分类
+Heine-Cantor theorem	海涅–康托尔定理
+completeness	完备性
+complex number	复数
+cos	余弦
+removable singularity	可去奇点
+maximum modulus principle	最大模原理
+$\C$ is algebraically closed	ℂ 代数闭
+complex exponential	复指数
+sin	正弦
+log	对数
+field $\C$ of complex numbers	复数域 ℂ
+fundamental theorem of algebra	代数基本定理
+primitive complex roots of unity	复本原单位根
+complex roots of unity	复单位根
+Schwarz lemma	施瓦茨引理
+Cauchy formulas	柯西公式
+in terms of general recursive functions	用一般递归函数刻画
+halting problem	停机问题
+Rice theorem	莱斯定理
+conjugacy classes	共轭类
+connectedness	连通性
+$C^k$ function	Cᵏ 函数
+approximation by convolution	卷积逼近
+continued fraction	连分数
+smooth map between manifolds	流形间的光滑映射
+(smooth) vector bundle	（光滑）向量丛
+(smooth) Hom bundle	（光滑）Hom 丛
+(smooth) pullback vector bundle	（光滑）拉回向量丛
+context-free grammar	上下文无关文法
+continuous function	连续函数
+antiderivative of a continuous function	连续函数的原函数
+inversion formula	反演公式
+continuous linear map	连续线性映射
+Banach open mapping theorem	巴拿赫开映射定理
+compact open topology	紧开拓扑
+Stone-Weierstrass theorem	斯通–魏尔斯特拉斯定理
+image of a segment	线段的像
+topological module	拓扑模
+contraction mapping theorem	压缩映射定理
+convex subsets	凸子集
+convex cone	凸锥
+salient cone	尖锥
+positive cone	正锥
+convex function	凸函数
+continuity	连续性
+Jensen's inequality (integral version)	詹森不等式（积分形式）
+Jensen's inequality (finite sum version)	詹森不等式（有限和形式）
+covariant derivatives	协变导数
+DFA	确定有限自动机
+Cauchy integral formula	柯西积分公式
+differentiable functions	可微函数
+Liouville theorem	刘维尔定理
+holomorphic functions	全纯函数
+analyticity of holomorphic functions	全纯函数的解析性
+direct sum	直和
+Dyck words	戴克词
+uniform convergence norm (sup-norm)	一致收敛范数（上确界范数）
+extended real number	扩展实数
+permutation group of a type	类型的置换群
+signature	符号（置换的奇偶性）
+Cayley's theorem	凯莱定理
+decomposition into cycles with disjoint support	不交轮换分解
+decomposition into transpositions	对换分解
+Euclidean domain	欧几里得整环
+cocyclicity	余循环性
+sphere	球面
+exterior algebra	外代数
+category of finite-dimensional representations	有限维表示范畴
+orthogonality of characters	特征标的正交性
+character	特征标
+topological fiber bundle	拓扑纤维丛
+field	域
+filter	滤子
+limit of a map with respect to filters	映射关于滤子的极限
+infinite	无限
+finite-dimensionality	有限维性
+Riesz' lemma (unit-ball characterization of finite dimension)	里斯引理（有限维的单位球刻画）
+Heine-Borel theorem (finite-dimensional normed spaces are proper)	海涅–博雷尔定理（有限维赋范空间是真空间）
+finite map	有限映射
+finite set	有限集
+doubling constant	倍增常数
+Dyson transform	戴森变换
+Additive energy	加性能量
+barycenter	重心
+Hall's marriage theorem	霍尔婚配定理
+Kleitman's theorem	克莱特曼定理
+Sauer-Shelah lemma	索尔–谢拉赫引理
+Kruskal-Katona theorem	克鲁斯卡尔–卡托纳定理
+LYM inequality	LYM 不等式
+Plünnecke-Petridis inequality	普吕内克–佩特里迪斯不等式
+Ruzsa triangle inequality	鲁饶三角不等式
+Small tripling implies small powers	小三倍集蕴含小幂集
+VC dimension	VC 维
+finitely supported function	有限支撑函数
+strong pigeonhole principle	强抽屉原理
+finite	有限
+elementary embedding	初等嵌入
+first-order formula	一阶公式
+first-order structure	一阶结构
+substructure	子结构
+satisfiability	可满足性
+Compactness theorem	紧致性定理
+Löwenheim-Skolem	勒文海姆–斯科伦定理
+radius of convergence	收敛半径
+Fourier transforms	傅里叶变换
+inverse Fourier transform	逆傅里叶变换
+fractional ideal	分式理想
+free algebra of a commutative ring	交换环上的自由代数
+free group	自由群
+fixed points	不动点
+periodic points	周期点
+greatest common divisor	最大公因数
+least common multiple	最小公倍数
+Gromov-Hausdorff space	格罗莫夫–豪斯多夫空间
+group	群
+nilpotent group	幂零群
+Lie algebra of a Lie group	李群的李代数
+regularization by convolution	卷积正则化
+derivative at a point	点处导数
+differentiable function between normed vector spaces	赋范向量空间之间的可微函数
+derivative of a composition of functions	复合函数的导数
+derivative of the inverse of a function	反函数的导数
+differentiability with respect to the complex variable	复变量可微性
+inverse function theorem	反函数定理
+infinite sum	无穷和
+Hilbert bases	希尔伯特基
+Hölder continuity	赫尔德连续性
+homeomorphisms	同胚
+functorial homology	函子式同调
+hyper-real number	超实数
+ideal of a commutative ring	交换环的理想
+maximal ideal	极大理想
+prime ideal	素理想
+quotient ring	商环
+Chinese remainder theorem	中国剩余定理
+implicit function theorem	隐函数定理
+angle	角
+Inner product space, over $R$ or $C$	ℝ 或 ℂ 上的内积空间
+norm	范数
+Gram-Schmidt orthogonalisation	格拉姆–施密特正交化
+Fréchet-Riesz representation of the dual of a Hilbert space	希尔伯特空间对偶的弗雷歇–里斯表示
+integer	整数
+congruence in $\Z$	ℤ 中的同余
+$\Z$ is a Euclidean ring	ℤ 是欧几里得整环
+ring structure $\Z$	ℤ 的环结构
+differentiability of integrals with respect to parameters	含参积分的可微性
+invertible elements	可逆元
+irreducible element	不可约元
+Freiman homomorphisms	弗赖曼同态
+algebraically closed field	代数闭域
+algebraic elements	代数元
+Sperner's theorem	施佩纳定理
+closed map	闭映射
+Lax-Milgram theorem	拉克斯–米尔格拉姆定理
+compactness in terms of filters	用滤子刻画紧性
+extreme value theorem	最值定理
+coprime element	互素元
+cyclic group	循环群
+extension by continuity	连续延拓
+field of fractions of an integral domain	整环的分式域
+Galois correspondence	伽罗瓦对应
+local extrema	局部极值
+local ring	局部环
+Harris-Kleitman inequality	哈里斯–克莱特曼不等式
+integral curves	积分曲线
+smooth or analytic manifold (with boundary and corners)	光滑或解析流形（带边与角）
+disjoint union of manifolds	流形的不交并
+discrete spaces are 0-manifolds	离散空间是 0 维流形
+product of manifolds	流形的乘积
+Noetherian module	诺特模
+Noetherian ring	诺特环
+open map	开映射
+ordered ring	有序环
+path connectedness	道路连通性
+Cauchy-Lipschitz Theorem	柯西–利普希茨定理
+Riemannian manifold	黎曼流形
+self-adjoint operator	自伴算子
+eigenvalues from Rayleigh quotient	由瑞利商求特征值
+simple group	单群
+normal endomorphism	正规自同态
+topological group	拓扑群
+topological ring	拓扑环
+Lagrange interpolation	拉格朗日插值
+language	语言
+context-free language	上下文无关语言
+regular language	正则语言
+Arden's lemma	阿登引理
+Lie algebra	李代数
+Lie group	李群
+equivalence of norms in finite dimension	有限维范数等价
+linear independence	线性无关
+decomposition of an orthogonal transformation as a product of reflections	正交变换分解为反射之积
+linear map	线性映射
+bilinear form	双线性型
+alternating bilinear form	交错双线性型
+symmetric bilinear form	对称双线性型
+nondegenerate forms	非退化型
+orthogonal elements	正交元
+adjoint endomorphism	伴随自同态
+matrix representation	矩阵表示
+change of coordinates	坐标变换
+general linear group	一般线性群
+diagonalization of self-adjoint endomorphisms	自伴自同态的对角化
+determinant of endomorphisms	自同态的行列式
+kernel of a linear map	线性映射的核
+norm of a continuous linear map	连续线性映射的范数
+range of a linear map	线性映射的像
+rank of a linear map	线性映射的秩
+matrix representation of a linear map	线性映射的矩阵表示
+adjoint operator	伴随算子
+Lipschitz continuity	利普希茨连续性
+list	列表
+localization	局部化
+local convexity	局部凸性
+lazy list	惰性列表
+smooth immersion	光滑浸入
+smooth embedding	光滑嵌入
+limit point	极限点
+ring-valued matrix	环值矩阵
+Gaussian elimination	高斯消元
+special linear group	特殊线性群
+Cayley-Hamilton theorem	凯莱–哈密顿定理
+characteristic polynomial	特征多项式
+determinant	行列式
+invertibility	可逆性
+orthogonal group	正交群
+rank of a matrix	矩阵的秩
+special orthogonal group	特殊正交群
+special unitary group	特殊酉群
+unitary group	酉群
+the category of measurable spaces	可测空间范畴
+measurable function	可测函数
+events	事件
+sigma-algebra	σ-代数
+product of sigma-algebras	σ-代数的乘积
+probability density function	概率密度函数
+vector-valued integrable function (Bochner integral)	向量值可积函数（博赫纳积分）
+probability measure	概率测度
+stopping time	停时
+inner product space $L^2$	内积空间 L²
+$L^p$ space	Lᵖ 空间
+Fourier transform on $\mathrm{L}^2(\R^d)$	L²(ℝᵈ) 上的傅里叶变换
+completeness of $L^2$	L² 的完备性
+$L^p$ functions	Lᵖ 函数
+martingale	鞅
+positive measure	正测度
+counting measure	计数测度
+Haar measure on a locally compact Hausdorff group	局部紧豪斯多夫群上的哈尔测度
+Hausdorff measure	豪斯多夫测度
+Giry monad	吉里单子
+product of finitely many measures	有限个测度的乘积
+Lebesgue measure	勒贝格测度
+convergence in distribution	依分布收敛
+approximation by step functions	阶梯函数逼近
+convergence in probability	依概率收敛
+uniform integrability	一致可积性
+almost sure convergence	几乎必然收敛
+characteristic function	特征函数
+conditional expectation	条件期望
+convolution	卷积
+hitting time	击中时
+Bochner integral	博赫纳积分
+divergence theorem	散度定理
+change of variables formula	变量替换公式
+Fubini's theorem	富比尼定理
+integral of positive measurable functions	非负可测函数的积分
+monotone convergence theorem	单调收敛定理
+Fatou's lemma	法图引理
+Borel-Cantelli lemma (easy direction)	博雷尔–坎泰利引理（简单方向）
+Markov inequality	马尔可夫不等式
+optional stopping theorem	可选停时定理
+dominated convergence theorem	控制收敛定理
+ball	球
+complete metric spaces	完备度量空间
+Hausdorff distance	豪斯多夫距离
+Heine-Borel theorem (proper metric space version)	海涅–博雷尔定理（真度量空间形式）
+topology of a metric space	度量空间的拓扑
+limits of sequences	数列极限
+uniformly continuous function	一致连续函数
+metric space	度量空间
+boundary of a manifold	流形的边界
+interior of a manifold	流形的内部
+module	模
+basis	基
+determinant of vectors	向量组的行列式
+dual basis	对偶基
+isomorphism with $K^n$	与 Kⁿ 同构
+existence of bases	基的存在性
+dual vector space	对偶向量空间
+transpose of a linear map	线性映射的转置
+eigenvalue	特征值
+eigenvector	特征向量
+existence of an eigenvalue	特征值的存在性
+Jordan-Chevalley-Dunford decomposition	若尔当–谢瓦莱–邓福德分解
+generalized eigenspaces	广义特征空间
+algebra of endomorphisms of a vector space	向量空间的自同态代数
+invariant subspaces of an endomorphism	自同态的不变子空间
+structure theorem	结构定理
+isomorphism with bidual	与二次对偶同构
+the category of modules over a ring	环上模的范畴
+Maschke theorem	马施克定理
+group morphism	群同态
+group action	群作用
+orbit	轨道
+quotient space	商空间
+class formula	类方程
+stabilizer of a point	点的稳定子
+Burnside lemma	伯恩赛德引理
+multilinear map	多重线性映射
+multiset	多重集
+Bell numbers	贝尔数
+polynomial in several indeterminates	多元多项式
+symmetric polynomials	对称多项式
+Newton's identities	牛顿恒等式
+decomposition into sums of homogeneous polynomials	齐次多项式分解
+$A[{X_i}]$ is a UFD when $A$ is a UFD	A 是唯一分解整环时 A[Xᵢ] 也是
+Nullstellensatz	零点定理
+NFA	非确定有限自动机
+Hölder's inequality	赫尔德不等式
+natural number	自然数
+sum of two squares	两平方和
+sum of four squares	四平方和
+Euler's totient function ($\varphi$)	欧拉函数（φ）
+Euclid's' algorithm	欧几里得算法
+topology on a normed vector space	赋范向量空间上的拓扑
+Euclidean affine space	欧氏仿射空间
+normed vector space over a normed field	赋范域上的赋范向量空间
+matrix exponential	矩阵指数
+isometric inclusion in double dual	到二次对偶的等距嵌入
+Finiteness of the class number	类数有限
+# 证明路径涉及的目录与定理。candidate，Codex（GPT-6），2026-12-18。
+math:dir/Archive	经典定理选集
+math:decl/AbelRuffini.exists_not_solvable_by_rad	阿贝尔–鲁菲尼定理
+math:decl/Ballot.ballot_problem	贝特朗投票定理
+math:decl/MeasureTheory.Integrable.fourierInv_fourier_eq	傅里叶反演定理（连续点处）
+math:decl/Nat.primeFactorsList_unique	算术基本定理
+math:decl/NumberField.Units.basisModTorsion	狄利克雷单位定理（模挠子群的基）
+math:decl/Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect	偶完全数的形式（欧拉定理）
+math:decl/Theorems100.cubic_eq_zero_iff	三次方程求根公式
+math:decl/Theorems100.erdos_szekeres	埃尔德什–塞凯赖什单调子序列定理
+math:decl/Theorems100.friendship_theorem	友谊定理
+math:decl/Theorems100.quartic_eq_zero_iff	四次方程求根公式
+math:decl/intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right	微积分基本定理（第一部分，右端点严格可微）
+math:decl/exists_deriv_eq_slope	拉格朗日中值定理
+math:decl/exists_ratio_deriv_eq_ratio_slope	柯西中值定理
+Dirichlet unit theorem	狄利克雷单位定理
+Dirichlet class number formula	狄利克雷类数公式
+cofinality	共尾性
+continuity of monotone functions	单调函数的连续性
+continuity of inverse functions	反函数的连续性
+order topology	序拓扑
+ordinal	序数
+Cantor normal form	康托尔范式
+fundamental sequences	基本序列
+epsilon numbers	ε 数
+gamma numbers	γ 数
+size-balanced binary search tree	按大小平衡的二叉搜索树
+ordered set	有序集
+orientation of a $\R$-vector space	ℝ-向量空间的定向
+inscribed angle theorem	圆周角定理
+existence of orthonormal basis	标准正交基的存在性
+discrete law	离散分布
+"$p$-adic number"	p 进数
+"$p$-adic integer"	p 进整数
+"Matiyasevič's theorem"	马季亚谢维奇定理
+"solutions to Pell's equation"	佩尔方程的解
+perfect closure	完全闭包
+perfection of a ring	环的完全化
+Phragmen-Lindelöf principle	弗拉格门–林德勒夫原理
+product of rings	环的乘积
+norms $\lVert\cdot\rVert_p$ on $\R^n$ and $\C^n$	ℝⁿ 与 ℂⁿ 上的 p-范数
+pointed cone	点锥
+dual cone	对偶锥
+maximal tensor product	极大张量积
+minimal tensor product	极小张量积
+polynomial in one indeterminate	一元多项式
+separable polynomial	可分多项式
+splitting field	分裂域
+annihilating polynomials	零化多项式
+relationship between the coefficients and the roots of a split polynomial	分裂多项式根与系数的关系
+cyclotomic polynomials in $\Q[X]$	ℚ[X] 中的分圆多项式
+polynomial derivative	多项式导数
+polynomial functions	多项式函数
+$K[X]$ is Euclidean	K[X] 是欧几里得整环
+Eisenstein's criterion	艾森斯坦判别法
+Hilbert basis theorem	希尔伯特基定理
+$A[X]$ has gcd and lcm if $A$ does	A 有最大公因数与最小公倍数时 A[X] 也有
+multiplicity	重数
+roots of a polynomial	多项式的根
+power series	幂级数
+presented group	表现群
+prime numbers	素数
+prime spectrum	素谱
+Zariski topology	扎里斯基拓扑
+primitive recursive function	原始递归函数
+mean of product of independent random variables	独立随机变量乘积的均值
+Gaussian measures	高斯测度
+Gaussian processes	高斯过程
+Bernoulli law	伯努利分布
+binomial law	二项分布
+conditional probability	条件概率
+exponential law	指数分布
+Gaussian law	正态分布
+geometric law	几何分布
+independent sigma-algebras	独立 σ-代数
+independence of random variables	随机变量的独立性
+independent events	独立事件
+Chebyshev inequality	切比雪夫不等式
+Borel-Cantelli lemma (difficult direction)	博雷尔–坎泰利引理（困难方向）
+Kolmogorov's $0$-$1$ law	柯尔莫哥洛夫 0-1 律
+moment of a random variable	随机变量的矩
+Poisson law	泊松分布
+strong law of large numbers	强大数定律
+central limit theorem	中心极限定理
+variance of a real-valued random variable	实值随机变量的方差
+direct product of groups	群的直积
+product of vector spaces	向量空间的乘积
+quadratic form	二次型
+Sylvester's law of inertia (existence)	西尔维斯特惯性定律（存在性）
+complex classification	复分类
+Sylvester's law of inertia (uniqueness)	西尔维斯特惯性定律（唯一性）
+polar form of a quadratic	二次型的极化形式
+quotient group	商群
+second isomorphism theorem	第二同构定理
+first isomorphism theorem	第一同构定理
+third isomorphism theorem	第三同构定理
+rational number	有理数
+field $\Q$ of rational numbers	有理数域 ℚ
+rational fraction fields with one indeterminate over a field	域上的一元有理分式域
+rational functions	有理函数
+real number	实数
+inverse trigonometric functions	反三角函数
+inverse hyperbolic trigonometric functions	反双曲函数
+exponential	指数函数
+Fourier transform as an integral	傅里叶变换的积分形式
+completeness of R	R 的完备性
+field $\R$ of real numbers	实数域 ℝ
+order	序
+logarithm	对数
+metric structure	度量结构
+power functions	幂函数
+trigonometric functions	三角函数
+hyperbolic trigonometric functions	双曲函数
+convergence of $p$-series for $p>1$	p > 1 时 p 级数收敛
+regular expression	正则表达式
+representation	表示
+irreducible representation	不可约表示
+ring	环
+the category of rings	环范畴
+ring morphism	环同态
+first isomorphism theorem for commutative rings	交换环的第一同构定理
+Schwartz space	施瓦茨空间
+stability by multiplication by a slowly growing smooth function	对缓增光滑函数乘法封闭
+convolution of two functions of $\mathcal{S}(\R^d)$	𝒮(ℝᵈ) 中两个函数的卷积
+stability by derivation	对求导封闭
+Fourier transforms on $\mathcal{S}(\R^d)$	𝒮(ℝᵈ) 上的傅里叶变换
+Plancherel’s theorem	普朗歇尔定理
+Poisson’s formula	泊松求和公式
+sequential space	序列空间
+set	集合
+definable set	可定义集
+Maximum size of an intersecting family	相交族的最大规模
+extreme point	端点
+rank of a set of vectors	向量组的秩
+Ruzsa covering lemma	鲁饶覆盖引理
+simple graph	简单图
+Strongly regular graphs	强正则图
+matching	匹配
+adjacency matrix	邻接矩阵
+Turán's theorem	图兰定理
+degree-sum formula	度数和公式
+Triangle counting lemma	三角形计数引理
+Triangle removal lemma	三角形移除引理
+hash map	哈希表
+Stieltjes measure	斯蒂尔切斯测度
+Stone-Cech compactification	斯通–切赫紧化
+stream	流
+sequence	序列
+weak sequence	弱序列
+dual of a normed space	赋范空间的对偶
+diffeomorphisms	微分同胚
+subfield	子域
+subgroup	子群
+normal subgroup	正规子群
+Lagrange's theorem	拉格朗日定理
+subgroup generated by a subset	子集生成的子群
+Schreier's lemma	施赖尔引理
+index of a subgroup	子群的指数
+principal ideal domain	主理想整环
+sum of subspaces	子空间的和
+finite-dimensional normed spaces over complete normed fields are complete	完备赋范域上的有限维赋范空间是完备的
+orthogonality	正交性
+complementary subspaces	互补子空间
+orthogonal complement	正交补
+orthogonal projection	正交投影
+reflection	反射
+generating sets	生成集
+subring	子环
+vector subspace	向量子空间
+absolutely convergent series in Banach spaces	巴拿赫空间中的绝对收敛级数
+first Sylow theorem	第一西罗定理
+second Sylow theorem	第二西罗定理
+Hausdorff space	豪斯多夫空间
+tangent bundle	切丛
+tempered distributions	缓增分布
+derivation of tempered distributions	缓增分布的求导
+multiplication by a function $C^\infty$ of slow growth	乘以缓增 C^∞ 函数
+holomorphic stability under uniform convergence	全纯性在一致收敛下保持
+uniform convergence	一致收敛
+tensor algebra of a commutative ring	交换环上的张量代数
+tensor product	张量积
+Test functions	试验函数
+sets without arithmetic progressions	无等差数列的集合
+the category of topological spaces	拓扑空间范畴
+topological space	拓扑空间
+induced topology	诱导拓扑
+transcendental elements	超越元
+Turing machine	图灵机
+in terms of Turing machines	用图灵机刻画
+polynomial-time computation	多项式时间计算
+Turing degrees	图灵度
+uniform space	一致空间
+completion	完备化
+completion of an abelian topological group	阿贝尔拓扑群的完备化
+completion of a topological ring	拓扑环的完备化
+unique factorisation domain	唯一分解整环
+general linear group as a Lie group	作为李群的一般线性群
+First Main Theorem of Value Distribution Theory	值分布论第一基本定理
+topological vector bundle	拓扑向量丛
+Jacobi/Leibniz identity	雅可比／莱布尼茨恒等式
+Lie bracket of vector field	向量场的李括号
+pullback of vector fields	向量场的拉回
+W type	W 类型
+weak-* topology for dualities	对偶的弱*拓扑
+ring of Witt vectors	维特向量环
+model of ZFC	ZFC 的模型
+Cauchy-Davenport theorem	柯西–达文波特定理
+Erdős–Ginzburg–Ziv theorem	埃尔德什–金兹堡–齐夫定理
+$\Z/n\Z$ and its invertible elements	ℤ/nℤ 及其可逆元
+Ackermann function	阿克曼函数
+affine span	仿射包
+alternating group	交错群
+alternating groups on 5 letters or more are simple	5 元及以上的交错群是单群
+Banach-Steinhaus theorem	巴拿赫–施坦豪斯定理
+change of basis	基变换
+Bernoulli numbers	伯努利数
+third Sylow theorem	第三西罗定理
+Catalan numbers	卡特兰数
+Chevalley-Warning theorem	谢瓦莱–沃宁定理
+closure	拓扑闭包
+connected components	连通分支
+continuity of the limit of a sequence of functions	函数序列极限的连续性
+continuity of the sum of a series of functions	函数项级数和的连续性
+convex hull of a subset of an affine real space	实仿射空间子集的凸包
+Carathéodory's theorem	卡拉泰奥多里定理
+characterization of convexity	凸性的刻画
+Corners theorem	角定理
+cross product	叉积
+Leibniz formula	莱布尼茨公式
+differentiability of the sum of a series of functions	函数项级数和的可微性
+Hausdorff dimension	豪斯多夫维数
+Urysohn's lemma	乌雷松引理
+Rolle's theorem	罗尔定理
+Hahn-Banach theorem	哈恩–巴拿赫定理
+existence of Hilbert basis	希尔伯特基的存在性
+local existence of integral curves	积分曲线的局部存在性
+uniform time existence	一致时间存在性
+Hilbert projection theorem	希尔伯特投影定理
+mean value theorem	中值定理
+differentials (linear tangent functions)	微分（线性切映射）
+chain rule	链式法则
+Four functions theorem	四函数定理
+example, the Hilbert basis of trigonometric polynomials	例：三角多项式的希尔伯特基
+Frobenius morphism	弗罗贝尼乌斯态射
+gradient vector	梯度向量
+differentiability of the limit of a sequence of functions	函数序列极限的可微性
+"Hensel's lemma (for $\\mathbb{Z}_p$)"	亨泽尔引理（ℤₚ）
+Cauchy-Schwarz inequality	柯西–施瓦茨不等式
+closed interval	闭区间
+change of variables to polar co-ordinates	极坐标变换
+intermediate value theorem	介值定理
+continuity of integrals with respect to parameters	含参积分的连续性
+change of variable	变量替换
+fundamental theorem of calculus, part 2	微积分基本定理（第二部分）
+fundamental theorem of calculus, part 1	微积分基本定理（第一部分）
+integration by parts	分部积分
+compactness in terms of open covers (Borel-Lebesgue)	用开覆盖刻画紧性（博雷尔–勒贝格）
+sequential compactness is equivalent to compactness (Bolzano-Weierstrass)	序列紧等价于紧（波尔查诺–魏尔斯特拉斯）
+uniqueness of integral curves	积分曲线的唯一性
+Abel-Ruffini theorem (one direction)	阿贝尔–鲁菲尼定理（单向）
+higher-order derivatives of functions	函数的高阶导数
+quadratic reciprocity	二次互反律
+directional derivative	方向导数
+completeness of $l^2$	ℓ² 的完备性
+inner product space $l^2$	内积空间 ℓ²
+Lucas-Lehmer primality test	卢卡斯–莱默素性检验
+Taylor's theorem with integral form for remainder	积分余项泰勒定理
+orthonormal bases	标准正交基
+finite product of metric spaces	度量空间的有限积
+minimal polynomial	极小多项式
+Grönwall lemma	格朗沃尔引理
+omega-limit sets	ω-极限集
+order of an element	元素的阶
+Weierstrass polynomial approximation theorem	魏尔斯特拉斯多项式逼近定理
+characteristic of a ring	环的特征
+Roth's theorem	罗斯定理
+partial derivatives commute	偏导数可交换
+connected subsets of $\R$	ℝ 的连通子集
+Weierstrass trigonometric approximation theorem	魏尔斯特拉斯三角逼近定理
+Regularity lemma	正则性引理
+tangent map	切映射
+Taylor's theorem with Lagrange form for remainder	拉格朗日余项泰勒定理
+Riemann-Lebesgue lemma	黎曼–勒贝格引理
+pointwise convergence	逐点收敛
+Bolzano-Weierstrass theorem	波尔查诺–魏尔斯特拉斯定理
+Liouville's theorem on existence of transcendental numbers	刘维尔超越数存在定理
+triple product	三重积
+Geometric series	几何级数
+Parseval formula for Fourier series	傅里叶级数的帕塞瓦尔公式
+'$\varepsilon$-NFA'	ε-非确定有限自动机
+# structure names translated whole (agent draft, candidate)
+Add Comm Group With One	带一的加法交换群
+Add Group With One	带一的加法群
+Akra Bazzi Recurrence	Akra–Bazzi 递推
+Alexandrov Discrete	亚历山德罗夫离散
+Formally Unramified	形式非分歧代数
+Has Separable Residue Fields At	剩余域可分
+Is Standard Smooth Of Relative Dimension	给定相对维数的标准光滑
+Geometrically Irreducible	几何不可约
+Is Locally Artinian	局部阿廷概形
+Over	切片范畴
+Morph Components	态射分量
+Applicative Transformation	应用函子变换
+Is Big OTVS	拓扑向量空间中的大 O
+Is Little OTVS	拓扑向量空间中的小 o
+Baire Space	贝尔空间
+Bessel Potential Space	贝塞尔位势空间
+Bialgebra	双代数
+Binomial Ring	二项式环
+Bitraversable	双可遍历
+Bounding Sieve	界筛
+Bracket	括号运算
+CFilter	具体滤子
+Adhesive	黏合范畴
+Aut	自同构群
+Balanced	平衡集
+Bundled	打包结构
+Chosen Pullbacks Along	选定的拉回
+Codiscrete	余离散范畴
+Congruence	范畴同余
+Copy Discard Category	复制–丢弃范畴
+Core Small Category Of Set	集合的核心小范畴
+Dial	Dialectica 范畴
+End	自同态幺半群
+Enriched Ordinary Category	充实的普通范畴
+Exponentiable Morphism	可指数化态射
+Corepresentable By	余可表示
+Elements	函子的元素范畴
+Ess Surj	本质满函子
+Representable By	可表示
+Glue Data'	黏合数据
+Has Forget₂	二次遗忘函子
+Has Separator	有分离子
+Hom Is Over	态射位于其上
+Is Stable Under Postcomp	对后复合稳定
+Is Stable Under Precomp	对前复合稳定
+Karoubi	Karoubi 包络
+Inserter	插入子
+Is Cofiltered Or Empty	余滤或空
+Is Filtered Or Empty	滤或空
+Is Idempotent Complete	幂等完备
+Jointly Mono₂	联合单
+Is Cardinal For Small Object Argument	小对象论证的基数
+Prof Cat	剖函子范畴
+Profunctor Core	剖函子
+Extra Degeneracy	额外退化
+Splitting	单纯对象的分裂
+Simplicial Thickening	单纯加厚
+Small Category Of Set	集合的小范畴
+Subfunctor	子函子
+Subgroupoid	子群胚
+Classifier	子对象分类子
+Transitive Relation	传递关系
+Guitart Exact	Guitart 正合
+Well Powered	良幂范畴
+Wide Subcategory	宽子范畴
+Circle Deg1Lift	圆周一度提升
+Even Hom	偶同态
+Almost Mono	几乎单色线
+Complemented Lattice	有补格
+Multicoequalizer Diagram	多重余等化子图
+Encoding	编码
+Terminates	计算终止
+Concept	形式概念
+Cont Representation	连续表示
+Context Free Rule	上下文无关规则
+Continuous Eval Const	连续求值
+Continuous Generated By Cat	生成的连续映射范畴
+Continuous Linear Map WOT	弱算子拓扑
+Ctop	具体拓扑
+Cubic	三次多项式
+DFinsupp	依赖有限支撑函数
+Delone Set	德洛内集
+Denumerable	可列
+Diffeological Space	微分同胚学空间
+Digraph	有向图
+Placed Tile	放置的瓷砖
+Protoset	原型集
+Prototile	原型瓷砖
+Divided Powers	除幂结构
+DPMorphism	除幂态射
+Divisible By	可除
+Encodable	可编码
+Ergodic	遍历
+Extremally Disconnected	极不连通
+Fin Enum	有限可枚举
+Finpartition	有限划分
+Fintype	有限类型
+First Countable Topology	第一可数拓扑
+Language	一阶语言
+Elementary Substructure	初等子结构
+LEquiv	语言等价
+LHom	语言同态
+Is Expansion On	扩张
+Flag	旗
+Flow	流
+Galois Coinsertion	伽罗瓦余插入
+Galois Insertion	伽罗瓦插入
+Gen Cont Fract	广义连分数
+Int Fract Pair	整数–小数对
+GMonoid	分次幺半群
+GMul	分次乘法
+GOne	分次单位
+HImp	海廷蕴含
+HNot	海廷否定
+Hahn Series	哈恩级数
+Has Enough Roots Of Unity	有足够多单位根
+Has Summable Geom Series	几何级数可和
+Admissible Abs Values	可容许绝对值
+Attach Cells	粘贴胞腔
+Reedy Structure	Reedy 结构
+Cells	相对胞腔复形的胞腔
+Hypergraph	超图
+Indexed Partition	带指标划分
+Indiscrete Topology	密着拓扑
+Infinite	无限
+Initial Seg	初始段嵌入
+Lifts	中间域提升
+PEquiv On	逆系统的部分等价
+Is Adic Complete	进制完备
+Is Adjoin Root	添加根
+Is Adjoin Root Monic	添加首一多项式的根
+Is Atomistic	原子化
+Is Bezout	贝祖整环
+Is Coatomic	余原子
+Is Cyclotomic Extension	分圆扩张
+Height One Spectrum	高度一素谱
+Is Hausdorff	豪斯多夫
+Is Jacobson Ring	雅各布森环
+Is Normable Space	可赋范空间
+Is PRadical	p 根
+Is Picard Lindelof	皮卡–林德勒夫条件
+Is Precomplete	预完备
+Is Primitive Root	本原单位根
+Is Purely Inseparable	纯不可分
+Has Exponent	纯不可分指数
+Is RCLike Normed Field	类实或复赋范域
+Is Semisimple Module	半单模
+Is Sep Closed	可分闭
+Is Stably Finite Ring	稳定有限环
+Jacobson Space	雅各布森空间
+Jordan Holder Lattice	若尔当–赫尔德格
+Lie Rinehart Ring	李–莱因哈特环
+Lie Rinehart Subalgebra	李–莱因哈特子代数
+Lin Ord	线性序范畴
+Is Perf Pair	完美配对
+Is Proj	投影
+Is Symm	对称双线性型
+Of Std Args	标准参数构造的预序
+Linear PMap	部分线性映射
+Locally Constant	局部常值函数
+Maximal Spectrum	极大谱
+Dynkin System	Dynkin 系
+Jordan Decomposition	若尔当分解
+Smith Normal Form	史密斯标准形
+Faithfully Flat	忠实平坦模
+Grassmannian	格拉斯曼簇
+Invertible	可逆元
+Oriented	定向模
+Monomial Order	单项式序
+Morita Equivalence	森田等价
+Mv Functor	多元函子
+Mv PFunctor	多元多项式函子
+Has Eval	可求值
+Has Subst	可代入
+Mv QPF	多元商多项式函子
+NNRat Cast	非负有理数嵌入
+No Max Order	无最大元序
+Noncompact Space	非紧空间
+Nonempty Interval	非空区间
+Northcott	诺斯科特性质
+Nucleus	核算子
+Fun Space	常微分方程函数空间
+Omega Complete Partial Order	ω 完备偏序
+Cofinal	共尾集
+Coframe	余框架
+PFilter	序滤子
+Valid'	有效的有序树
+Orzech Property	Orzech 性质
+PEquiv	部分等价
+PFunctor	多项式函子
+Xgcd Type	扩展欧几里得算法状态
+Nonempty Finite Chains	非空有限链
+Partition Of Unity	单位分解
+R	完满闭包关系
+Perfect Field	完满域
+Perfect Ring	完满环
+Polygon	多边形
+Is Splitting Field	分裂域
+Polynormable Space	多范数空间
+Power Basis	幂基
+Preirreducible Space	预不可约空间
+Prespectral Space	预谱空间
+Primcodable	原始递归可编码
+Principal Seg	主段嵌入
+Has Subgaussian MGF	次高斯矩母函数
+Ident Distrib	同分布
+QPF	商多项式函子
+Quasi Sober	拟清醒空间
+Quaternion Algebra	四元数代数
+Rack	架
+Regular Wreath Product	正则圈积
+Rep	表示范畴
+Dimension LEOne	维数不超过一
+Ring Invo	环对合
+Ring Quot	环商
+Rootable By	可开方
+SDiv	带符号除法
+Quasicategory	拟范畴
+Homotopy Category₂	截断同伦范畴
+Quasicategory₂	截断拟范畴
+Second Countable Topology	第二可数拓扑
+Second Countable Topology Either	二者之一第二可数
+Semidirect Product	半直积
+Semiquot	半商
+Semistandard Young Tableau	半标准杨表
+Finite Exhaustion	有限穷竭
+Graded SMul	分次数乘
+Shelf	架子
+Shelf Hom	架子同态
+Partial Refinement	部分加细
+Simply Connected Space	单连通空间
+Skew Monoid Algebra	斜幺半群代数
+Standard Borel Space	标准博雷尔空间
+Strong Rank Condition	强秩条件
+Sublocale	子局部
+Linear Disjoint	线性不交
+Subrepresentation	子表示
+Sylow	西罗子群
+Pattern	图样
+Compatible SMul	相容数乘
+Local Predicate	局部谓词
+Prelocal Predicate	预局部谓词
+Submonoid Presheaf	子幺半群预层
+Homology Pretheory	同调预理论
+Top Rep	拓扑表示
+CWComplex	CW 复形
+Continuous Map Generated By	生成拓扑上的连续映射
+Is Coinducing	余诱导
+Is Generated By	由子空间生成
+Rel CWComplex	相对 CW 复形
+Subcomplex	子复形
+Traversable	可遍历
+Two Pointing	两点标记
+Two Sided Ideal	双边理想
+Fun	类型范畴函数
+ULiftable	可提升宇宙
+Uncountable	不可数
+Univ LE	宇宙不大于
+CU	乌雷松构造对
+VSub	向量减法
+Von Neumann Algebra	冯·诺依曼代数
+Weak FEPair	弱函数方程对
+With Conv	卷积结构
+With Seminorms	由半范数族给出的拓扑
+With Topology	带拓扑
+Isocrystal	等晶体
+Young Diagram	杨图
+Zsqrtd	二次整数环
+Add Comm Monoid With One	带一的加法交换幺半群
+Add Monoid With One	带一的加法幺半群
+Add Semigrp	加法半群范畴
+Alex Disc	亚历山德罗夫离散空间范畴
+Has Coeffs	系数
+Is Dominant	支配态射
+Is Preimmersion	预浸入
+Locally Of Finite Presentation	局部有限表现
+Locally Of Finite Type	局部有限型
+Surjective On Stalks	茎上满射
+Satellite Config	卫星构型
+Tau Package	τ 包
+Biheyting Algebra	双海廷代数
+Biheyting Hom	双海廷同态
+Bimod	双模对象
+Bipointed	双点集
+Integration Params	积分参数
+Tagged Prepartition	带标记预划分
+Pretrivialization	预平凡化
+CStar Module	C* 模
+CStar Ring	C* 环
+Cardinal Inter Filter	基数交封闭滤子
+Realisation	嘉当矩阵的实现
+Quadruple	伴随四元组
+Pith	髓
+Retract Arrow₁	一态射收缩
+Bimon Obj	双幺半群对象
+Cokleisli	余 Kleisli 范畴
+Comm Shift₂Setup	双重平移交换设置
+Comonad	余单子
+Comonadic Left Adjoint	余单子左伴随
+Coreflective	余反射子范畴
+Coverage	覆盖
+Creates Colimits Of Shape	创造给定形状的余极限
+Creates Colimits Of Size	创造给定大小的余极限
+Creates Limits Of Shape	创造给定形状的极限
+Creates Limits Of Size	创造给定大小的极限
+Enough Injectives	足够多内射对象
+Enough Projectives	足够多投射对象
+Finally Small	终小
+Cocone Types	类型余锥
+Comm Shift₂	双重平移交换
+Effectively Enough	有效足够
+Final	终函子
+Fully Faithful	完全忠实函子
+Is Cocontinuous	余连续函子
+Is Dense Subsite	稠密子位
+Preserves Effective Epis	保持有效满态射
+Preserves Epimorphisms	保持满态射
+Preserves Monomorphisms	保持单态射
+Arrow	箭头
+Has Sheaf Compose	层复合
+Is Local Site	局部位
+Mayer Vietoris Square	迈耶–菲托里斯方块
+Preserves Sheafification	保持层化
+Subcanonical	次典范拓扑
+WEquals Locally Bijective	弱等价即局部双射
+Has Exact Colimits Of Shape	正合余极限
+Has Exact Limits Of Shape	正合极限
+Has Sheafify	可层化
+Ind Parallel Pair Presentation	平行对的 Ind 表现
+Initially Small	始小
+Diagram With Unique Terminal	带唯一终对象的图
+Kleisli	Kleisli 范畴
+Chosen Coends Of Shape	选定的余端
+Chosen Ends Of Shape	选定的端
+Diagram Of Cocones	余锥图
+Diagram Of Cones	锥图
+Formal Coproduct	形式余积
+Has Colimits Of Shape	有给定形状的余极限
+Has Colimits Of Size	有给定大小的余极限
+Has Filtered Colimits Of Size	有滤余极限
+Has Limits Of Shape	有给定形状的极限
+Has Limits Of Size	有给定大小的极限
+Mono Coprod	单余积
+Loc Quiver	局部化箭图
+Lifting₂	二元提升
+Strict Universal Property Fixed Target	严格泛性质
+Localizer Morphism	局部化子态射
+Is Left Derivability Structure	左可导结构
+Is Right Derivability Structure	右可导结构
+Mat_	矩阵范畴
+Monadic Right Adjoint	单子右伴随
+Day Convolution Internal Hom	Day 卷积内部 Hom
+Day Convolution Unit	Day 卷积单位
+Contains Identities	包含恒等态射
+Descends Along	沿之下降
+Has Left Calculus Of Fractions	左分式演算
+Has Of Postcomp Property	后复合消去性质
+Has Of Precomp Property	前复合消去性质
+Has Pullbacks Against	对之有拉回
+Has Pullbacks Along	沿之有拉回
+Has Pushouts Along	沿之有推出
+Has Two Out Of Three Property	三取二性质
+Is Compatible With Shift	与平移相容
+Is Multiplicative	乘性态射类
+Is Stable Under Base Change	对基变换稳定
+Is Stable Under Base Change Against	对之基变换稳定
+Is Stable Under Base Change Along	沿之基变换稳定
+Is Stable Under Braiding	对辫稳定
+Is Stable Under Cobase Change	对余基变换稳定
+Is Stable Under Cobase Change Along	沿之余基变换稳定
+Is Stable Under Composition	对复合稳定
+Is Stable Under Retracts	对收缩稳定
+Left Fraction₂	左分式对
+Transfinite Composition Of Shape	超限复合
+Colimit Of Shape	给定形状的余极限
+Contains Zero	包含零对象
+Is Cardinal Filtered Generator	基数滤生成元
+Is Closed Under Colimits Of Shape	对余极限封闭
+Is Closed Under Extensions	对扩张封闭
+Is Closed Under Isomorphisms	对同构封闭
+Is Closed Under Limits Of Shape	对极限封闭
+Is Closed Under Quotients	对商封闭
+Is Closed Under Subobjects	对子对象封闭
+Is Stable Under Shift	对平移稳定
+Limit Of Shape	给定形状的极限
+Parametrized Adjunction	带参伴随
+Precoherent	预凝聚范畴
+Precoverage	预覆盖
+Has Isos	包含同构
+Preregular	预正则范畴
+One Cochain	一上链
+Has Pairwise Pullbacks	两两有拉回
+Pretopology	预拓扑
+Pretriangulated	预三角范畴
+Co Grothendieck	余格罗滕迪克构造
+Descent Data'	下降数据
+Descent Data As Coalgebra	作为余代数的下降数据
+Is Prestack	预叠
+Refl Prefunctor	自反预函子
+Refl Quiver	自反箭图
+Reflective	反射子范畴
+Representably Flat	可表示平坦
+Shift Mk Core	平移构造
+Single Functors	单函子族
+Span Bicat	跨度双范畴
+Octahedron	八面体公理
+Octahedron'	八面体公理
+TStructure	t 结构
+Ceil Div	上取整除法
+Centroid Hom	形心同态
+Lift Prop Within At	局部提升性质
+Clopen Upper Set	既开又闭的上集
+Closed Ici Topology	闭上射线拓扑
+Closed Iic Topology	闭下射线拓扑
+Is Cocomm	余交换余代数
+Repr	余乘法表示
+Cocompact Map	余紧映射
+Comm CStar Algebra	交换 C* 代数
+Comm Group With Zero	带零交换群
+Comm Monoid With Zero	带零交换幺半群
+Compact Exhaustion	紧穷竭
+Compact Icc Space	闭区间紧的空间
+Compactly Coherent Space	紧凝聚空间
+Completable Top Field	可完备拓扑域
+Associative	结合的复形形状
+Tensor Signs	张量符号
+Composition As Set	作为集合的合成
+Cont Diff Map Supported In	有紧支撑的 Cⁿ 映射
+Cont Diff Pointwise Holder At	逐点赫尔德 Cⁿ
+Continuous Const SMul	常数数乘连续
+Continuous Inv₀	求逆连续
+Homotopy With	保持性质的同伦
+Continuous Sqrt	连续平方根
+Contractible Space	可缩空间
+Convex Body	凸体
+Countable Inter Filter	可数交封闭滤子
+Cplt Sep Uniform Space	完备分离一致空间范畴
+Diff Cont On Cl	闭包上可微连续
+GAlgebra	分次代数
+GNon Unital Non Assoc Semiring	分次非幺非结合半环
+GRing	分次环
+GSemiring	分次半环
+Gmodule	分次模
+Discrete Uniformity	离散一致结构
+Distrib SMul	分配数乘
+Double Centralizer	双中心化子
+Esakia Hom	Esakia 同态
+FGModule Repr	有限生成模的表示
+Has Antitone Basis	有递减基
+Is Measurably Generated	可测生成
+Ne Bot	非平凡滤子
+Tendsto Cofinite	沿余有限滤子收敛
+Frm	框架范畴
+Grp With Zero	带零群范畴
+HSpace	H 空间
+Has Countable Separating On	可数分离
+Has FPower Series On Ball	球上幂级数展开
+Has FPower Series Within On Ball	集合内球上幂级数展开
+Has FTaylor Series Up To	泰勒级数展开
+Has FTaylor Series Up To On	集合上泰勒级数展开
+Has Fibers	有纤维
+Has Finite FPower Series On Ball	球上有限幂级数
+Has Outer Approx Closed	闭集外逼近
+Has Rank Nullity	秩–零化度定理成立
+Has Solid Norm	实心范数
+Hereditarily Lindelof Space	遗传林德勒夫空间
+Heyt Alg	海廷代数范畴
+Num Den Same Deg	同次分子分母
+Homogeneous Submodule	齐次子模
+Homogeneous Subsemiring	齐次子半环
+Has Homotopy Cofiber	有同伦余纤维
+Category With Cofibrations	带余纤维化的范畴
+Category With Fibrations	带纤维化的范畴
+Category With Weak Equivalences	带弱等价的范畴
+Cofibration	余纤维化
+Cylinder	柱对象
+Is Good	好柱对象
+Fibration	纤维化
+Precylinder	预柱对象
+Prepath Object	预道路对象
+Is Two Sided	双边理想
+Lies Over	位于其上
+Idem Semiring	幂等半环
+Implicit Function Data	隐函数数据
+Incidence Algebra	关联代数
+Indep Matroid	独立集拟阵
+Harmonic Cont On Cl	闭包上调和连续
+Is Add Commutative	加法交换
+Is Add Cyclic	加法循环群
+Is Add Freiman Iso	加法弗雷曼同构
+Is Add Quantale	加法量子格
+Is Bounded SMul	有界数乘
+Is Club	闭无界集
+Is Extreme	极端子集
+Is Group Like Elem	类群元
+Is Isometric SMul	等距作用
+Is Mul Commutative	乘法交换
+Is Mul Freiman Hom	弗雷曼同态
+Is Mul Freiman Iso	弗雷曼同构
+Is Principal Ideal Ring	主理想环
+Is Quantale	量子格
+Is Semitopological Ring	半拓扑环
+Is Semitopological Semiring	半拓扑半环
+Is Sl2Triple	sl2 三元组
+Is Ultrametric Dist	超度量距离
+Is Unif Loc Doubling Measure	一致局部倍测度
+Is Valuative Topology	赋值拓扑
+Is ZLattice	ℤ 格
+Iterate Add Act	迭代加法作用
+Iterate Mul Act	迭代乘法作用
+Kleene Algebra	克莱尼代数
+Is Killing	Killing 李代数
+Semi Direct Sum	李代数半直和
+Is Triangularizable	可三角化
+Linear Weights	线性权
+Weight	李模的权
+Is Cartan Subalgebra	嘉当子代数
+Light Diagram	轻图
+Light Diagram'	轻图
+Line Deriv SMul	方向导数与数乘
+Linear Ordered Add Comm Group With Top	带顶的线性有序加法交换群
+Linear Ordered Add Comm Monoid With Top	带顶的线性有序加法交换幺半群
+Linear Ordered Comm Group With Zero	带零的线性有序交换群
+Linear Ordered Comm Monoid With Zero	带零的线性有序交换幺半群
+Is Finite Cartan	有限型嘉当矩阵
+Is Hadamard	阿达马矩阵
+Nondegenerate	非退化矩阵
+Transvection Struct	初等错切矩阵
+Is Nonloop	非环元
+Matroidᵣ	秩函数拟阵
+Spanning	生成集
+Measurable Add₂	加法联合可测
+Measurable Const SMul	常数数乘可测
+Measurable Div₂	除法联合可测
+Measurable Mul₂	乘法联合可测
+Countable Or Countably Generated	可数或可数生成
+Measurable Sub₂	减法联合可测
+AECover	几乎处处覆盖
+Add Content	可加内容
+Content	内容
+Levy Prokhorov	列维–普罗霍罗夫距离
+Has Temperate Growth	缓增测度
+Have Lebesgue Decomposition	勒贝格分解
+Inner Regular Compact LTTop	有限紧内正则
+Is Add Haar Measure	加法哈尔测度
+Is Haar Measure	哈尔测度
+SMul Invariant Measure	作用不变测度
+Simple Func	简单函数
+Tendsto In Distribution	依分布收敛
+Mem Trivialization Atlas	平凡化图册成员
+Pi Nat Embed	序列空间嵌入
+Snowflaking	雪花化
+Mfld Cat	流形范畴
+Extension Of	Baer 扩张
+Relations	模的关系
+Solution	关系的解
+Monoid With Zero	带零幺半群
+Monoid With Zero Hom	带零幺半群同态
+Mul Action With Zero	带零乘法作用
+Nat Pow Assoc	自然数幂结合
+No Zero Divisors	无零因子
+Non Unital CStar Algebra	非幺 C* 代数
+Non Unital Comm CStar Algebra	非幺交换 C* 代数
+Nonempty Fin Lin Ord	非空有限线性序范畴
+Nontrivially Normed Field	非平凡赋范域
+Normalization Monoid	正规化幺半群
+Normalized GCDMonoid	正规化 GCD 幺半群
+Is CMField	CM 域
+Is Totally Real	全实域
+Ordered Finpartition	有序有限划分
+Part Ord Emb	偏序嵌入范畴
+Period Pair	周期对
+Polish Space	波兰空间
+Is Monic Of Degree	给定次数的首一多项式
+Pre Quasiregular	预拟正则
+Pregroupoid	预群胚
+Preord	预序范畴
+Has Gaussian Law	高斯分布
+Is Cond Kernel CDF	条件核分布函数
+Is Markov Kernel	马尔可夫核
+Is Measurable Rat CDF	有理点可测分布函数
+Is SFinite Kernel	s 有限核
+Is Zero Or Markov Kernel	零核或马尔可夫核
+Profinite Add Grp	射影有限加法群
+Profinite Grp	射影有限群
+Properly Discontinuous SMul	真不连续作用
+Properly Discontinuous VAdd	真不连续加法作用
+Pseudo Epimorphism	伪满态射
+Pseudo Metric	伪度量
+Pseudo Metric Space	伪度量空间
+Quasi Iso At	在某次数处拟同构
+Quasispectrum Restricts	拟谱限制
+Arborescence	树状图
+Has Involutive Reverse	有对合反向
+Has Reverse	有反向箭头
+Schreier Graph	施赖尔图
+R0Space	R0 空间
+R1Space	R1 空间
+RKHS	再生核希尔伯特空间
+Ring Preordering	环预序
+Embedded G2	嵌入的 G2
+Is Anisotropic	各向异性
+Is Valued In	取值于子环
+Rooted Tree	有根树
+SFin Ker	s 有限核范畴
+SMul Con	数乘同余
+SMul With Zero	带零数乘
+N	非退化单形
+Nonsingular	非奇异单纯集
+S	单纯集的单形
+Strict Segal	严格 Segal 单纯集
+Strict Segal Core	严格 Segal 核
+Edge	截断单纯集的边
+Saturated Add Submonoid	饱和加法子幺半群
+Saturated Submonoid	饱和子幺半群
+Semifield	半域
+Semigroup With Zero	带零半群
+Semigrp	半群范畴
+Semilat Inf Cat	下半格范畴
+Semilat Sup Cat	上半格范畴
+Separately Continuous Add	加法分别连续
+Separately Continuous Mul	乘法分别连续
+Sequential	序列空间范畴
+Complete Equipartite Subgraph	完全均分子图
+Copy	子图副本
+Dart	有向边
+Is Bipartite With	二部图
+Is NClique	n 团
+Is Tree	树
+Is Circuit	回路
+Is Cycle	圈
+Is Hamiltonian Cycle	哈密顿圈
+Is Trail	迹
+Nil	空通道
+Slash Action	斜线作用
+Slash Invariant Form	斜线不变形式
+Smooth Partition Of Unity	光滑单位分解
+Stieltjes Function	斯蒂尔杰斯函数
+Strong Normalization Monoid	强正规化幺半群
+Strong Normalized GCDMonoid	强正规化 GCD 幺半群
+Has Det One	行列式为一
+Has Det Plus Minus One	行列式为正负一
+Is Arithmetic	算术子群
+Is Coideal	余理想
+Subtraction Comm Monoid	减法交换幺半群
+Subtraction Monoid	减法幺半群
+Summation Filter	求和滤子
+Has Support	求和滤子的支撑
+Le At Top	不超过余有限
+T0Space	T0 空间
+T1Space	T1 空间
+T3Space	T3 空间
+Clopens	既开又闭集
+Closeds	闭集
+Irreducible Closeds	不可约闭集
+Open Nhds Of	开邻域
+Is Scott	Scott 拓扑
+Total Complex Shape Symmetry	全复形形状对称
+Fin TM2	有限二型图灵机
+Cfg	图灵机格局
+TM2Computable Aux	二型图灵机可计算
+Tape	图灵机纸带
+Two P	双点集范畴
+UCompactly Generated Space	紧生成空间
+Ultrafilter	超滤子
+Uniform Continuous Const SMul	常数数乘一致连续
+Unique Diff Within At	唯一可微点
+Unitization	单位化
+Integers	赋值整数环
+Is Trivial On	在其上平凡
+Rank Le One	秩不超过一
+Valuative Rel	赋值关系
+Valued	赋值域
+Vitali Family	维塔利族
+Weierstrass Curve	魏尔斯特拉斯曲线
+Is Char Three JNe Zero NF	特征三 j 非零标准形
+Is Char Two JEq Zero NF	特征二 j 为零标准形
+Is Char Two JNe Zero NF	特征二 j 非零标准形
+Is Elliptic	椭圆曲线
+Is Minimal	极小模型
+Variable Change	变量替换
+With Lp	Lp 结构
+With Val	带赋值
+Zero At Infty Continuous Map	无穷远处为零的连续映射
+Category With Homology	有同调的范畴
+Preserves Left Homology Of	保持左同调
+Preserves Right Homology Of	保持右同调
+Is Coreflexive Pair	余自反对
+Is Split Coequalizer	分裂余等化子
+Is Split Equalizer	分裂等化子
+Has Cokernels	有余核
+Has Images	有像
+Has Iteration Of Shape	可迭代
+Has Kernels	有核
+Has Strong Epi Mono Factorisations	强满–单分解
+Multicospan Index	多重余跨度指标
+Multicospan Shape	多重余跨度形状
+Multispan Index	多重跨度指标
+Multispan Shape	多重跨度形状
+Preserves Colimits Of Shape	保持给定形状的余极限
+Preserves Colimits Of Size	保持给定大小的余极限
+Preserves Filtered Colimits Of Size	保持滤余极限
+Preserves Limits Of Shape	保持给定形状的极限
+Preserves Limits Of Size	保持给定大小的极限
+Reflects Colimits Of Shape	反映给定形状的余极限
+Reflects Colimits Of Size	反映给定大小的余极限
+Reflects Limits Of Shape	反映给定形状的极限
+Reflects Limits Of Size	反映给定大小的极限
+Prelax Functor	预松弛函子
+Prelax Functor Struct	预松弛函子结构
+Is Closed Under Map Obj	对映射对象封闭
+Snake Input	蛇引理输入
+Are Complementary	互补嵌入
+Is Rel Iff	关系等价嵌入
+Is Trunc GE	上截断嵌入
+Is Trunc LE	下截断嵌入
+Cont MDiff SMul	Cⁿ 数乘
+Continuous Alternating Map	连续交错映射
+Nonlinear Right Inverse	非线性右逆
+Continuous Multilinear Map	连续多重线性映射
+Equidecomp	等度分解
+Is Diameter	直径
+Is Tangent At	切于该点
+Exists Add Of LE	由小于等于得加法差
+Exists Mul Of LE	由小于等于得乘法商
+Faithful SMul	忠实作用
+General Schauder Basis	一般绍德尔基
+Archimedean Strata	阿基米德层
+Seed	哈恩嵌入种子
+Has FDeriv At Filter	沿滤子的弗雷歇导数
+Is Bounded Bilinear Map	有界双线性映射
+Is Central Scalar	中心数乘
+Is Local Frame On	局部标架
+Is Lprojection	L 投影
+Is Scalar Tower	数乘塔
+Is Cont Perf Pair	连续完美配对
+Is Finite Measure On Compacts	紧集上有限的测度
+Is Zero Or Probability Measure	零测度或概率测度
+Finite Spanning Sets In	有限测度生成集
+SFinite	s 有限测度
+Model With Corners	带角模型
+Nonarch Add Group Norm	非阿基米德群范数
+Nonarch Add Group Seminorm	非阿基米德群半范数
+Order Monoid With Zero Hom	带零有序幺半群同态
+Face	面
+Is Face Of	是其面
+Presheaf Of Modules	模预层
+Type₁	一型配对
+Semi Normed Grp₁	半赋范群范畴
+Semimodule Cat	半模范畴
+Sheaf Of Modules	模层
+Generating Sections	生成截面
+Tensorial At	在一点张量性
+Is SES	拓扑短正合列
+With Abs	带绝对值
+FTCFilter	微积分基本定理滤子
+Categorical Pullback	范畴拉回
+Cat Comm Sq Over	交换方块
+Chosen Pullback₃	选定的三元拉回
+Equiv	等价
+Order Top	有最大元的序
+Order Bot	有最小元的序
+Bounded Order	有界序
+Sup Hom	保上确界映射
+Inf Hom	保下确界映射
+Sup Bot Hom	保上确界与最小元映射
+Inf Top Hom	保下确界与最大元映射
+Mul Hom	乘法同态
+Compl	补运算
+Semilattice Sup	上半格
+Semilattice Inf	下半格
+Sub Neg Monoid	带减法与负元的幺半群
+Sup Set	上确界运算
+Inf Set	下确界运算
+Complete Semilattice Inf	完备下半格
+Complete Semilattice Sup	完备上半格
+Involutive Neg	对合取负
+Involutive Inv	对合求逆
+Sub Neg Zero Monoid	带零的减法幺半群
+Div Inv Monoid	带除法与逆的幺半群
+Div Inv One Monoid	带除法、逆与一的幺半群
+Conditionally Complete Partial Order Sup	条件完备偏序（上确界）
+Conditionally Complete Partial Order Inf	条件完备偏序（下确界）
+Conditionally Complete Linear Order Bot	有最小元的条件完备线性序
+Is Compl	互补
+Is Regular	正则元
+Is Closed	闭集
+Is Cont MDiff Riemannian Bundle	光滑黎曼丛
+Cont MDiff Section	Cⁿ 截面
+Cont MDiff Add	Cⁿ 加法
+Cont MDiff Mul	Cⁿ 乘法
+Cont MDiff Ring	Cⁿ 环
+Cont MDiff Map	Cⁿ 映射
+Modular Form	模形式
+Cusp Form	尖点形式
+Is Fundamental Domain	基本区域
+Order Sup Set	有序上确界运算
+Is Integral	整概形
+Has Law	具有分布
+Has Basis	有基
+Is Absolute Value	绝对值性质
+Archimedean	阿基米德性质
+Floor Ring	带取整的环
+Floor Semiring	带取整的半环
+Is Equiv	等价关系
+Is Trans	传递关系
+Is Preorder	预序关系
+Rel Embedding	关系嵌入
+Exists Hom Hom Comp Eq Comp Aux	辅助构造
+Units	单位群
+Is Domain	整环
+Add Comm Magma	加法交换原群
+Generalized Coheyting Algebra	广义余海廷代数
+Heyting Algebra	海廷代数
+Coheyting Algebra	余海廷代数
+Generalized Heyting Algebra	广义海廷代数
+# definitions, functions and inductive types (agent draft, candidate)
+AEMeasurable	几乎处处可测
+Ab	阿贝尔群范畴
+Abs Convex	绝对凸
+Abs Convex Open Sets	绝对凸开集
+Absolutely Continuous On Interval	区间上绝对连续
+Absorbent	吸收集
+Absorbs	吸收
+Acc Pt	聚点
+Hom Subtype	同态子类型
+Block Mem	块成员
+Is Block	块
+Is Multiply Preprimitive	多重预本原
+Is Multiply Pretransitive	多重预传递
+Is Topologically Transitive	拓扑传递
+Is Trivial Block	平凡块
+Is Primitive	本原
+Primitive Add Char	本原加法特征标
+Add Circle	加法圆周
+Endpoint Ident	端点等同
+Direct Limit	正向极限
+Quot	商
+Add Commute	加法交换
+Add Conj Classes	加法共轭类
+Add Dissociated	加法分离
+Is Finitely Presented	有限表现
+Is Virtually Add Cyclic	实质加法循环
+Residually Finite	剩余有限
+Add LECancellable	加法序可消
+M	构造载体
+Coprod	余积
+Exponent Exists	存在指数
+Monic	首一
+op	对偶
+unop	取消对偶
+Add Quantale	加法量子格
+Add Semiconj By	加法半共轭
+Commensurable	可公度
+Is Complement	互补子群
+Is Finitely Normally Generated	有限正规生成
+Is Subnormal	次正规
+index	指数
+Add Saturated	加法饱和
+Away Map	离开局部化映射
+Adic Completion	进制完备化
+Adic Cauchy Sequence	进制柯西序列
+Is Adic Cauchy	进制柯西
+Adjoin Pth Roots	添加 p 次根
+root	根
+Equilateral	正单形
+Excenter Exists	存在旁心
+Points With Circumcenter Index	带外心的点指标
+Affine Indep On	集合上仿射无关
+Affine Independent	仿射无关
+Parallel	平行
+SOpp Side	严格异侧
+SSame Side	严格同侧
+WOpp Side	弱异侧
+WSame Side	弱同侧
+Grows Polynomially	多项式增长
+Is Arith Frob At	算术弗罗贝尼乌斯元
+Cotangent	余切
+Cotangent Space	余切空间
+H1Cotangent	一阶余切同调
+ker	核
+Has Going Down	下行性质
+Has Going Up	上行性质
+Is Geometrically Reduced	几何既约
+Is Separably Generated	可分生成
+Is Transcendental Separable	超越可分
+Is Unramified At	在一点非分歧
+Model Of Has Coeffs	系数模型
+Quasi Finite At	在一点拟有限
+Transcendental	超越元
+Unramified	非分歧
+Weakly Quasi Finite At	在一点弱拟有限
+Zariskis Main Property	扎里斯基主定理性质
+Monics	首一多项式族
+Vars	变量
+Affine Scheme	仿射概形
+Affine Target Morphism Property	仿射目标态射性质
+Algebraic Cycle	代数闭链
+Is Weil Divisor	韦伊除子
+Geometrically Connected	几何连通
+Geometrically Integral	几何整
+Geometrically Reduced	几何既约
+Is Artinian Scheme	阿廷概形
+Is Scheme Theoretically Dominant	概形论支配
+Is Zariski Local At Source	源上扎里斯基局部
+Is Zariski Local At Target	目标上扎里斯基局部
+Ringed Space	环化空间
+Affine Zariski Site	仿射扎里斯基位
+Birational Over	其上双有理
+trans	复合
+Ell Adic Cohomology	ℓ 进上同调
+Is Germ Injective At	在一点芽单射
+Is Rational Over	其上有理
+Modules	模范畴
+ι	包含态射
+Pro Et	射影平展位
+Rational Map	有理映射
+basic Open	基本开集
+hom Of LE	包含态射
+Smooth Of Relative Dimension	给定相对维数的光滑
+map	映射
+Localizations	局部化
+Valuative Comm Sq	赋值交换方块
+morphism Restrict	态射限制
+structure Sheaf In Type	结构层
+Algebraic Indep On	集合上代数无关
+Algebraic Independent	代数无关
+obj	对象
+Degeneracies Vanish	退化消失
+Higher Faces Vanish	高阶面消失
+PInfty	无穷投影
+Ample Set	充足集
+Analytic On	集合上解析
+Analytic On Nhd	邻域上解析
+Analytic Within At	集合内该点解析
+Antilipschitz With	反利普希茨
+Antisymmetrization	反对称化
+Antitone	单调递减
+Antitone On	集合上单调递减
+Antivary	反向变化
+Antivary On	集合上反向变化
+Approximates Linear On	集合上近似线性
+Finite Element	有限元
+Finite Residue Field	有限剩余域
+As Bool Alg	作为布尔代数
+As Bool Ring	作为布尔环
+Associated	相伴
+Associates	相伴类
+Factor Set	因子集
+Is Big O	大 O
+Is Big OWith	带常数的大 O
+Is Equivalent	渐近等价
+Is Little O	小 o
+Is Theta	Θ 同阶
+Is Theta TVS	拓扑向量空间中的 Θ
+Superpolynomial Decay	超多项式衰减
+Augmented Simplex Category	增广单纯形范畴
+BDe Rham Plus	德拉姆周期环
+Baire Measurable Set	贝尔可测集
+Barrelled Space	桶空间
+Bdd Above	有上界
+Bdd Below	有下界
+Hom2	二态射
+Booleanisation	布尔化
+Born	有界化范畴
+Is Cobounded	余有界
+Is Von NBounded	冯·诺依曼有界
+Bounded Random	有界随机
+Bounded Variation On	集合上有界变差
+Integrable	可积
+RCond	正则条件
+Is Henstock	亨斯托克划分
+Is Subordinate	从属
+Continuous Riemannian Metric	连续黎曼度量
+CPolynomial At	在一点收敛多项式
+CPolynomial On	集合上收敛多项式
+CSA	中心单代数
+CStar Matrix	C* 矩阵
+Is Inaccessible	不可达基数
+Is Strong Prelimit	强前极限
+Sharply LT	严格小于
+Is Cardinal Filtered And Has Cardinal LT	基数滤且有更小基数
+aleph0	阿列夫零
+lift	提升
+ord	序数
+AB4Of Size	AB4 公理
+AB4Star Of Size	AB4* 公理
+AB5Of Size	AB5 公理
+Ext	扩张群
+comp	复合
+Preradical	预根
+Pseudo Equal	伪相等
+Pseudoelement	伪元素
+E	谱对象项
+Is First Quadrant	第一象限
+Is Third Quadrant	第三象限
+Has First Page Computation	首页可计算
+cycles	闭链
+opcycles	余闭链
+δ	连接态射
+Torsion Theory	挠理论
+coimage	余像
+image	像
+Core Hom Equiv Unit Counit	伴随的单位与余单位数据
+Core Unit Counit	单位与余单位
+Are Equalized By Localization	被局部化等化
+hom	态射
+left	左对象
+right	右对象
+As Small	小化
+Bicartesian Sq	双笛卡尔方块
+Hom₂	二态射
+Has Abs Left Kan Extension	有绝对左 Kan 扩张
+Has Abs Left Kan Lift	有绝对左 Kan 提升
+Commute With	与之交换
+Comonad Bicat	余单子双范畴
+Bimon	双幺半群范畴
+Cardinal Directed Poset	基数有向偏序集
+Prop Set With Top	带顶的命题集
+Free Refl	自由自反范畴
+Free Refl Rel	自由自反关系
+of	构造
+Cat Center	范畴中心
+Cat Enriched Ordinary	范畴充实的普通范畴
+Center	中心
+Creates Limit Of Is Cosplit Pair	为余分裂对创造极限
+Has Equalizer Of Is Cosplit Pair	余分裂对有等化子
+Preserves Limit Of Is Coreflexive Pair	保持余自反对的极限
+Preserves Limit Of Is Cosplit Pair	保持余分裂对的极限
+Reflects Limit Of Is Cosplit Pair	反映余分裂对的极限
+Composable Arrows	可复合箭头列
+Connected Components	连通分支
+Component	分支
+Conv	卷积
+Cosimplicial Object	余单纯对象
+Augmented	增广
+Truncated	截断
+Costructured Arrow	余结构箭头
+Is Universal	泛
+Countable AB4	可数 AB4
+Countable AB4Star	可数 AB4*
+Hom As Type	态射类型
+Saturate	饱和化
+Decomposed	分解
+Deterministic	确定性态射
+Dinat Trans	双自然变换
+Has Conical Limit	有锥极限
+Has Conical Limits Of Shape	有给定形状的锥极限
+First Obj	第一对象
+Second Obj	第二对象
+Exponential Ideal	指数理想
+Extremal Epi	极端满态射
+As Type	作为类型
+Obj As Type	对象类型
+Forget Enrichment	遗忘充实
+Dense At	在一点稠密
+Has Pointwise Left Derived Functor At	在一点有逐点左导出函子
+Has Pointwise Left Kan Extension	有逐点左 Kan 扩张
+Has Pointwise Left Kan Extension At	在一点有逐点左 Kan 扩张
+Has Pointwise Right Derived Functor At	在一点有逐点右导出函子
+Has Pointwise Right Kan Extension	有逐点右 Kan 扩张
+Has Pointwise Right Kan Extension At	在一点有逐点右 Kan 扩张
+Has Weighted Lim Flip Obj	有翻转加权极限
+Has Weighted Lim Obj	有加权极限
+Is Cocartesian	余笛卡尔
+Is Cosplit Pair	余分裂对
+Is Eventually Constant From	从某处起最终恒定
+Is Eventually Constant To	到某处为止最终恒定
+Is Fibered	纤维化函子
+Is Mittag Leffler	米塔-列夫勒条件
+Is Pre Fibered	预纤维化函子
+Is Represented By	由之表示
+Is Strongly Cocartesian	强余笛卡尔
+Is Pointwise Left Kan Extension	逐点左 Kan 扩张
+Is Pointwise Left Kan Extension At	在一点逐点左 Kan 扩张
+Left TExact	左 t 正合
+Partial Left Adjoint Source	部分左伴随的定义域
+Partial Right Adjoint Source	部分右伴随的定义域
+Preserves Effective Epi Families	保持有效满态射族
+Preserves Finite Effective Epi Families	保持有限有效满态射族
+Preserves Pairwise Pullbacks	保持两两拉回
+Preserves Pointwise Left Kan Extension	保持逐点左 Kan 扩张
+Preserves Pointwise Right Kan Extension	保持逐点右 Kan 扩张
+Reflects Effective Epi Families	反映有效满态射族
+Reflects Effective Epis	反映有效满态射
+Reflects Epimorphisms	反映满态射
+Reflects Finite Effective Epi Families	反映有限有效满态射族
+Reflects Monomorphisms	反映单态射
+Is Pointwise Right Kan Extension	逐点右 Kan 扩张
+Is Pointwise Right Kan Extension At	在一点逐点右 Kan 扩张
+Right TExact	右 t 正合
+ess Image	本质像
+pullback	拉回
+whisker Left	左须化
+whisker Right	右须化
+Functorial	函子性
+Cofan Map Obj Fun	映射对象余扇
+Has Good Tensor Tensor₂₃	良好的三重张量（后结合）
+Has Good Tensor₁₂Tensor	良好的三重张量（前结合）
+Has Good Trifunctor₁₂Obj	良好的三元函子（前结合）
+Has Good Trifunctor₂₃Obj	良好的三元函子（后结合）
+Has Tensor	有张量积
+Has Tensor₄Obj Ext	四重张量的扩张性
+tensor Obj	张量对象
+map Obj	映射对象
+Graded Object With Shift	带平移的分次对象
+Covers	覆盖
+Covers Top	覆盖终对象
+Has Enough Points	有足够多点
+Is Preserved By	被之保持
+Is Generating	生成
+W	层化弱等价
+Grpd	群胚范畴
+Has Cardinal Filtered Generator	有基数滤生成元
+Has Codetector	有余检测子
+Has Coseparator	有余分离子
+Has Detector	有检测子
+Has Ext	有扩张群
+Has Global Sections Functor	有整体截面函子
+Has Pullbacks Of Inclusions	有包含的拉回
+Has Split Coequalizer	有分裂余等化子
+Has Split Equalizer	有分裂等化子
+Has Subobject Classifier	有子对象分类子
+Has Weak Sheafify	有弱层化
+Induced Wide Category	诱导宽子范畴
+Internally Projective	内投射
+Is Artinian Object	阿廷对象
+Is Cardinal Pure	基数纯
+Is Codetector	余检测子
+Is Coseparator	余分离子
+Is Detector	检测子
+Is Eventually Constant	最终恒定
+Is Finitely Presentable	有限可表现
+Is Isomorphic	同构
+Is Van Kampen	范坎彭推出
+Is Separator	分离子
+Is Sifted	筛滤范畴
+Is Skeleton Of	骨架
+Is Subterminal	亚终对象
+Is Universal Colimit	泛余极限
+Is Van Kampen Colimit	范坎彭余极限
+Join	联结范畴
+Jointly Reflect Epimorphisms	联合反映满态射
+Jointly Reflect Monomorphisms	联合反映单态射
+Large Category	大范畴
+Lifts To Colimit	提升到余极限
+Lifts To Limit	提升到极限
+Binary Cofan	二元余扇
+inl	左内射
+inr	右内射
+Binary Coproduct Disjoint	二元余积不交
+Binary Fan	二元扇
+fst	第一投影
+snd	第二投影
+Cofan	余扇
+inj	内射
+Cofan Types	类型余扇
+Cofork	余叉
+ofπ	由投影构造
+π	投影态射
+Cokernel Cofork	余核余叉
+Coproduct Disjoint	余积不交
+Cotrident	余三叉
+Cowedge	余楔
+Fan	扇
+Fork	叉
+ofι	由包含构造
+Has Binary Coproduct	有二元余积
+Has Binary Product	有二元积
+Has Biproducts Of Shape	有给定形状的双积
+Has Coend	有余端
+Has Coequalizer	有余等化子
+Has Coequalizers	有余等化子
+Has Cofiltered Limits Of Size	有余滤极限
+Has Cokernel	有余核
+Has Coproduct	有余积
+Has Coproducts Of Shape	有给定形状的余积
+Has Coreflexive Equalizers	有余自反等化子
+Has Equalizer	有等化子
+Has Equalizers	有等化子
+Has Finite Wide Pullbacks	有有限宽拉回
+Has Finite Wide Pushouts	有有限宽推出
+Has Image Maps	有像映射
+Has Multicoequalizer	有多重余等化子
+Has Multiequalizer	有多重等化子
+Has Product	有积
+Has Products Of Shape	有给定形状的积
+Has Pushouts	有推出
+Has Reflexive Coequalizers	有自反余等化子
+Has Strong Epi Images	有强满像
+Has Weak Equalizer	有弱等化子
+Has Weighted Limit	有加权极限
+Has Wide Coequalizer	有宽余等化子
+Has Wide Equalizer	有宽等化子
+Has Wide Pullback	有宽拉回
+Has Wide Pullbacks	有宽拉回
+Has Wide Pushout	有宽推出
+Is IPCOf Shape	积与余极限交换
+to	入射态射
+from	出射态射
+Kernel Fork	核叉
+Multicofork	多重余叉
+Multifork	多重叉
+Symm Struct	对称结构
+Preserves Biproducts Of Shape	保持给定形状的双积
+Preserves Cofiltered Limits Of Size	保持余滤极限
+Preserves Colimit₂	保持二元余极限
+Preserves Limit₂	保持二元极限
+Preserves Well Order Continuous Of Shape	保持良序连续
+Reflects Cofiltered Limits Of Size	反映余滤极限
+Reflects Filtered Colimits Of Size	反映滤余极限
+Reflexive Cofork	自反余叉
+desc	下降映射
+Trident	三叉
+Walking Cospan	余跨度形状
+Walking Multicospan	多重余跨度形状
+Walking Multispan	多重跨度形状
+Walking Pair	二元形状
+Walking Parallel Family	平行族形状
+Walking Parallel Pair	平行对形状
+Walking Parallel Pair Hom	平行对形状的态射
+Walking Reflexive Pair	自反对形状
+Walking Span	跨度形状
+Wedge	楔
+Weighted Cone	加权锥
+Wide Pullback Cone	宽拉回锥
+Wide Pullback Shape	宽拉回形状
+Wide Pushout Shape	宽推出形状
+biprod	二元双积
+biproduct	双积
+coequalizer	余等化子
+cokernel	余核
+colimit	余极限
+coprod	二元余积
+equalizer	等化子
+initial	始对象
+kernel	核
+limit	极限
+pi Obj	积对象
+prod	二元积
+diagonal Obj	对角对象
+pushout	推出
+sigma Obj	余积对象
+terminal	终对象
+Has Small Localized Shifted Hom	有小的局部化平移态射
+Lifting₃	三元提升
+Lifting₄	四元提升
+Small Shifted Hom	小平移态射
+Derives	可导出
+Is Localized Fully Faithful	局部化后完全忠实
+Markov Category	马尔可夫范畴
+Mat	矩阵范畴
+Meq	匹配族
+Creates Colimit Of Is Split Pair	为分裂对创造余极限
+Has Coequalizer Of Is Split Pair	分裂对有余等化子
+Preserves Colimit Of Is Reflexive Pair	保持自反对的余极限
+Preserves Colimit Of Is Split Pair	保持分裂对的余极限
+Reflects Colimit Of Is Split Pair	反映分裂对的余极限
+Factors	穿过
+arrow	箭头
+Transported	迁移的幺半结构
+tensorμ	张量交换态射
+Monoidal Single Obj	单对象幺半范畴
+Codescends Along	沿之余下降
+Functors Inverting	使之可逆的函子
+Has Functorial Factorization	有函子性分解
+Has Right Calculus Of Fractions	右分式演算
+Has Small Object Argument	小对象论证
+Is Compatible With Triangulation	与三角结构相容
+Is Inverted By	被之逆转
+Is Local At Source	源上局部
+Is Local At Target	目标上局部
+Is Stable Under Associator	对结合子稳定
+Is Stable Under Colimits Of Shape	对余极限稳定
+Is Stable Under Comonoid	对余幺半稳定
+Is Stable Under Coproducts	对余积稳定
+Is Stable Under Coproducts Of Shape	对给定形状的余积稳定
+Is Stable Under Filtered Colimits	对滤余极限稳定
+Is Stable Under Finite Products	对有限积稳定
+Is Stable Under Limits Of Shape	对极限稳定
+Is Stable Under Products Of Shape	对积稳定
+Is Stable Under Transfinite Composition	对超限复合稳定
+Is Stable Under Transfinite Composition Of Shape	对给定形状的超限复合稳定
+Is Stable Under Unitor	对单位子稳定
+Left Fraction₃	左分式三元组
+Respects	尊重
+Respects Iso	尊重同构
+Respects Left	左尊重
+Respects Right	右尊重
+Right Fraction₂	右分式对
+Under	其下
+inverse Image	逆像
+isomorphisms	同构
+monomorphisms	单态射
+K	构造辅助
+Contains Unit	包含单位
+Inherited From Source	从源继承
+Inherited From Target	从目标继承
+Is	满足
+Is Closed Under Cardinal Filtered Colimits	对基数滤余极限封闭
+Is Closed Under Cokernels	对余核封闭
+Is Closed Under Finite Colimits	对有限余极限封闭
+Is Closed Under Finite Coproducts	对有限余积封闭
+Is Closed Under Finite Limits	对有限极限封闭
+Is Closed Under Finite Products	对有限积封闭
+Is Closed Under Kernels	对核封闭
+Is Codetecting	余检测
+Is Conservative Family Of Points	保守点族
+Is Coseparating	余分离
+Is Detecting	检测
+Is Stable Under Shift By	对给定平移稳定
+Is Strong Generator	强生成元
+Is Triangulated Closed₁	三角封闭（一）
+Is Triangulated Closed₂	三角封闭（二）
+Is Triangulated Closed₃	三角封闭（三）
+Is Verdier Left Localizing	韦尔迪耶左局部化
+Is Verdier Right Localizing	韦尔迪耶右局部化
+Tensor LE	张量不超过
+D₁	正交反射第一步
+is Mono	单
+Makes Over Arrow	构造其上箭头
+Yoneda Collection	米田集族
+Pairwise	两两
+Paths	道路范畴
+Is Natural SMul	自然数乘
+Is Strongly Separated For	强分离
+Is Strongly Sheaf For	强层条件
+presieve₀	预筛
+Right Freyd	右弗雷德范畴
+Generates	生成
+Is Stable Under Sup	对上确界稳定
+Subsheaf Closure	子层闭包
+Preserves Pullbacks Of Inclusions	保持包含的拉回
+One Cocycle	一上闭链
+Presieve	预筛
+Bind Struct	绑定结构
+Cover By Image Structure	像覆盖结构
+Factors Thru Along	沿之穿过
+Family Of Elements	元素族
+Is Amalgamation	粘合
+Functor Pushforward Structure	函子推前结构
+Is Separated For	分离
+Is Sheaf For	满足层条件
+Profunctor	剖函子
+Is Prestack For	对之为预叠
+Is Stack	叠
+Is Stack For	对之为叠
+Quiv	箭图范畴
+Refl Quiv	自反箭图范畴
+Representably Coflat	可表示余平坦
+H	层上同调
+Is Constant	常值
+over	其上
+Shifted Hom	平移态射
+homology	同调
+Acyclic	无圈
+Antiperiodic	反周期
+As Module	作为模
+At Prime	在素理想处
+Aux Gluing Struct	辅助粘合结构
+Away	离开局部化
+Bifibrant Object	双纤维对象
+Bijective	双射
+Boundary GE	上边界
+Boundary LE	下边界
+Bounded At Filter	沿滤子有界
+Bounded Formula	有界公式
+Bourbakiℝ	布尔巴基实数
+CG	紧生成
+CPRank Max	张量秩上界
+CPRank Max1	秩一张量
+Canonical Decomp	典范分解
+Cardinal Generate Sets	基数生成集
+Cau Seq	柯西序列
+Cauchy	柯西性（滤子）
+Cauchy Filter	柯西滤子
+Character Module	特征标模
+Circle	单位圆
+Circle Integrable	圆周可积
+Closed Under	封闭
+Closed Under Restriction	对限制封闭
+Cochain	上链
+Cochain Complex	上链复形
+Cocycle	上闭链
+Codisjoint	余不交
+Coequalizer	余等化子
+Cofibrant Brown Factorization	余纤维布朗分解
+Cofibrant Object	余纤维对象
+Cofinite Topology	余有限拓扑
+Colex	余字典序
+Collinear	共线
+Color Focused	色聚焦
+Comm Applicative	交换应用函子
+Commutator Ring	换位子环
+Commute	交换
+Comp Haus	紧豪斯多夫空间范畴
+Compact Coherentification	紧凝聚化
+Compact Convergence CLM	紧收敛连续线性映射
+Compactum	紧统
+Complementeds	有补元
+Computable In	相对可计算
+Computable Pred	可计算谓词
+Computable₂	二元可计算
+Computation	计算
+Concave On	集合上凹
+Condensed	凝聚对象
+Condensed Mod	凝聚模
+Condensed Set	凝聚集合
+Conformal At	在一点共形
+Congruent	全等
+Conj Act	共轭作用
+Constants	常数符号
+Cont Diff At	在一点 Cⁿ
+Cont Diff On	集合上 Cⁿ
+Cont Diff Within At	在集合内一点 Cⁿ
+Cont Diff Within At Prop	在集合内一点 Cⁿ 性质
+Cont MDiff At	在一点流形 Cⁿ
+Cont MDiff Const SMul	常数数乘为流形 Cⁿ
+Cont MDiff Inv₀	求逆为流形 Cⁿ
+Cont MDiff On	集合上流形 Cⁿ
+Cont MDiff Within At	在集合内一点流形 Cⁿ
+Continuous At	在一点连续
+Continuous Eval	求值连续
+Continuous On	集合上连续
+Continuous Within At	在集合内一点连续
+Contracting With	压缩映射
+Convex Independent	凸无关
+Coplanar	共面
+Core Plots On	核心图形
+Corner	角
+Cospherical	共球
+Costructured Arrow Downwards	向下余结构箭头
+Countable Generate Sets	可数生成集
+Cov By	覆盖关系
+Cov By SMul	数乘覆盖
+Cov By VAdd	加法作用覆盖
+Curve Integrable	曲线可积
+Cycle	循环
+Cyclotomic Field	分圆域
+Cyclotomic Ring	分圆环
+DMatrix	依赖矩阵
+DSmooth	微分同胚学光滑
+Dedekind Cut	戴德金分割
+Definable Set	可定义集
+Deg Lex	分次字典序
+Dense Range	值域稠密
+Depends On	依赖于
+Differentiable At	在一点可微
+Differentiable Within At	在集合内一点可微
+Dihedral Group	二面体群
+Dioph	丢番图集
+Dioph Fn	丢番图函数
+Dir Sup Closed	有向上确界封闭
+Dir Sup Closed On	集合上有向上确界封闭
+Dir Sup Inacc	有向上确界不可达
+Dir Sup Inacc On	集合上有向上确界不可达
+Directed On	集合上有向
+Dirichlet Character	狄利克雷特征标
+Disjoint	不交
+Divided Power Algebra	除幂代数
+Divisible Hull	可除包
+Dom Add Act	定义域加法作用
+Dom Mul Act	定义域乘法作用
+Dual Number	对偶数
+Dvd Not Unit	真因子
+Dyck Step	戴克步
+ECanonical Decomp	扩展典范分解
+EInt	扩展整数
+ENNReal	扩展非负实数
+ENat	扩展自然数
+Elementarily Equivalent	初等等价
+Emb	嵌入
+Equalizer Condition	等化子条件
+Equicontinuous	等度连续
+Equicontinuous At	在一点等度连续
+Equicontinuous On	集合上等度连续
+Equicontinuous Within At	在集合内一点等度连续
+Equivalent	等价
+Ergodic SMul	遍历作用
+Euclidean Quadrant	欧氏象限
+Euler Char Signs	欧拉示性数符号
+Even	偶
+Eventually	最终成立
+Eventually Const	最终恒定
+Eventually Empty Or Univ	最终为空或全集
+Eventually Eq	最终相等
+Eventually Eq Set	集合最终相等
+Eventually LE	最终不大于
+Eventually Subset	最终包含于
+Exact At	在某次数处正合
+Exp Char	指数特征
+FGAlg Cat	有限生成代数范畴
+FGAlg Cat Skeleton	有限生成代数范畴骨架
+FGEquiv	有限生成等价
+FGModule Cat	有限生成模范畴
+FP	有限乘积集
+FS	有限和集
+Factors Through	穿过
+Factors Through Localization	穿过局部化
+Fermat Last Theorem For	费马大定理（给定指数）
+Fermat Last Theorem With	费马大定理（给定环）
+Fibrant Brown Factorization	纤维布朗分解
+Fibrant Object	纤维对象
+Field Axiom	域公理
+Fin2	有限类型二
+Fin Trdeg	有限超越次数
+Finite Adele Ring	有限阿代尔环
+Finite Dimensional Order	有限维序
+Finite Height	有限高度
+Finite Inter	有限交封闭
+Finite Multiplicity	有限重数
+Finite Ring Krull Dim	有限克鲁尔维数
+Fix	不动点组合子
+Fixed Det Matrix	固定行列式矩阵
+Formal Multilinear Series	形式多重线性级数
+Fourier Inv SMul	傅里叶逆与数乘
+Fourier SMul	傅里叶与数乘
+Fractional Operation	分数运算
+Frechet Urysohn Space	弗雷歇–乌雷松空间
+Frequently	频繁成立
+From Types	由类型族构造
+GComm Monoid	分次交换幺半群
+GComm Ring	分次交换环
+GComm Semiring	分次交换半环
+GSMul	分次数乘
+Galois Connection	伽罗瓦连接
+Gaussian Int	高斯整数
+Gdistrib Mul Action	分次分配乘法作用
+Generalizing Map	一般化映射
+Generate Sets	生成集
+Generated By Top Cat	生成拓扑空间范畴
+Germ	芽
+Grade Max Order	带最大元的分级序
+Graded Tensor Product	分次张量积
+HNNExtension	HNN 扩张
+HVAdd	异质加法作用
+HVertex Operator	异质顶点算子
+Hahn Module	哈恩模
+Hamming	汉明空间
+Harmonic At	在一点调和
+Harmonic On Nhd	邻域上调和
+Has Besicovitch Covering	贝西科维奇覆盖性质
+Has Compact Mul Support	乘法支撑紧
+Has Compact Support	支撑紧
+Has Deriv At Filter	沿滤子的导数
+Has Deriv Within At	在集合内一点的导数
+Has Explicit Finite Coproduct	有显式有限余积
+Has Explicit Pullbacks Of Inclusions	有显式包含拉回
+Has FDeriv Within At	在集合内一点的弗雷歇导数
+Has FPower Series At	在一点幂级数展开
+Has FPower Series Within At	在集合内一点幂级数展开
+Has Finite FPower Series At	在一点有限幂级数
+Has Finite Mul Support	乘法支撑有限
+Has Finite Support	支撑有限
+Has Gradient At	在一点梯度
+Has Gradient At Filter	沿滤子的梯度
+Has Gradient Within At	在集合内一点梯度
+Has Infs	有下确界
+Has Left Inverse	有左逆
+Has Line Deriv At	在一点方向导数
+Has Line Deriv Within At	在集合内一点方向导数
+Has Lines	有直线
+Has MFDeriv At	在一点流形导数
+Has MFDeriv Within At	在集合内一点流形导数
+Has Mem Or Inv Mem	元素或其逆属于之
+Has Mem Or Neg Mem	元素或其负属于之
+Has No Loop	无环
+Has Open Lower Sections	下截面为开集
+Has Points	有点
+Has Prod	乘积收敛
+Has Prod Locally Uniformly	乘积局部一致收敛
+Has Prod Locally Uniformly On	集合上乘积局部一致收敛
+Has Prod Uniformly	乘积一致收敛
+Has Prod Uniformly On	集合上乘积一致收敛
+Has Right Inverse	有右逆
+Has Small Inductive Dimension LT	小归纳维数小于
+Has Strict Deriv At	在一点严格导数
+Has Strict FDeriv At	在一点严格弗雷歇导数
+Has Sum Locally Uniformly	级数局部一致收敛
+Has Sum Locally Uniformly On	集合上级数局部一致收敛
+Has Sum Uniformly	级数一致收敛
+Has Sum Uniformly On	集合上级数一致收敛
+Has Sups	有上确界
+Has Uncurry	可反柯里化
+Heart	心
+Hecke Coset	赫克陪集
+Hecke Coset Module	赫克陪集模
+Henselian Local Ring	亨泽尔局部环
+Hereditary	遗传
+Hilbert Space	希尔伯特空间
+Ho Cat	同伦范畴
+Holder Conjugate	赫尔德共轭指数
+Holder On With	集合上赫尔德连续
+Holor	全张量
+Holor Index	全张量指标
+Homogeneous Ideal	齐次理想
+Homogeneous Localization	齐次局部化
+Homogenization	齐次化
+Homological Complex Up To Quasi Iso	拟同构意义下的同调复形
+Homological Complex₂	双复形
+Homotopic	同伦
+Idem Comm Semiring	幂等交换半环
+Iff	当且仅当
+Imp	蕴含
+Inc	递增
+Inf Irred	下确界不可约
+Inf Prime	下确界素
+Infinite Dimensional Order	无限维序
+Injective2	二元单射
+Inner Product Spaceable	可赋内积
+Inseparable	不可分
+Interval	区间
+Interval Integrable	区间可积
+Invariant Basis Number	不变基数性质
+Inverse System	逆系统
+Irrational	无理数
+Is Add Conj	加法共轭
+Is Add Foelner	加法弗尔纳
+Is Add Klein Four	加法克莱因四元群
+Is Add PGroup	加法 p 群
+Is Add Unit	加法单位
+Is Algebraic	代数元
+Is Almost Integral	几乎整
+Is Antichain	反链
+Is Approximate Add Subgroup	近似加法子群
+Is Approximate Subgroup	近似子群
+Is Approximate Unit	近似单位
+Is Artinian	阿廷
+Is Artinian Ring	阿廷环
+Is Associated Prime	相伴素理想
+Is Atom	原子
+Is Azumaya	东屋代数
+Is Bilinear Map	双线性映射
+Is Bounded Under	在映射下有界
+Is CHSHTuple	CHSH 元组
+Is Cadlag	右连续左极限
+Is Caglad	左连续右极限
+Is Cau Seq	柯西序列
+Is Clopen	既开又闭
+Is Coatom	余原子
+Is Coatomistic	余原子化
+Is Cobounded Under	在映射下余有界
+Is Codirected Order	余有向序
+Is Cofibrant	余纤维
+Is Cofinal For	对之共尾
+Is Coinitial For	对之共始
+Is Comm Jordan	交换若尔当
+Is Compact Element	紧元
+Is Compact Open Covered	紧开覆盖
+Is Complemented	有补
+Is Conformal Map	共形映射
+Is Conj	共轭
+Is Conj Root	共轭根
+Is Convex Comb Comm	凸组合交换
+Is Corner	角
+Is Corner Free	无角
+Is Coskeletal	余骨架
+Is Covering Map On	集合上覆叠映射
+Is Cycle On	集合上的轮换
+Is Cyclically Reduced	循环约化
+Is Decomp On	集合上的分解
+Is Diff Immersion At	在一点微分浸入
+Is Dvd Sequence	整除序列
+Is Dyn Cover Of	动力覆盖
+Is Dyn Net In	动力网
+Is Edge Cut	边割
+Is Elementary	初等
+Is Elliptic Sequence	椭圆序列
+Is Equipartition	均分
+Is Euler	欧拉
+Is Evenly Covered	均匀覆盖
+Is Existential	存在公式
+Is Exp Cmp Filter	指数比较滤子
+Is Exposed	暴露子集
+Is Ext Tangent At	在一点外切
+Is Extr Filter	沿滤子的极值
+Is Extr On	集合上的极值
+Is Extreme Pt	极端点
+Is Fibrant	纤维
+Is Finite Length	有限长度
+Is Fixed Pt	不动点
+Is Foelner	弗尔纳
+Is Formally Real	形式实
+Is Fractional	分式理想
+Is Fraisse	弗拉伊塞类
+Is Fraisse Limit	弗拉伊塞极限
+Is Frobenius	弗罗贝尼乌斯
+Is Fundamental Discr	基本判别式
+Is GLB	最大下界
+Is Generic Point	一般点
+Is Greatest	最大元
+Is Gδ	Gδ 集
+Is Hecke Triple	赫克三元组
+Is Hilbert Sum	希尔伯特和
+Is Homogeneous	齐次
+Is Id	恒等
+Is Idempotent Elem	幂等元
+Is Increasing Approximate Unit	递增近似单位
+Is Inertia Field	惯性域
+Is Inertia Ring	惯性环
+Is Init Seg	初始段
+Is Int Cast Apply Eq SMul	整数嵌入作用等于数乘
+Is Int Tangent At	在一点内切
+Is Integer	整数
+Is Integral Curve	积分曲线
+Is Integral Curve At	在一点积分曲线
+Is Integral Curve On	集合上积分曲线
+Is Integrally Closed	整闭
+Is Integrally Closed In	在其中整闭
+Is Invariant Subfield	不变子域
+Is Isotypic	同型
+Is Isotypic Of Type	给定类型的同型
+Is Jordan	若尔当
+Is KInjective	K 内射
+Is KProjective	K 投射
+Is Klein Four	克莱因四元群
+Is LUB	最小上界
+Is Least	最小元
+Is Levi Civita Connection	列维-奇维塔联络
+Is Lie Tower	李代数塔
+Is Liouville	刘维尔数
+Is Local Diffeomorph At	在一点局部微分同胚
+Is Local Extr	局部极值
+Is Local Extr On	集合上局部极值
+Is Local Homeomorph On	集合上局部同胚
+Is Local Max	局部极大
+Is Local Max On	集合上局部极大
+Is Local Min On	集合上局部极小
+Is Locally Closed At	在一点局部闭
+Is Locally Constant	局部常值
+Is Loop At	在一点为环
+Is MIntegral Curve At	在一点流形积分曲线
+Is MIntegral Curve On	集合上流形积分曲线
+Is Max	极大元
+Is Max Chain	极大链
+Is Max Filter	沿滤子的极大
+Is Max On	集合上的极大
+Is Maximal	极大
+Is Meagre	贫集
+Is Min On	集合上的极小
+Is Morita Equivalent	森田等价
+Is NPow Apply Eq Iterate	幂作用等于迭代
+Is Nat Cast Apply Eq SMul	自然数嵌入作用等于数乘
+Is Nonarchimedean	非阿基米德
+Is Nonarchimedean Local Field	非阿基米德局部域
+Is Nonloop At	在一点非环
+Is Nonstrict Strict Order	非严格与严格序
+Is Not Unital	非幺
+Is Oka	冈性质
+Is Perfect	完满集
+Is Periodic Pt	周期点
+Is Plot	曲面片
+Is Prenex	前束范式
+Is Primary	准素
+Is QF	无量词
+Is Radial	径向
+Is Radical	根理想
+Is Reflection	反射
+Is Relational	关系语言
+Is Semiconjugacy	半共轭
+Is Skew Primitive Elem	斜本原元
+Is Strictly Supported Outside	严格支撑于外
+Is Supported Outside	支撑于外
+Is Swap	对换
+Is Tangent	相切
+Is Three Cycle	三轮换
+Is Torsion Quot	挠商
+Is Ultrahomogeneous	超齐性
+Is Uniquely Decodable	唯一可解码
+Is Vanishing On	在其上消失
+Is Very Good	非常好
+Is Virtually Cyclic	实质循环
+Is Wide	宽
+LEComap	逆像不大于
+LEInfty	不大于无穷
+Lex	字典序
+Lift Prop At	在一点提升性质
+Lift Prop On	集合上提升性质
+Liftp	谓词提升
+Lim Zero	极限为零
+Loopless	无环拟阵
+Minimal Axioms	最小公理
+Models Bounded Formula	满足有界公式
+Nodup	无重复
+Odd	奇
+Of Arity	给定元数
+Optimal GHCoupling	最优 GH 耦合
+Periodic	周期
+Pic	皮卡群
+Plus	加号构造
+Prequotient	预商
+Prestructure	预结构
+Produces	产生
+Promises	承诺
+Q	商
+QFactors Through Homotopy	穿过同伦范畴
+Realize	实现
+Red	约化
+Residue Field	剩余域
+Results	结果
+Rewrites	改写
+Same Cycle	同一轮换
+Semiconj	半共轭
+Semiconj₂	二元半共轭
+Sentence	语句
+Shatters	打散
+Shrink Homs	缩小态射
+Single Obj	单对象范畴
+Skeletal	骨架的
+Skeleton	骨架
+Structured Arrow	结构箭头
+Structured Arrow Rightwards	向右结构箭头
+Subobject	子对象
+Subobject Representable By	子对象可表示
+Subsingleton	至多一个元素
+Subterminals	亚终对象
+Sup Indep	上确界无关
+Symbols	符号
+Term	项
+Terminated At	在此终止
+Theory	理论
+Thin Skeleton	瘦骨架
+To Hom	到态射
+To Type	到类型
+Transport Enrichment	迁移充实
+ULift Hom	提升态射宇宙
+Unit Closed Disc	闭单位圆盘
+Unit Disc	单位圆盘
+Walking Iso	同构形状
+With Initial	添加始对象
+With Terminal	添加终对象
+XWith Infinity	带无穷远点
+Zag	之字
+Zero At Filter	沿滤子趋于零
+Zigzag	之字链
+arbitrary	任意元素
+bifibrant Objects	双纤维对象
+card	基数
+ceil	上取整
+coe Ideal	理想嵌入
+cofibrant Objects	余纤维对象
+cofibrations	余纤维化
+comap	拉回
+cons	添加首元
+discrete Category	离散范畴
+e Comp	充实复合
+eq To Hom	相等到态射
+eval	求值
+expect	期望
+extend	延拓
+fibrations	纤维化
+floor	下取整
+fract	小数部分
+homology Map	同调映射
+inf	下确界
+insert Nth	插入
+inv	逆
+is Cardinal Presentable	基数可表现
+left Homology	左同调
+length	长度
+liminf	下极限
+limsup	上极限
+mapping Cone	映射锥
+maximal Ideal	极大理想
+nerve	神经
+next	下一个
+oangle	有向角
+on Fun	在函数上
+plus	加号
+prev	前一个
+quasi Iso	拟同构
+radical	根
+snoc	添加末元
+span	张成
+sum	和
+sup	上确界
+swap	交换
+under	其下
+update	更新
+v	赋值
+weak Equivalences	弱等价
+πᵣ	右投影
+πₗ	左投影
+σ	退化映射
+AEDisjoint	几乎处处不交
+AEEq Fun	几乎处处相等函数类
+AEFin Strongly Measurable	几乎处处有限强可测
+AEStrongly Measurable	几乎处处强可测
+AEval	代数求值
+Absolutely Continuous	绝对连续
+Abundant	过剩数
+Adapted	适应过程
+Add Quotient Measure Eq Measure Preimage	商测度等于原像测度（加法）
+Adele Ring	阿代尔环
+Agree	一致
+All	全部满足
+All Agree	全部一致
+Alternating Map	交错映射
+Angle	角
+Anisotropic	各向异性
+Any	存在满足
+Are Separated	可分离
+Baer	贝尔准则
+Balanced Sz	平衡大小
+Bi Total	双全关系
+Bicart Sq	双笛卡尔方块
+Bij On	集合上双射
+Bilin Map	双线性映射
+Blank Extends	空白延伸
+Block Triangular	分块三角
+Bounded Paths	有界道路
+CMem	闭链成员
+Choose Basis Index	选取的基指标
+Clique Free	无团
+Clique Free On	集合上无团
+Closed Complemented	闭可补
+Co FG	余有限生成
+Cocone Pt	余锥顶点
+Code	编码
+Cofix	余不动点
+Cofix A	近似余不动点
+Coindep	余独立
+Coinvariants	余不变量
+Colorable	可着色
+Coloring	着色
+Compares	比较
+Completion At Infty	无穷远处完备化
+Component Compl	补集的连通分支
+Cond Indep	条件独立
+Cond Indep Fun	函数条件独立
+Cond Indep Set	集合条件独立
+Cond Indep Sets	集族条件独立
+Conj	共轭
+Connected Component	连通分支
+Conservative	保守
+Continuous Generated By	生成拓扑上连续
+Convolution Exists At	在一点卷积存在
+Coordinate Ring	坐标环
+Coprime	互素
+Coprod I	余积（带指标）
+Costar	余星
+Cut Expand	切割扩展
+Deficient	亏数
+Definable	可定义
+Definable Fun	可定义函数
+Definable₁	一元可定义
+Dep	依赖
+Dir	方向
+Dominated Fin Meas Additive	受控有限测度可加
+Dual Bases	对偶基
+Duplicate	重复元素
+Edge Disjoint Triangles	边不交三角形
+Edge Labeling	边标号
+Eigenvalues	特征值
+Elem	元素
+Envel Group	包络群
+Eq On	集合上相等
+Eq On Source	源上相等
+Equation	方程
+Equitable On	集合上均衡
+Eqv	等价关系
+Eqv Gen	生成的等价关系
+Evals To	求值为
+Evals To In Time	在给定时间内求值为
+Exchange Property	交换性质
+Exists Maximal Subset Property	存在极大子集性质
+Explicit Disjoint	显式不交
+Far From Triangle Free	远离无三角形
+Fin Meas Additive	有限测度可加
+Fin Meas Supp	有限测度支撑
+Fine Subfamily On	精细子族
+Finite At Filter	沿滤子有限
+Finite Dimensional	有限维
+Finite Place	有限素位
+Finsubgraph	有限子图
+Fixed Point Free	无不动点
+Foldl	左折叠
+Forall	全称
+Free Product	自由积
+Free Tensor Algebra	自由张量代数
+GNS	GNS 构造
+Gal	伽罗瓦群
+Game Add	博弈和
+Generate Has	生成包含
+Generate Measurable	生成可测集
+Generate Open	生成开集
+Glue Space	粘合空间
+Has Additive Reduction	加性约化
+Has Cond Distrib	有条件分布
+Has Cond Subgaussian MGF	条件次高斯矩母函数
+Has Covering Exponent	有覆盖指数
+Has Finite Range	值域有限
+Has Good Reduction	好约化
+Has Ideal Support	理想支撑
+Has Indep Increments	独立增量
+Has Limit Process	有极限过程
+Has Multiplicative Reduction	乘性约化
+Has Noetherian Range	诺特值域
+Has Period	有周期
+Has Primitive Vector With	有本原向量
+Has Separable Contraction	有可分收缩
+Has Trivial Radical	根平凡
+Has Unif Eigenvalue	一致特征值
+Ho Rel₂	二元同伦关系
+Holds For Localization Away	对离开局部化成立
+Homotopic L	左同伦
+H₀	零阶同调
+Idele Group	伊代尔群
+Idx	指标
+Ind V	诱导表示空间
+Indep	独立
+Indep Fun	函数独立
+Indep Set	独立集
+Indep Sets	集族独立
+Independent	独立
+Indistinguishable	不可区分
+Inductive Limit	归纳极限
+Ineq	不等式
+Infinite Adele Ring	无穷阿代尔环
+Infinite Dimensional	无限维
+Infinite Place	无穷素位
+Inj On	集合上单射
+Inner Regular WRT	关于其内正则
+Integrable At Filter	沿滤子可积
+Integrable On	集合上可积
+Interleaves	交错
+Intersecting	相交族
+Inv On	集合上互逆
+Is AEKolmogorov Process	几乎处处柯尔莫哥洛夫过程
+Is Acyclic	无圈图
+Is Almost Prime	殆素数
+Is Argmin Estimator	极小值点估计量
+Is Bad Seq	坏序列
+Is Bipartite	二部图
+Is Boundary Point	边界点
+Is Bounded At	在一点有界
+Is Bounded At Im Infty	虚部趋于无穷时有界
+Is Bridge	桥
+Is Brownian Real	实值布朗运动
+Is Caratheodory	卡拉泰奥多里可测
+Is Carmichael	卡迈克尔数
+Is Char Ne Two NF	特征非二标准形
+Is Clique	团
+Is Closable	可闭
+Is Cocircuit	余回路
+Is Coherent With	与之凝聚
+Is Collinear	共线
+Is Coloop	余环
+Is Complete Between	之间完全
+Is Complete Multipartite	完全多部图
+Is Compressed	压缩
+Is Cond Kernel	条件核
+Is Constructible	可构造
+Is Contained	被包含
+Is Crystallographic	晶体学
+Is Cycles	轮换组
+Is Deterministic	确定性
+Is Detp Balanced	行列式平衡
+Is Diag	对角
+Is Distinguished At	在一点特异
+Is Edge Reachable	边可达
+Is Eisenstein At	在一点艾森斯坦
+Is Eulerian	欧拉通道
+Is Everywhere Pos	处处为正
+Is Extent	外延
+Is Extremal	极端
+Is Finitely Semisimple	有限半单
+Is Fully Invariant	全不变
+Is G2	G2 型
+Is Hahn Decomposition	哈恩分解
+Is Hamiltonian	哈密顿图
+Is Hermitian	埃尔米特
+Is Homogeneous Elem	齐次元
+Is Immersion At	在一点浸入
+Is Immersion At Of Complement	补意义下在一点浸入
+Is Immersion Of Complement	补意义下浸入
+Is Ind Contained	诱导包含
+Is Indecomposable	不可分解
+Is Indep Set	独立集
+Is Integral Elem	整元
+Is Intent	内涵
+Is Interior Point	内点
+Is Isolated	孤立
+Is Kolmogorov Process	柯尔莫哥洛夫过程
+Is Lawson	劳森拓扑
+Is Leading Entry	主元
+Is Left Quasi Inverse	左拟逆
+Is Local Source Target Property	局部源目标性质
+Is Localizing Sequence	局部化序列
+Is Locally Constructible	局部可构造
+Is Loop	环
+Is Lower Triangular	下三角
+Is Max Rank	最大秩
+Is Maximum Clique	最大团
+Is Maximum Indep Set	最大独立集
+Is Minimal Primary Decomposition	极小准素分解
+Is Minor	子式
+Is NIndep Set	n 元独立集
+Is Nonneg	非负
+Is Not G2	非 G2 型
+Is Nowhere Dense	无处稠密
+Is Of Fin Add Order	有限加法阶
+Is Of Fin Order	有限阶
+Is Ordered SMul	有序数乘
+Is Ortho	正交
+Is Orthoᵢ	两两正交
+Is PGroup	p 群
+Is PWO	偏良序
+Is Parabolic	抛物元
+Is Path Graph3Compl	三点路径图之补
+Is Pell	佩尔方程解
+Is Perfect Closure	完满闭包
+Is Perfect Compl	完满补
+Is Perfect Matching	完美匹配
+Is Pi System	π 系
+Is Pivoted By	以之为主元
+Is Poly	多项式函数
+Is Poly₂	二元多项式函数
+Is Pos Semidef	半正定
+Is Pow Mul	幂乘性
+Is Pre Brownian Real	实值预布朗运动
+Is Pre Localizing Sequence	预局部化序列
+Is Pred Prelimit	前驱前极限
+Is Preirreducible	预不可约
+Is Primal	本原元
+Is Prime	素
+Is Prime Pow	素数幂
+Is Principal	主理想
+Is Progressive	循序可测
+Is Proper Semilinear Set	真半线性集
+Is Pure	纯
+Is Quasi Inverse	拟逆
+Is Quasicoherent	拟凝聚
+Is Quasiregular	拟正则
+Is Ramified	分歧
+Is Rank Le One	秩不超过一
+Is Rat Cond Kernel CDF	有理条件核分布函数
+Is Rat Stieltjes Point	有理斯蒂尔杰斯点
+Is Real	实
+Is Real Closed	实闭域
+Is Refl	自反
+Is Regular Of Degree	正则图（给定度）
+Is Rel Prime	互素
+Is Restricted	受限
+Is Restriction	限制
+Is Retrocompact	逆紧
+Is Right Quasi Inverse	右拟逆
+Is Rk Finite	秩有限
+Is Rotated	旋转
+Is Row Echelon	行阶梯形
+Is SMul Regular	数乘正则
+Is SStrongly Connected	强连通
+Is Scott Hausdorff	Scott–豪斯多夫
+Is Self Inv	自逆
+Is Self Neg	自反号
+Is Semilinear Set	半线性集
+Is Semiprimary Ring	半准素环
+Is Semireal	半实
+Is Semisimple	半单
+Is Semisimple Ring	半单环
+Is Sep Closure	可分闭包
+Is Seq	序列
+Is Seq Closed	序列闭
+Is Seq Compact	序列紧
+Is Sigma Subadditive	σ 次可加
+Is Sigma Subadditive Set Fun	σ 次可加集函数
+Is Simply Connected	单连通
+Is Simply Laced	单键
+Is Stably Free	稳定自由
+Is Stationary	平稳
+Is Strict Minor	严格子式
+Is Strict Restriction	严格限制
+Is Strict Segal	严格 Segal
+Is Strong Antichain	强反链
+Is Strong FEPair	强函数方程对
+Is Strongly Coatomic	强余原子
+Is Strongly Predictable	强可预测
+Is Strongly Progressive	强循序可测
+Is Strongly Transcendental	强超越
+Is Submersion	淹没
+Is Submersion At	在一点淹没
+Is Submersion At Of Complement	补意义下在一点淹没
+Is Submersion Of Complement	补意义下淹没
+Is Subwalk	子通道
+Is Succ Prelimit	后继前极限
+Is Sum Nonzero Sq	非零平方和
+Is Sum Sq	平方和
+Is Symm Snd FDeriv At	在一点二阶导数对称
+Is Symm Snd FDeriv Within At	在集合内一点二阶导数对称
+Is Tensor Product	张量积
+Is Thin	瘦
+Is Tight Measure Set	胎紧测度族
+Is Topologically Nilpotent	拓扑幂零
+Is Torsion By	被之零化
+Is Torsion By Set	被集合零化
+Is Totally Nonneg	全非负
+Is Totally Unimodular	全幺模
+Is Transcendence Basis	超越基
+Is Transitive	传递
+Is Turan Maximal	图兰极大
+Is Type₂	二型
+Is Ultra	超
+Is Ultra Uniformity	超一致结构
+Is Uniformizer	一致化元
+Is Uniquely Codim One Face	唯一余维一面
+Is Unit	单位
+Is Unit Trinomial	单位三项式
+Is Unramified	非分歧
+Is Unramified At Infinite Places	在无穷素位非分歧
+Is Upper Hessenberg	上海森伯格
+Is Upper Triangular	上三角
+Is Vertex Cover	顶点覆盖
+Is Visible	可见
+Is WF	良基
+Is Weakly Eisenstein At	在一点弱艾森斯坦
+Is Weierstrass Division At	在一点魏尔斯特拉斯除法
+Is Weierstrass Divisor At	在一点魏尔斯特拉斯除式
+Is Weierstrass Factorization	魏尔斯特拉斯分解
+Is Weierstrass Factorization At	在一点魏尔斯特拉斯分解
+Is Weighted Homogeneous	加权齐次
+Is ZGroup	Z 群
+Is Zeckendorf Rep	齐肯多夫表示
+Is Zero At	在一点为零
+Is Zero At Im Infty	虚部趋于无穷时为零
+Iterated Wreath Product	迭代圈积
+Iwasawa Structure	岩泽结构
+Jacobian	雅可比簇
+Joined	道路连接
+Joined In	在其中道路连接
+KStar	克莱尼星
+Kaehler Differential	凯勒微分
+Krull Dim LE	克鲁尔维数不超过
+LSeries Has Sum	L 级数求和
+LSeries Summable	L 级数可和
+LTSeries	严格递增链
+Laplacian	拉普拉斯算子
+Laurent Polynomial	洛朗多项式
+Laurent Series	洛朗级数
+Le One Part	不超过一的部分
+Left Commutative	左交换
+Left Inv On	集合上左逆
+Lie Rinehart Algebra	李–莱因哈特代数
+Lift P	谓词提升
+Lift Rel O	关系提升
+Lift Source Target Property At	在一点提升源目标性质
+Light Cond Mod	轻凝聚模
+Light Cond Set	轻凝聚集合
+Light Condensed	轻凝聚对象
+Light Profinite	轻射影有限空间
+Line Deriv Left SMul	方向导数左数乘
+Line Differentiable At	在一点方向可微
+Line Differentiable Within At	在集合内一点方向可微
+Linear Indep On	集合上线性无关
+Liouville	刘维尔数
+Liouville With	给定指数的刘维尔数
+Lipschitz Add	加法利普希茨
+Lipschitz Mul	乘法利普希茨
+Lipschitz On With	集合上利普希茨
+List Blank	空白列表
+Lists	列表族
+Listα	列表构造
+Listβ	列表分支
+Local Presentation At	在一点局部表现
+Locale	locale
+Localization Away Preserves	离开局部化保持
+Locally Bounded Variation On	集合上局部有界变差
+Locally Integrable	局部可积
+Locally Integrable On	集合上局部可积
+Locally Lipschitz	局部利普希茨
+Locally Lipschitz On	集合上局部利普希茨
+Loop Space	环路空间
+Lower Hemicontinuous	下半连续（集值）
+Lower Hemicontinuous At	在一点下半连续（集值）
+Lower Hemicontinuous On	集合上下半连续（集值）
+Lower Hemicontinuous Within At	在集合内一点下半连续（集值）
+Lower Semicontinuous	下半连续
+Lower Semicontinuous At	在一点下半连续
+Lower Semicontinuous On	集合上下半连续
+Lower Semicontinuous Within At	在集合内一点下半连续
+MDifferentiable	流形可微
+MDifferentiable At	在一点流形可微
+MDifferentiable On	集合上流形可微
+MDifferentiable Within At	在集合内一点流形可微
+MIntl	多元区间
+Many One Degree	多一度
+Many One Equiv	多一等价
+Many One Reducible	多一归约
+Map Reverse	映射反转
+Maps To	映入
+Max Tropical	极大热带半环
+Maximal	满足性质的极大元
+Maximal For	关于其极大
+Measurable Inf₂	下确界联合可测
+Measurable Pow	幂可测
+Measurable SMul	数乘可测
+Measurable SMul₂	数乘联合可测
+Measurable Sup₂	上确界联合可测
+Measurable VAdd₂	加法作用联合可测
+Measured Sets	可测集
+Mellin Convergent	梅林变换收敛
+Mem Lp	属于 Lp
+Mem Sobolev	属于索伯列夫空间
+Memℓp	属于 ℓp
+Meromorphic	亚纯
+Meromorphic At	在一点亚纯
+Meromorphic NFAt	在一点亚纯标准形
+Meromorphic NFOn	集合上亚纯标准形
+Meromorphic On	集合上亚纯
+Min Tropical	极小热带半环
+Minimal	极小
+Minimal For	关于其极小
+Mixed Char Zero	混合特征零
+Mod P	模 p
+Model Pi	模型积
+Model Prod	模型乘积
+Monad Writer Adapter	写入单子适配
+Monic Degree Eq	首一且次数相等
+Monotone	单调递增
+Monotone On	集合上单调递增
+Monovary	同向变化
+Monovary On	集合上同向变化
+Montel Space	蒙泰尔空间
+Mul Dissociated	乘法分离
+Mul LECancellable	乘法序可消
+Mul Saturated	乘法饱和
+Mul Subshift	乘法子移位
+Multipliable	可乘
+Multipliable Locally Uniformly On	集合上局部一致可乘
+Multipliable Uniformly On	集合上一致可乘
+Multiplicative	乘法化
+Mutually Singular	相互奇异
+Mv Power Series	多元幂级数
+NFBelow	以下标准形
+NNDist	非负距离
+NNRat	非负有理数
+NNReal	非负实数
+NONote	标准序数记号
+Natα	自然数构造
+Natβ	自然数分支
+Ne Word	非空字
+No Accidental	无偶然
+No Zero SMul Divisors	无数乘零因子
+Nodup Keys	键无重复
+Nonarchimedean Add Group	非阿基米德加法群
+Nonarchimedean Group	非阿基米德群
+Nonarchimedean Ring	非阿基米德环
+Nonneg	非负元
+Nonnegg	非负辅助
+Nonsquare	非平方
+Norm Noninc	范数不增
+Null Measurable	零可测
+Null Measurable Set	零可测集
+Null Measurable Space	零可测空间
+Num	二进制自然数
+Numbering	编号
+Nzs Num	非零有符号数
+ONote	序数记号
+Of Kernel	由核构造
+Of Localization Span	由局部化张成
+Of Localization Span Target	由目标局部化张成
+One Le Part	不小于一的部分
+One One Reducible	一一归约
+One Truncation₂	一截断
+Open Nhds	开邻域
+Opens Le Cover	覆盖下的开集
+Orthonormal	标准正交
+PFun	部分函数
+PNat	正整数
+PNat Pow Assoc	正整数幂结合
+PSet	前集合
+PT	点
+Padic Alg Cl	p 进代数闭包
+Padic Complex	p 进复数
+Padic Seq	p 进序列
+Pairwise Disjoint	两两不交
+Palindrome	回文
+Paracompact Space	仿紧空间
+Partially Well Ordered On	集合上偏良序
+Partitions	划分
+Partrec	部分递归
+Partrec₂	二元部分递归
+Path₁	一道路
+Perfect	完满集
+Perfect Space	完满空间
+Perfection Map	完满化映射
+Perfectly Normal Space	完全正规空间
+Pi Localization	积局部化
+Pi Lp	Lp 积空间
+Pi Tensor Product	多重张量积
+Pointwise Convergence CLM	逐点收敛连续线性映射
+Poly	整系数多元多项式函数
+Pontryagin Dual	庞特里亚金对偶
+Pos Def	正定
+Pos Num	二进制正整数
+Pos Semidef	半正定
+Pre Envel Group	预包络群
+Pre Envel Group Rel	预包络群关系
+Pre GNS	预 GNS 空间
+Pre Lp	预 Lp 空间
+Pre Stone Cech	预斯通–切赫紧化
+Pre Tilt	预倾斜
+Pred Last	前驱末项
+Preimage	原像
+Preperfect	预完满
+Presented Add Monoid	表现加法幺半群
+Presented Monoid	表现幺半群
+Presheaf	预层
+Presheaf Of Modules Of Comm Ring	交换环上的模预层
+Priestley Space	普里斯特利空间
+Prime	素元
+Prime Multiset	素数多重集
+Prime Pair	素数对
+Primes	素数
+Primrec	原始递归
+Primrec Pred	原始递归谓词
+Primrec₂	二元原始递归
+Productive	生产性
+Profinite	射影有限空间
+Proj Gen Lin Group	射影一般线性群
+Projective Special Linear Group	射影特殊线性群
+Projectivization	射影化
+Proper Const SMul	常数数乘真
+Proper SMul	真作用
+Pt Simplex	带点单形
+Push	推出
+Push Quiver	推出箭图
+Pushout I	推出（带指标）
+Pythagorean Triple	勾股数组
+Quandle	拟群结构
+Quantale	量子格
+Quasiconcave On	集合上拟凹
+Quasiconvex On	集合上拟凸
+Quasilinear On	集合上拟线性
+Quaternion	四元数
+Quaternion Group	四元数群
+Quot SMul Top	商数乘
+Quotient Measure Eq Measure Preimage	商测度等于原像测度
+Raised	提升
+Rand GT	随机生成
+Random	随机
+Rank Condition	秩条件
+Rank Le One Struct	秩不超过一结构
+Rat Func Adic Compl	有理函数进制完备化
+Ray	射线
+Ray Vector	射线向量
+Reachable	可达
+Reaches	到达
+Reaches₀	零步到达
+Reaches₁	一步到达
+Recursive In	相对递归
+Refl Gen	自反闭包
+Refl Trans Gen	自反传递闭包
+Rel Last	关系末项
+Rels	关系集
+Represents	表示
+Restrict Scalars	限制标量
+Restricted	受限
+Restricted Product	限制积
+Right Commutative	右交换
+Right Dvd	右整除
+Right Inv On	集合上右逆
+Ring Hom Id	环恒等同态
+Ring Of Integers	整数环
+Ring Subgroups Basis	环子群基
+Rooted Connected	有根连通
+SBtw	严格循环介于
+SMod Eq	子模同余
+SMul Candidate	数乘候选
+SNum	有符号二进制数
+SProd	集合积
+SSet	单纯集
+SSet Pair	单纯集对
+Same Ray	同射线
+Sbtw	严格介于
+Schauder Basis	绍德尔基
+Scott Continuous	Scott 连续
+Scott Continuous On	集合上 Scott 连续
+Selberg Sieve	塞尔伯格筛
+Self Adjoint Decompose	自伴分解
+Self LERadical	不大于根
+Semiconj By	半共轭
+Semicontinuous	半连续
+Semicontinuous At	在一点半连续
+Semicontinuous On	集合上半连续
+Semicontinuous Within At	在集合内一点半连续
+Separated Nhds	邻域分离
+Separates Points	分离点
+Seq1	非空序列
+Seq Compact Space	序列紧空间
+Shortlex	短字典序
+Shrink	缩小
+Sign Type	符号类型
+Signed Measure	符号测度
+Similar	相似
+Similarity	相似变换
+Sized	定长
+Skew Polynomial	斜多项式
+Solution₁	第一类解
+Sorted GE	降序（非严格）
+Sorted GT	降序（严格）
+Sorted LE	升序（非严格）
+Sorted LT	升序（严格）
+Special Linear Group	特殊线性群
+Specialization	特化
+Specializes	特化于
+Specializing Map	特化映射
+Spectrum Restricts	谱限制
+Splits	分裂
+Sq Le	平方不超过
+Squarefree	无平方因子
+St Act	状态作用
+Stable Under Composition	对复合稳定
+Stable Under Composition With Localization Away Target	对与离开局部化复合稳定
+Stable Under Generalization	对一般化稳定
+Stable Under Specialization	对特化稳定
+Standard One Dim Isocrystal	标准一维等晶体
+Stmt	语句
+Stoch	随机核范畴
+Stonean	斯通空间
+Strict Anti	严格递减
+Strict Anti On	集合上严格递减
+Strict Concave On	集合上严格凹
+Strict Convex On	集合上严格凸
+Strict Mono On	集合上严格递增
+Strongly Adapted	强适应
+Strongly Locally Contractible Space	强局部可缩空间
+Strongly Measurable At Filter	沿滤子强可测
+Sub Rooted Tree	有根子树
+Sublist Forall₂	子列表逐项关系
+Submartingale	下鞅
+Submodules Basis	子模基
+Submodules Ring Basis	子模环基
+Submultiplicative	次乘性
+Subrel	子关系
+Subset	子集
+Subshift	子移位
+Summable Locally Uniformly On	集合上局部一致可和
+Summable Uniformly On	集合上一致可和
+Sup Irred	上确界不可约
+Sup Prime	上确界素
+Supermartingale	上鞅
+Supports	支撑
+Supports Stmt	支撑语句
+Surj On	集合上满射
+Sym	对称积（多重集）
+Sym2	无序对
+Sym Alg	对称代数
+Symbol	文法符号
+Symm Gen	对称闭包
+Symmetric Power	对称幂
+Symmetrify	对称化
+T25Space	T2.5 空间
+T2Quotient	T2 商
+T35Space	T3.5 空间
+T4Space	T4 空间
+T5Space	T5 空间
+T6Space	T6 空间
+TFAE	以下等价
+TM2Computable In Time	二型图灵机限时可计算
+TM2Outputs	二型图灵机输出
+TM2Outputs In Time	二型图灵机限时输出
+TProd	类型积
+Tangent Space	切空间
+Tendsto Locally Uniformly	局部一致收敛
+Tendsto Locally Uniformly On	集合上局部一致收敛
+Tendsto Uniformly On	集合上一致收敛
+Tendsto Uniformly On Filter	沿滤子一致收敛
+Tensor Power	张量幂
+Term Definable	项可定义
+Three GPFree	无三项等比数列
+Tietze Extension	蒂策扩张
+Tilt	倾斜
+To Lie Algebra	到李代数
+Torus Integrable	环面可积
+Tree	树
+Triplewise	三元组成立
+Triv Sq Zero Ext	平方零扩张
+Trunc	截断商（命题截断）
+Truncated Witt Vector	截断维特向量
+Two Unique Prods	两个唯一积
+Two Unique Sums	两个唯一和
+Type Vec	类型向量
+ULower	降宇宙
+Unbounded	无界
+Unif Integrable	一致可积
+Unif Tight	一致胎紧
+Uniform Cauchy Seq On	集合上一致柯西
+Uniform Cauchy Seq On Filter	沿滤子一致柯西
+Uniform Concave On	集合上一致凹
+Uniform Continuous On	集合上一致连续
+Uniform Continuous₂	二元一致连续
+Uniform Convergence CLM	一致收敛连续线性映射
+Uniform Convex On	集合上一致凸
+Uniform Equicontinuous	一致等度连续
+Uniform Equicontinuous On	集合上一致等度连续
+Uniform On Fun	在集族上一致收敛的函数空间
+Uniformizer	一致化元
+Unique Diff On	集合上唯一可微
+Unique MDiff On	集合上流形唯一可微
+Unique MDiff Within At	在集合内一点流形唯一可微
+Unique Prods	唯一积
+Unique Sums	唯一和
+Unit Add Circle	单位加法圆周
+Unit Add Torus	单位加法环面
+Unit Dist Embedding	单位距离嵌入
+Universal	泛
+Universal Coprime Factorization Ring	泛互素分解环
+Universal Enveloping Algebra	泛包络代数
+Universal Factorization Ring	泛分解环
+Upgraded Is Completely Metrizable Space	完全可度量化空间
+Upgraded Is Completely Pseudo Metrizable Space	完全可伪度量化空间
+Upgraded Standard Borel	标准博雷尔结构
+Upper Hemicontinuous	上半连续（集值）
+Upper Hemicontinuous At	在一点上半连续（集值）
+Upper Hemicontinuous On	集合上上半连续（集值）
+Upper Hemicontinuous Within At	在集合内一点上半连续（集值）
+Upper Semicontinuous	上半连续
+Upper Semicontinuous At	在一点上半连续
+Upper Semicontinuous On	集合上上半连续
+Upper Semicontinuous Within At	在集合内一点上半连续
+Upto	至多
+Valid	有效
+Valuative Extension	赋值扩张
+Value Group With Zero	带零值群
+Value Group₀	带零值群
+Valued CSP	赋值约束满足问题
+Vanishes Trivially	平凡消失
+Vector3	三维向量
+Vector All P	向量全满足
+Vertex Operator	顶点算子
+WCov By	弱覆盖关系
+WEquiv	W 等价
+WPath	W 道路
+Walk	通道
+Wbtw	弱介于
+Weak Bilin	弱双线性拓扑
+Weird	怪数
+Well Founded GT	大于良基
+Well Founded LT	小于良基
+Well Founded On	集合上良基
+Wequiv	W 等价
+Wf Dvd Monoid	整除良基幺半群
+Wide Subquiver	宽子箭图
+With Bot	添加最小元
+With Bot Top	添加最小元与最大元
+With CStar Module	C* 模结构
+With Generated By Topology	生成拓扑结构
+With Ideal	带理想
+With Ideal Filter	带理想滤子
+With Lawson	劳森拓扑结构
+With Lower	下拓扑结构
+With Lower Set	下集拓扑结构
+With One	添加单位元
+With Preorder	带预序
+With Scott	Scott 拓扑结构
+With Top	添加最大元
+With Upper	上拓扑结构
+With Upper Set	上集拓扑结构
+With Zero	添加零元
+Writer T	写入单子变换
+X	不定元
+Xor	异或
+ZMod	模 n 整数
+ZNum	二进制整数
+Zero Dimensional Space	零维空间
+Zeroth Homotopy	零阶同伦
+abs	绝对值
+add Order Of	加法阶
+append1	末尾添加
+average	平均
+bihimp	双向蕴含
+boundary	边界
+cast	类型转换
+cast Num	二进制数转换
+cast Pos Num	二进制正整数转换
+cfc	连续函数演算（作用）
+cfcₙ	非幺连续函数演算
+choose	选择
+coe	嵌入
+cof	共尾度
+colon	理想商
+conj Transpose	共轭转置
+const	常值
+count	计数
+darts	有向边列
+degree	次数
+den	分母
+deriv	导数
+deriv Within	集合内导数
+diagonal	对角矩阵
+dom Restrict	定义域限制
+dot Product	点积
+e Lp Norm	扩展 Lp 范数
+e Rk	扩展秩
+edge	边
+edges	边列
+ediam	扩展直径
+emultiplicity	扩展重数
+encard	扩展基数
+eval₂	代数求值
+exp	指数函数
+exponent	指数
+face	面映射
+factorial	阶乘
+find	查找
+finprod	有限积
+finrank	有限秩
+finsum	有限和
+from Blocks	分块矩阵
+germ	芽
+get?	取元素
+get Vert	取顶点
+head	首元
+horn	角形
+i Inf	下确界
+i Sup	上确界
+inclusion	包含映射
+indicator	示性函数
+infty	无穷远点
+inhomogeneous Chains	非齐次链
+inhomogeneous Cochains	非齐次上链
+integral	积分
+interval Integral	区间积分
+inverse	逆
+is Embedding	嵌入
+is FG	有限生成
+iterate	迭代
+iterated Deriv Within	集合内高阶导数
+kronecker Map	克罗内克积
+last	末元
+leading Coeff	首项系数
+mabs	乘法绝对值
+meromorphic Order At	在一点亚纯阶
+midpoint	中点
+mul Indicator	乘法示性函数
+mul Single	乘法单点函数
+mul Vec	矩阵乘向量
+nat Degree	自然数次数
+ncard	自然数基数
+normalize	正规化
+normalized Factors	正规化因子
+npow Rec Auto	幂递归
+num	分子
+omega0	ω
+out	代表元
+padic Val Nat	p 进赋值
+pairing In	子环中的配对
+piecewise	分段函数
+pred	前驱
+presheaf	预层
+rank	秩
+rn Deriv	拉东–尼科迪姆导数
+sign	符号
+single	单点函数
+slope	斜率
+small Category	小范畴
+smooth Sheaf	光滑函数层
+some	某元素
+stalk	茎
+std Simplex	标准单形
+submatrix	子矩阵
+succ	后继
+support	支撑
+symm	逆
+symm Diff	对称差
+tmul	张量积元素
+tprod	无穷积
+trace	迹
+transpose	转置
+tsum	无穷和的值
+type	序型
+unary Cast	一元转换
+union Prod	并积
+val	值
+vec Cons	向量添加首元
+vec Empty	空向量
+vec Mul	向量乘矩阵
+w₀	初值
+δ₂	二阶连接态射
+Big Operators	大型运算
+Continued Fractions	连分数
+Birational	双有理几何
+Asymptotics	渐近分析
+Lp	Lp 空间
+ODE	常微分方程
+Trigonometric	三角函数
+Real	实数
+Grothendieck Axioms	格罗滕迪克公理
+Generator	生成元
+Types	类型范畴
+Connectivity	连通性
+Finset	有限集
+List	列表
+Multiset	多重集
+Ordmap	有序映射
+Multivariate	多元
+Univariate	一元
+Seq	序列
+MFDeriv	流形导数
+Integral Curve	积分曲线
+Specific Groups	具体群
+Information Theory	信息论
+Eigenspace	特征空间
+Sesquilinear Form	半双线性型
+Tensor Product	张量积
+Constructions	构造
+Padics	p 进数
+Bounds	界
+Independence	独立性
+Disintegration	分解
+Moments	矩
+Process	随机过程
+Algebraic	代数元
+Finiteness	有限性
+Local Properties	局部性质
+Mv Polynomial	多元多项式
+Power Series	幂级数
+Witt Vector	维特向量
+ZFC	ZFC 集合论
+Infinite Sum	无穷和
+Spaces	空间
+Nonarchimedean	非阿基米德
+Classical	经典
+Comp Haus Like	类紧豪斯多夫
+Convenient	便利范畴
+Semicontinuity	半连续性
+Sheaves	层
+Btw	循环介于
+# full Lean names where the last component alone is ambiguous
+Nat.Prime	素数
+Nat.Coprime	互素（自然数）
+Int.gcd	整数最大公因数
+# named theorems and functions (agent draft, candidate; full Lean names where the short name is ambiguous)
+AddAction.stabilizer	加法作用的稳定子
+AddMonoidHom.id	恒等加法同态
+AddMonoidHom.range	加法同态的像
+AddSubgroup.addSubgroupOf	作为子群的加法子群
+AddSubgroup.zmultiples	整数倍生成的加法子群
+AdicCompletion.transitionMap	进制完备化的转移映射
+AffineMap.lineMap	线段参数映射
+AffineSubspace.direction	仿射子空间的方向
+AlgHom.id	恒等代数同态
+AlgHom.range	代数同态的像
+Algebra.TensorProduct.includeRight	张量积的右包含
+Algebra.adjoin	代数生成的子代数
+Algebra.algebraMapSubmonoid	代数映射下的子幺半群
+Algebra.linearMap	代数映射作为线性映射
+AlgebraicGeometry.LocallyRingedSpace.restrict	局部赋环空间的限制
+AlgebraicGeometry.Proj	射影概形
+AlgebraicGeometry.Scheme.affineOpens	仿射开集
+AlgebraicGeometry.Scheme.forget	概形的遗忘函子
+AlgebraicGeometry.Scheme.precoverage	概形的预覆盖
+AlgebraicGeometry.Scheme.residueField	概形的剩余域
+AlgebraicGeometry.Scheme.ΓSpecIso	整体截面与谱的同构
+AlgebraicGeometry.Spec	环的谱（概形）
+CategoryTheory.Abelian.SpectralObject.shortComplex	谱对象的短复形
+CategoryTheory.Bicategory.postcomp	双范畴后复合
+CategoryTheory.Bicategory.precomp	双范畴前复合
+CategoryTheory.CostructuredArrow.proj	余结构箭头的投影
+CategoryTheory.Equivalence.congrLeft	等价的左同余
+CategoryTheory.Functor.associator	函子结合子
+CategoryTheory.Functor.curry	函子柯里化
+CategoryTheory.Functor.empty	空函子
+CategoryTheory.Functor.flip	函子交换变量
+CategoryTheory.Functor.fromPUnit	来自单点范畴的函子
+CategoryTheory.Functor.id	恒等函子
+CategoryTheory.Functor.isoWhiskerLeft	左须化同构
+CategoryTheory.Functor.isoWhiskerRight	右须化同构
+CategoryTheory.Functor.leftOp	函子左取反
+CategoryTheory.Functor.leftUnitor	函子左单位子
+CategoryTheory.Functor.rightOp	函子右取反
+CategoryTheory.Functor.rightUnitor	函子右单位子
+CategoryTheory.Functor.sections	函子的截面
+CategoryTheory.Functor.sheafPushforwardContinuous	连续函子的层推出
+CategoryTheory.Functor.shift	函子平移
+CategoryTheory.Functor.uncurry	函子反柯里化
+CategoryTheory.Functor.whiskeringLeft	左须化函子
+CategoryTheory.Functor.whiskeringLeft₂	二元左须化
+CategoryTheory.Functor.whiskeringRight	右须化函子
+CategoryTheory.GrothendieckTopology.Cover.shape	覆盖的形状
+CategoryTheory.Join.inclLeft	联结范畴的左包含
+CategoryTheory.Join.inclRight	联结范畴的右包含
+CategoryTheory.Limits.Cocone.precompose	余锥前复合
+CategoryTheory.Limits.Cone.postcompose	锥后复合
+CategoryTheory.Limits.MulticospanIndex.multicospan	多重余跨度图
+CategoryTheory.Limits.MultispanIndex.multispan	多重跨度图
+CategoryTheory.Limits.colim	余极限函子
+CategoryTheory.Limits.colimit.cocone	选定的余极限余锥
+CategoryTheory.Limits.colimit.isColimit	余极限的泛性质
+CategoryTheory.Limits.cospan	余跨度
+CategoryTheory.Limits.lim	极限函子
+CategoryTheory.Limits.limit.cone	选定的极限锥
+CategoryTheory.Limits.pair	对象对
+CategoryTheory.Limits.parallelFamily	平行态射族
+CategoryTheory.Limits.parallelPair	平行态射对
+CategoryTheory.MonoidalCategory.Arrow.pushoutProduct	推出积
+CategoryTheory.MonoidalCategory.curriedTensor	柯里化张量积
+CategoryTheory.MonoidalCategory.externalProduct	外积
+CategoryTheory.MonoidalCategory.tensor	张量积函子
+CategoryTheory.MonoidalCategory.tensorLeft	左张量函子
+CategoryTheory.MonoidalCategory.tensorRight	右张量函子
+CategoryTheory.Over.forget	切片范畴的遗忘函子
+CategoryTheory.Over.post	切片范畴的后复合
+CategoryTheory.PreOneHypercover.multicospanShape	超覆盖的多重余跨度形状
+CategoryTheory.Precoverage.ZeroHypercover.pullback₁	零超覆盖的拉回
+CategoryTheory.Sieve.generate	生成的筛
+CategoryTheory.StructuredArrow.proj	结构箭头的投影
+CategoryTheory.Subobject.underlying	子对象的底对象
+CategoryTheory.Sum.inl_	和范畴的左包含
+CategoryTheory.Sum.inr_	和范畴的右包含
+CategoryTheory.Triangulated.TStructure.truncGE	t 结构的截断
+CategoryTheory.TwoSquare.costructuredArrowRightwards	二方块的向右余结构箭头
+CategoryTheory.Under.forget	余切片范畴的遗忘函子
+CategoryTheory.asIso	作为同构
+CategoryTheory.bifunctorComp₁₂	双函子复合（前两元）
+CategoryTheory.bifunctorComp₂₃	双函子复合（后两元）
+CategoryTheory.coherentTopology	凝聚拓扑
+CategoryTheory.coyoneda	余米田嵌入
+CategoryTheory.endofunctorMonoidalCategory	自函子幺半范畴
+CategoryTheory.eqToIso	相等给出的同构
+CategoryTheory.evaluation	求值函子
+CategoryTheory.forget	遗忘函子
+CategoryTheory.forget₂	部分遗忘函子
+CategoryTheory.ihom	内部同态
+CategoryTheory.presheafToSheaf	层化
+CategoryTheory.sheafToPresheaf	层到预层
+CategoryTheory.shiftFunctor	平移函子
+CategoryTheory.shiftFunctorZero	零平移函子
+CategoryTheory.shrinkYoneda	缩小的米田嵌入
+CategoryTheory.uliftFunctor	宇宙提升函子
+CategoryTheory.uliftYoneda	宇宙提升的米田嵌入
+ChainComplex.single₀	零次集中的链复形
+CochainComplex.HomComplex.cocycle	同态复形的上闭链
+CochainComplex.single₀	零次集中的上链复形
+Complex.Gamma	复伽马函数
+Complex.I	虚数单位
+Complex.arg	辐角
+Complex.cosh	复双曲余弦
+Complex.partialOrder	复数的偏序
+Complex.sinh	复双曲正弦
+Complex.slitPlane	割缝平面
+ComplexShape.down	下降复形形状
+ComplexShape.up	上升复形形状
+ContinuousLinearMap.flip	连续线性映射交换变量
+ContinuousLinearMap.id	恒等连续线性映射
+ContinuousLinearMap.smulRight	右数乘连续线性映射
+ContinuousMap.id	恒等连续映射
+DerivedCategory.TStructure.t	导出范畴的标准 t 结构
+DirectLimit.setoid	直极限的等价关系
+Equiv.Perm.cycleFactorsFinset	置换的轮换分解
+Equiv.refl	恒等等价
+Equiv.ulift	宇宙提升等价
+ExteriorAlgebra.exteriorPower	外幂
+FiberBundle.trivializationAt	该点处的局部平凡化
+Filter.atBot	趋于负无穷的滤子
+Filter.atTop	趋于正无穷的滤子
+Filter.cocompact	余紧滤子
+Filter.codiscreteWithin	集合内余离散滤子
+Filter.cofinite	余有限滤子
+Filter.map₂	二元滤子映射
+Filter.principal	主滤子
+Fin.succAbove	跳过一点的嵌入
+Finset.Icc	闭区间（有限集）
+Finset.Ici	左闭射线（有限集）
+Finset.Ico	左闭右开区间（有限集）
+Finset.Iic	右闭射线（有限集）
+Finset.Iio	右开射线（有限集）
+Finset.Ioc	左开右闭区间（有限集）
+Finset.Ioi	左开射线（有限集）
+Finset.Ioo	开区间（有限集）
+Finset.add	有限集的和集
+Finset.attach	附加成员证明
+Finset.biUnion	有限集的并
+Finset.erase	删除元素
+Finset.image₂	二元像（有限集）
+Finset.mul	有限集的积集
+Finset.powerset	幂集（有限集）
+Finset.powersetCard	给定大小的子集族（有限集）
+Finset.preimage	原像（有限集）
+Finset.range	前 n 个自然数
+Finset.smulFinset	有限集的数乘
+Finset.univ	全集（有限类型）
+Finset.vaddFinset	有限集的平移
+Finset.zero	零集（有限集）
+Finsupp.linearCombination	线性组合
+Fintype.piFinset	有限积集
+FirstOrder.Language.withConstants	添加常量的语言
+FractionalIdeal.coeToSubmodule	分式理想作为子模
+Function.mulSupport	乘法支撑
+GenLoop	广义环路
+HomologicalComplex.restriction	同调复形的限制
+HomologicalComplex.sc	同调复形的短复形
+HomologicalComplex₂.total	双复形的全复形
+HomotopyCategory.quotient	到同伦范畴的商
+Ideal.pointwiseDistribMulAction	理想上的逐点作用
+Ideal.primeCompl	素理想的补
+Ideal.primesOver	其上的素理想
+Int.negOnePow	负一的整数次幂
+IntermediateField.adjoin	添加元素生成的中间域
+IsDedekindDomain.HeightOneSpectrum.valuation	高度一素理想的赋值
+IsUnit.submonoid	单位元子幺半群
+IsUnit.unit	对应的单位
+LieModule.Cohomology.twoCochain	李模的二上链
+LieModule.genWeightSpace	广义权空间
+LinearEquiv.refl	恒等线性等价
+LinearMap.flip	线性映射交换变量
+LinearMap.id	恒等线性映射
+LinearMap.lTensor	左张量线性映射
+LinearMap.rTensor	右张量线性映射
+LinearMap.restrictScalars	线性映射的标量限制
+Matrix.SpecialLinearGroup.mapGL	特殊线性群到一般线性群
+Matrix.reindex	矩阵重新编号
+Matroid.contract	拟阵的收缩
+Matroid.restrict	拟阵的限制
+MeasurableSpace.generateFrom	生成的 σ 代数
+MeasureTheory.Lp.simpleFunc	Lp 中的简单函数
+MeasureTheory.Measure.bind	测度的绑定
+MeasureTheory.Measure.compProd	测度与核的复合积
+MeasureTheory.Measure.dirac	狄拉克测度
+MeasureTheory.Measure.real	测度的实数值
+MeasureTheory.Measure.restrict	测度的限制
+MeasureTheory.Measure.trim	测度的截取
+MeasureTheory.Measure.withDensity	带密度的测度
+MeasureTheory.VectorMeasure.restrict	向量测度的限制
+MeasureTheory.VectorMeasure.variation	向量测度的变差
+Metric.closedBall	闭球
+Metric.cthickening	闭加厚
+Metric.eball	扩展度量球
+Metric.thickening	开加厚
+ModelWithCorners.tangent	带角模型的切空间
+ModuleCat.restrictScalars	模范畴的标量限制
+MonoidHom.id	恒等幺半群同态
+MonoidHom.mrange	幺半群同态的像
+MonoidHom.range	群同态的像
+MonoidWithZeroHom.valueGroup	值群
+MvPolynomial.C	多元多项式的常数
+MvPolynomial.aeval	多元多项式的代数求值
+MvPolynomial.monomial	多元单项式
+MvPolynomial.rename	变量重命名
+MvPowerSeries.coeff	多元幂级数的系数
+MvPowerSeries.constantCoeff	多元幂级数的常数项
+Nat.divisors	正因数集
+Nat.factorization	素因数分解
+Nat.primeFactors	素因数集
+NumberField.place	数域的素位
+Opens.grothendieckTopology	开集上的格罗滕迪克拓扑
+Polynomial.C	常数多项式
+Polynomial.Chebyshev.T	第一类切比雪夫多项式
+Polynomial.aeval	多项式的代数求值
+Polynomial.coeff	多项式的系数
+Polynomial.monomial	单项式
+PowerSeries.coeff	幂级数的系数
+PowerSeries.constantCoeff	幂级数的常数项
+PrimeSpectrum.zeroLocus	零点集
+Real.arctan	反正切
+Real.cosh	双曲余弦
+Real.logb	以 b 为底的对数
+Real.pi	圆周率 π
+Real.sqrt	平方根
+Real.tan	正切
+Rep.res	表示的限制
+Representation.invariants	表示的不变量
+RingEquiv.refl	恒等环同构
+RingHom.id	恒等环同态
+RingHom.range	环同态的像
+SSet.nonDegenerate	非退化单形集
+SSet.truncation	单纯集的截断
+SSet.yonedaEquiv	单纯集的米田等价
+Set.Icc	闭区间
+Set.Ici	左闭射线
+Set.Ico	左闭右开区间
+Set.Iic	右闭射线
+Set.Iio	右开射线
+Set.Ioc	左开右闭区间
+Set.Ioi	左开射线
+Set.Ioo	开区间
+Set.add	集合的和集
+Set.center	中心
+Set.div	集合的商集
+Set.iInter	指标交
+Set.iUnion	指标并
+Set.image2	二元像
+Set.mul	集合的积集
+Set.mulActionSet	集合上的乘法作用
+Set.neg	集合取负
+Set.pi	集合的积
+Set.powersetCard	给定大小的子集族
+Set.preimage	原像
+Set.range	值域
+Set.sInter	集族的交
+Set.sUnion	集族的并
+Set.smul	集合的数乘（逐点）
+Set.smulSet	元素数乘集合
+Set.sub	集合的差集
+Set.uIcc	无序闭区间
+Set.uIoc	无序半开区间
+Set.univ	全集
+Set.vaddSet	集合的平移
+Set.zero	零集
+SheafOfModules.free	自由模层
+SimpleGraph.induce	诱导子图
+SimpleGraph.neighborSet	邻居集
+Subgroup.center	群的中心
+Subgroup.normalizer	正规化子
+Subgroup.pointwiseMulAction	子群上的逐点作用
+Subgroup.subgroupOf	作为子群的子群
+Subgroup.subtype	子群的包含同态
+Subgroup.zpowers	整数次幂生成的子群
+Submodule.pointwiseDistribMulAction	子模上的逐点作用
+Submodule.restrictScalars	子模的标量限制
+Submodule.starProjection	正交投影（算子）
+Submodule.subtype	子模的包含映射
+Submonoid.powers	幂生成的子幺半群
+Submonoid.unitSphere	单位球面子幺半群
+SummationFilter.unconditional	无条件求和
+TensorProduct.assoc	张量积结合律同构
+TensorProduct.comm	张量积交换同构
+TopCat.I	单位区间空间
+TopCat.Presheaf.pushforward	预层的推出
+Topology.RelCWComplex.openCell	开胞腔
+UpperHalfPlane.im	上半平面的虚部
+Valuation.restrict	赋值的限制
+Valuation.valuationSubring	赋值的赋值子环
+ValuativeRel.posSubmonoid	正元子幺半群
+chartAt	该点处的坐标卡
+completeLatticeOfInf	由下确界构造的完备格
+equivShrink	缩小等价
+extChartAt	该点处的扩展坐标卡
+fderivWithin	集合内的弗雷歇导数
+fixingAddSubgroup	固定加法子群
+fixingSubgroup	固定子群
+frontier	边界
+interior	内部
+iteratedFDeriv	高阶弗雷歇导数
+iteratedFDerivWithin	集合内的高阶弗雷歇导数
+lowerBounds	下界集
+lowerClosure	下闭包
+lp	ℓp 空间
+mfderiv	流形导数
+mfderivWithin	集合内的流形导数
+modelWithCornersSelf	自身作为带角模型
+nhds	邻域滤子
+nhdsSet	集合的邻域滤子
+nhdsWithin	集合内的邻域滤子
+nonZeroDivisors	非零因子
+openSegment	开线段
+padicNorm	p 进范数
+quasispectrum	拟谱
+riemannZeta	黎曼 ζ 函数
+rootsOfUnity	单位根
+segment	线段
+selfAdjoint	自伴元
+spectrum	谱
+starRingEnd	复共轭（星环自同态）
+tsupport	拓扑支撑
+uniformity	一致结构的邻近滤子
+unitInterval	单位区间
+unitary	酉元
+upperBounds	上界集
+upperClosure	上闭包
+vectorSpan	向量张成
+Pointwise	逐点运算
+Weights	权
+Minor	拟阵的子式
+Finsupp	有限支撑函数
+Int	整数
+General Linear Group	一般线性群
+Polish	波兰空间
+LSeries	L 级数
+Legendre Symbol	勒让德符号
+Martingale	鞅
+Cofinality	共尾度
+Burnside's lemma	伯恩赛德引理
+Gallagher's ergodic theorem	加拉格尔遍历定理
+Structure theorem of finite abelian groups	有限阿贝尔群结构定理
+Gordan's lemma	戈尔丹引理
+Incenter-excenter lemma	内心–旁心引理
+Sylvester's theorem	西尔维斯特定理
+Jacobian criterion	雅可比判别法
+Tower law over algebraic extensions of domains	整环代数扩张的塔律
+Zariski's Main Theorem	扎里斯基主定理
+Valuative criterion	赋值判别法
+Qcqs lemma	拟紧拟分离引理
+Affine communication lemma	仿射交流引理
+Jensen's Formula	詹森公式
+Equality case of the Rearrangement Inequality	排序不等式的等号情形
+Strict inequality case of the Rearrangement Inequality	排序不等式的严格情形
+Measurable Besicovitch covering theorem	可测贝西科维奇覆盖定理
+Henstock-Sacks inequality	亨斯托克–萨克斯不等式
+Chevalley's theorem	谢瓦莱定理
+Leibniz rule	莱布尼茨法则
+Multidimensional Hales-Jewett theorem	多维黑尔斯–杰维特定理
+Extended Hales-Jewett theorem	扩展黑尔斯–杰维特定理
+Structure theorem of finitely generated abelian groups	有限生成阿贝尔群结构定理
+Structure Theorem For Finite Abelian Groups	有限阿贝尔群结构定理（乘法形式）
+Hadamard three-line theorem	阿达马三线定理
+Euler's reflection formula for the digamma function	双伽马函数的欧拉反射公式
+Digamma duplication formula	双伽马函数倍元公式
+Cauchy-Goursat theorem for a rectangle	矩形上的柯西–古尔萨定理
+Abel's limit theorem	阿贝尔极限定理
+Minimum principle	最小值原理
+Fourier inversion formula	傅里叶反演公式
+Local identity principle	局部恒等原理
+Spectral Theorem	谱定理
+Maximum principle	最大值原理
+Conditional Jensen's inequality	条件詹森不等式
+Koszul formula	科斯居尔公式
+Ramanujan's formula for `E₂`	拉马努金 E₂ 公式
+Ramanujan's formula for `E₄`	拉马努金 E₄ 公式
+Ramanujan's formula for `E₆`	拉马努金 E₆ 公式
+Cauchy-Goursat theorem	柯西–古尔萨定理
+Cauchy integral formula for derivatives	导数的柯西积分公式
+Cauchy integral formula for the first order derivative	一阶导数的柯西积分公式
+Corollary of Liouville's theorem for functions with polynomial growth	多项式增长函数的刘维尔定理推论
+Liouville's theorem for functions with polynomial growth	多项式增长函数的刘维尔定理
+Morera's theorem for the complex plane	复平面上的莫雷拉定理
+Morera's theorem for a disk	圆盘上的莫雷拉定理
+Matiyasevic's theorem	马季亚谢维奇定理
+Minkowski's inequality for functions	函数的闵可夫斯基不等式
+Thales' theorem	泰勒斯定理
+La Hire's theorem	拉伊尔定理
+Alternate segment theorem	弦切角定理
+Vertical Angles Theorem	对顶角定理
+Isosceles Triangle Theorem	等腰三角形定理
+Law of cosines	余弦定理
+Ptolemy's inequality	托勒密不等式
+Law of sines	正弦定理
+Steinitz theorem	施泰尼茨定理
+No wrap-around principle	不回绕原理
+Riesz's theorem	里斯定理
+Ruzsa's triangle inequality	鲁饶三角不等式
+Marica-Schönheim Inequality	马里察–舍恩海姆不等式
+Local LYM inequality	局部 LYM 不等式
+Formula for the Number of Combinations	组合数公式
+Bitstring coding (Assouad 1983, Theorem 2.13)	位串编码（阿苏阿德 1983）
+Inclusion-exclusion principle	容斥原理
+Pigeonhole principle	抽屉原理
+Lovasz formulation of the Kruskal-Katona theorem	克鲁斯卡尔–卡托纳定理的洛瓦斯形式
+Abel's inequality	阿贝尔不等式
+Plünnecke-Ruzsa inequality	普伦内克–鲁饶不等式
+Sedrakyan's lemma	塞德拉基扬引理
+Lubell-Yamamoto-Meshalkin inequality	卢贝尔–山本–梅沙尔金不等式
+Lefschetz principle	莱夫谢茨原理
+Upward Löwenheim–Skolem Theorem	向上勒文海姆–斯科伦定理
+Downward Löwenheim–Skolem theorem	向下勒文海姆–斯科伦定理
+Church-Rosser theorem	丘奇–罗瑟定理
+Schröder-Bernstein Theorem	施罗德–伯恩斯坦定理
+Splitting lemma	分裂引理
+Euler's continued fraction formula	欧拉连分数公式
+Grün's lemma	格林引理
+Britton's Lemma	布里顿引理
+Chain rule for manifolds	流形上的链式法则
+Krull's theorem	克鲁尔定理
+Artin-Rees lemma	阿廷–里斯引理
+Krull's height theorem	克鲁尔高度定理
+Krull's intersection theorem	克鲁尔交定理
+Fundamental identity	基本恒等式
+Kraft's inequality	克拉夫特不等式
+Kraft's inequality for arbitrary codes	任意码的克拉夫特不等式
+Kraft-McMillan Inequality	克拉夫特–麦克米伦不等式
+Gibbs' inequality	吉布斯不等式
+Converse Gibbs' inequality	吉布斯不等式的逆
+Data processing inequality	数据处理不等式
+Liouville's theorem for harmonic functions on the complex plane	复平面调和函数的刘维尔定理
+Catalan's identity	卡塔兰恒等式
+Cassini's identity	卡西尼恒等式
+Bézout's lemma	裴蜀引理
+Hermite's identity	埃尔米特恒等式
+Lifting the exponent lemma	升幂引理
+Zorn's lemma	佐恩引理
+Krein-Milman lemma	克赖因–米尔曼引理
+Orzech's theorem	奥尔泽赫定理
+Sylow's first theorem	西罗第一定理
+Picard-Lindelöf (Cauchy-Lipschitz) theorem	皮卡–林德勒夫定理
+Kummer-Dedekind Theorem	库默尔–戴德金定理
+Cartan's criterion for solvability	嘉当可解性判别法
+Cartan–Dieudonné theorem	嘉当–迪厄多内定理
+Von Neumann Mean Ergodic Theorem	冯·诺伊曼平均遍历定理
+Liouville's Theorem	刘维尔定理
+Periodicity Lemma	周期引理
+First Bird–Wadler duality theorem	伯德–瓦德勒第一对偶定理
+Second Bird–Wadler duality theorem	伯德–瓦德勒第二对偶定理
+Michael's selection theorem	迈克尔选择定理
+Diagonalization theorem	对角化定理
+Schur product theorem	舒尔积定理
+Matrix determinant lemma	矩阵行列式引理
+Weinstein–Aronszajn identity	温斯坦–阿龙沙因恒等式
+Woodbury Identity	伍德伯里恒等式
+Cramer's rule	克拉默法则
+Dynkin's π-λ theorem	邓金 π-λ 定理
+Suslin's Theorem	苏斯林定理
+Lusin separation theorem	卢津分离定理
+Hölder's inequality for integrable functions	可积函数的赫尔德不等式
+L¹ martingale convergence theorem	L¹ 鞅收敛定理
+Optional Sampling theorem	可选抽样定理
+Halmos' theorem: Haar measure is completion regular	哈尔莫斯定理：哈尔测度完备正则
+Lebesgue Decomposition theorem between a signed measure and a measure	符号测度的勒贝格分解定理
+Jordan decomposition theorem	若尔当分解定理
+Almost everywhere martingale convergence theorem	几乎处处鞅收敛定理
+Sard's lemma	萨德引理
+Lévy's generalization of the Borel-Cantelli lemma	莱维推广的博雷尔–坎泰利引理
+Gagliardo-Nirenberg-Sobolev inequality	加利亚尔多–尼伦伯格–索伯列夫不等式
+Vitali-Carathéodory Theorem	维塔利–卡拉泰奥多里定理
+Krylov-Bogolyubov theorem	克雷洛夫–博戈留波夫定理
+Minkowski Convex Body Theorem for compact domain	紧区域的闵可夫斯基凸体定理
+Blichfeldt's Theorem	布利赫菲尔特定理
+Integration by parts on $(∞, a]$	(-∞, a] 上的分部积分
+Law of total probability	全概率公式
+Integration by parts on (-∞, ∞)	(-∞, ∞) 上的分部积分
+Fundamental theorem of calculus-2	微积分基本定理（第二部分）
+Cavalieri's principle	卡瓦列里原理
+Tonelli's Theorem	托内利定理
+Doob's maximal inequality	杜布极大不等式
+Markov's inequality	马尔可夫不等式
+Lusin-Souslin theorem	卢津–苏斯林定理
+Law of the Unconscious Statistician	无意识统计学家定律
+Tonelli's Theorem for set integrals	集合积分的托内利定理
+Vitali's convergence theorem	维塔利收敛定理
+Lévy's upward theorem	莱维向上定理
+Lebesgue dominated convergence theorem	勒贝格控制收敛定理
+Local identity theorem	局部恒等定理
+Baer's criterion	贝尔判别法
+Equational criterion for flatness	平坦性的方程判别法
+Tower law for torsion-free modules	无挠模的塔律
+Tower law over domains	整环上的塔律
+Rees theorem	里斯定理
+Ping-Pong-Lemma	乒乓引理
+Burnside's normal p-complement theorem	伯恩赛德正规 p 补定理
+Nested intervals lemma	闭区间套引理
+Borel's Growth Lemma	博雷尔增长引理
+Schwartz-Zippel lemma	施瓦茨–齐佩尔引理
+Hölder inequality	赫尔德不等式
+Weighted Hölder inequality	加权赫尔德不等式
+Roger's fixed-point theorem	罗杰斯不动点定理
+Four squares theorem	四平方和定理
+Gödel's Beta Function Lemma	哥德尔 β 函数引理
+Goldbach's theorem	哥德巴赫定理
+Dirichlet's Theorem	狄利克雷定理
+Korselt's criterion	科塞尔特判别法
+Zhu Shijie's identity	朱世杰恒等式
+Divisibility by 3 Rule	被 3 整除的判别法
+Kronecker's Theorem	克罗内克定理
+Hermite-Minkowski Theorem	埃尔米特–闵可夫斯基定理
+Hermite Theorem	埃尔米特定理
+Teichmuller-Tukey lemma	泰希米勒–图基引理
+Gauss's Lemma	高斯引理
+Vieta's formula	韦达定理
+Northcott's Theorem	诺斯科特定理
+Landau's inequality	兰道不等式
+Descartes' Rule of Signs	笛卡儿符号法则
+Hoeffding inequality	霍夫丁不等式
+Kolmogorov's 0-1 law	柯尔莫哥洛夫零一律
+Hoeffding's lemma	霍夫丁引理
+Law of total variance	全方差公式
+Chebyshev's inequality	切比雪夫不等式
+Azuma-Hoeffding inequality	东–霍夫丁不等式
+Popoviciu's inequality on variances	波波维丘方差不等式
+Bhatia-Davis inequality on variance	巴蒂亚–戴维斯方差不等式
+Farkas' lemma	法卡斯引理
+Formula for Pythagorean Triples	勾股数公式
+Unfolding Trick	展开技巧
+Minkowski inequality	闵可夫斯基不等式
+Binet's formula	比内公式
+Bohr-Mollerup theorem	玻尔–莫勒鲁普定理
+Separation lemma	分离引理
+John Machin's 1706 formula	梅钦公式
+AM-GM inequality - equality condition	算术–几何平均不等式的等号条件
+AM-GM inequality	算术–几何平均不等式
+AM-GM inequality - strict inequality condition	算术–几何平均不等式的严格条件
+HM-GM inequality	调和–几何平均不等式
+Jordan's inequality	若尔当不等式
+Poisson's summation formula	泊松求和公式
+Young's inequality	杨不等式
+Riesz-Markov-Kakutani representation theorem	里斯–马尔可夫–角谷表示定理
+Dickson's lemma	迪克森引理
+Ruzsa's covering lemma	鲁饶覆盖引理
+Erdős-Stone theorem	埃尔德什–斯通定理
+Whitney weak embedding theorem	惠特尼弱嵌入定理
+Stirling's Formula	斯特林公式
+Strict Jensen inequality	严格詹森不等式
+Strict Jensen's inequality	严格詹森不等式（凹函数）
+Three Subgroups Lemma	三子群引理
+Goursat's lemma	古尔萨引理
+Nakayama's Lemma	中山引理
+Cauchy product formula	柯西乘积公式
+Equational criterion for vanishing	消失性的方程判别法
+Cartan's formula	嘉当公式
+Sequential Banach-Alaoglu theorem	序列巴拿赫–阿劳格鲁定理
+Approximate parallelogram law	近似平行四边形法则
+Eisenstein's lemma	艾森斯坦引理
+Gauss' lemma	高斯引理（多项式）
+Fermat-Euler totient theorem	费马–欧拉定理
+Bergelson Intersectivity Lemma	伯格尔森交性引理
+Spectral mapping theorem	谱映射定理
+Poisson Integral Formula	泊松积分公式
+Hall-Witt identity	霍尔–维特恒等式
+L'Hôpital's rule	洛必达法则
+Euler's four-square identity	欧拉四平方恒等式
+Stone's Separation Theorem	斯通分离定理
+Cantor-Bendixson Theorem	康托尔–本迪克松定理
+First mean value theorem for interval integrals (arbitrary measure, nonnegativity)	区间积分第一中值定理
+Second mean value theorem for interval integrals	区间积分第二中值定理
+First mean value theorem for set integrals (pointwise nonnegativity)	集合积分第一中值定理
+Noether normalization lemma	诺特正规化引理
+Fodor's lemma	福多尔引理
+Hausdorff–Alexandroff theorem	豪斯多夫–亚历山德罗夫定理
+Kőnig's infinity lemma	柯尼希无穷引理
+Shrinking lemma	收缩引理
+Artin--Tate lemma	阿廷–泰特引理
+Fortuin-Kasteleyn-Ginibre Inequality	FKG 不等式
+Chicken McNugget theorem	麦乐鸡定理
+Hahn embedding theorem for an ordered module	有序模的哈恩嵌入定理
+Parseval's identity	帕塞瓦尔恒等式
+Deduction theorem	演绎定理
+Holley Inequality	霍利不等式
+Integration by parts for line derivatives	方向导数的分部积分
+Integration by parts for Fréchet derivatives	弗雷歇导数的分部积分
+Fundamental theorem of calculus-1	微积分基本定理（第一部分）
+Alexander's subbasis theorem	亚历山大子基定理
+Law of Quadratic Reciprocity for the Jacobi symbol	雅可比符号的二次互反律
+Jacobi identity	雅可比恒等式
+Hausdorff's maximality principle	豪斯多夫极大原理
+Rearrangement inequality	排序不等式
+Fréchet–von Neumann–Jordan Theorem	弗雷歇–冯·诺伊曼–若尔当定理
+Triangle inequality	三角不等式
+De Morgan's laws	德摩根律
+Bernoulli's inequality	伯努利不等式
+Kummer's Theorem	库默尔定理
+Legendre's Theorem	勒让德定理
+Erdős-Kaplansky Theorem	埃尔德什–卡普兰斯基定理
+Gregory-Newton formula	格雷戈里–牛顿公式
+Gelfand's formula	盖尔范德公式
+Chebyshev's Sum Inequality	切比雪夫求和不等式
+Faulhaber's theorem	福尔哈伯定理
+Cauchy criterion	柯西准则
+Cramér-Wold theorem	克拉梅尔–沃尔德定理
+Tannery's theorem	坦纳里定理
+Arithmetic mean-geometric mean inequality	算术–几何平均不等式（实数）
+Choose	二项式系数
+Unoriented	无向角
+Ramification Inertia	分歧与惯性
+Nat.coprime_fermatNumber_fermatNumber	费马数两两互素（哥德巴赫）
+# names disambiguated by position in the map (agent draft, candidate; full Lean names)
+CategoryTheory.Bicategory.LeftExtension.IsKan	左 Kan 扩张性
+CategoryTheory.Bicategory.LeftLift.IsKan	左 Kan 提升性
+CategoryTheory.Bicategory.RightExtension.IsKan	右 Kan 扩张性
+CategoryTheory.Bicategory.RightLift.IsKan	右 Kan 提升性
+MvQPF.WEquiv	多元 W 等价
+Finpartition.IsUniform	一致划分
+IdealFilter.IsUniform	一致理想滤子
+MeasureTheory.pdf.IsUniform	均匀分布
+PFunctor.Approx.Agree	近似相容
+SimpleGraph.IsUniform	ε 一致顶点对
+Valuation.IsUniformizer	是一致化元
+LinearMap.GeneralLinearGroup	线性自同构群
+Algebra.Extension.H1Cotangent	扩张的一阶余切同调
+CategoryTheory.Adjunction.IsTriangulated	三角伴随
+CategoryTheory.Functor.IsTriangulated	三角函子
+CategoryTheory.IsTriangulated	三角范畴
+CategoryTheory.ObjectProperty.IsTriangulated	三角子范畴
+EuclideanGeometry.angle_le_angle_add_angle	角的三角不等式
+Affine.Triangle	仿射三角形
+CategoryTheory.Pretriangulated.Triangle	三角范畴中的三角
+Int.ceil	整数上取整
+Nat.ceil	自然数上取整
+Finset.sup	有限集上确界
+iSup	指标上确界
+IsUpperSet	是上集
+Topology.IsUpperSet	上集拓扑
+Int.floor	整数下取整
+Nat.floor	自然数下取整
+Finset.inf	有限集下确界
+iInf	指标下确界
+CategoryTheory.Limits.Sigma.desc	余积的诱导映射
+CategoryTheory.Limits.colimit.desc	余极限的诱导映射
+CategoryTheory.Limits.coprod.desc	二元余积的诱导映射
+IsLowerSet	是下集
+Topology.IsLowerSet	下集拓扑
+Equiv.Perm.Disjoint	不交置换
+Finmap.Disjoint	有限映射不交
+Function.IsFixedPt	是不动点
+Function.fixedPoints	不动点集
+MvQPF.Fix	多元 QPF 初始代数
+QPF.Fix	QPF 初始代数
+Algebra.IsInvariant	群作用下的不变子环
+IsInvariant	动力系统不变集
+IsIrreducible	不可约集
+Matrix.IsIrreducible	不可约矩阵
+ProbabilityTheory.Kernel.IsIrreducible	不可约马尔可夫核
+RootPairing.IsIrreducible	不可约根系
+LucasLehmer.X	卢卡斯–莱默辅助环
+MvPolynomial.X	多元多项式变元
+MvPowerSeries.X	多元幂级数变元
+PowerSeries.X	幂级数变元
+CategoryTheory.Bicategory.Lan.CommuteWith	左 Kan 扩张与之交换
+CategoryTheory.Bicategory.LanLift.CommuteWith	左 Kan 提升与之交换
+CategoryTheory.MorphismProperty.IsCompatibleWithShift	态射性质与平移相容
+HomRel.IsCompatibleWithShift	同态关系与平移相容
+CategoryTheory.Pairwise	两两交范畴
+Multiset.Pairwise	多重集两两满足
+Set.Pairwise	集合两两满足
+Stream'.Seq.Pairwise	序列两两满足
+SSet.Truncated.IsStrictSegal	截断单纯集严格 Segal
+SSet.StrictSegal	严格 Segal 结构
+SSet.Truncated.StrictSegal	截断严格 Segal 结构
+List.Sbtw	列表严格介于
+Submodule.exists_sub_one_mem_and_smul_eq_zero_of_fg_of_le_smul	中山引理（有限生成形式）
+Algebra.IsCentral	中心代数
+CategoryTheory.Center	德林费尔德中心
+ArithmeticFunction.IsMultiplicative	积性函数
+MeasureTheory.VectorMeasure.HasProd	向量测度的乘积
+CategoryTheory.Functor.prod	函子的积
+CategoryTheory.Limits.MultispanShape.prod	多重跨度形状的积
+Finset.prod	有限集求积
+Finsupp.prod	有限支撑函数的积
+MeasureTheory.Measure.prod	乘积测度
+ModelWithCorners.prod	带角模型的积
+Multiset.prod	多重集的积
+Bicategory.Opposite.Hom2	对偶双范畴的二态射
+CategoryTheory.Bicategory.Adj.Hom₂	伴随双范畴的二态射
+CategoryTheory.Bicategory.InducedBicategory.Hom₂	诱导双范畴的二态射
+CategoryTheory.Cat.Hom₂	范畴之间的二态射
+CategoryTheory.FreeBicategory.Hom₂	自由双范畴的二态射
+SimpleGraph.IsBipartiteWith	按给定划分的二部图
+IsRelPrime	相对互素
+PNat.Coprime	正整数互素
+AddSubgroup.IsComplement	加法互补子集
+CategoryTheory.Subterminals	亚终对象范畴
+Equiv.swap	对换
+FormalGroup.IsComm	交换形式群
+Function.Commute	函数可交换
+Function.swap	交换参数
+CategoryTheory.Adjunction.CommShift	伴随与平移交换
+CategoryTheory.Equivalence.CommShift	等价与平移交换
+CategoryTheory.NatTrans.CommShift	自然变换与平移交换
+ModuleCat.AlternatingMap	模范畴中的交错映射
+BoxIntegral.TaggedPrepartition.IsSubordinate	带标记划分从属
+BumpCovering.IsSubordinate	单位分解从属于覆盖
+CategoryTheory.Endofunctor.Algebra	自函子代数
+CategoryTheory.Monad.Algebra	单子代数
+FirstOrder.Language.IsAlgebraic	代数语言
+Subalgebra.IsAlgebraic	代数子代数
+Module.AEval	多项式作用下的模
+Polynomial.eval₂	多项式经同态求值
+AlgebraicGeometry.IsAffine	是仿射概形
+WeierstrassCurve.Affine	仿射魏尔斯特拉斯曲线
+Convexity.ConvexSpace.AffineMap	凸空间仿射映射
+Convexity.IsAffineMap	是凸空间仿射映射
+Matrix.invOf_add_mul_mul	伍德伯里恒等式（可逆元形式）
+IsTrans	传递性
+SetRel.IsTrans	集合关系传递
+CategoryTheory.LaxFunctor.PseudoCore	松弛函子的伪核心
+CategoryTheory.OplaxFunctor.PseudoCore	余松弛函子的伪核心
+one_add_mul_self_le_rpow_one_add	伯努利不等式（实指数）
+AddAction.sum_card_fixedBy_eq_card_orbits_mul_card_addGroup	伯恩赛德引理（加法）
+CategoryTheory.Bicategory.Adj	双范畴的伴随双范畴
+CategoryTheory.Bicategory.Adjunction	双范畴中的伴随
+Graph.Adj	图的相邻
+Matrix.IsAdjointPair	矩阵伴随对
+CategoryTheory.PreGaloisCategory.IsGalois	伽罗瓦对象
+IsGaloisGroup	是伽罗瓦群
+Polynomial.Gal	多项式的伽罗瓦群
+AbsoluteValue.LiesOver	绝对值位于其上
+Ideal.LiesOver	理想位于其上
+NumberField.ComplexEmbedding.LiesOver	复嵌入位于其上
+NumberField.InfinitePlace.LiesOver	无穷位位于其上
+IsAtomic.of_isChain_bounded	佐恩引理（原子格形式）
+MvQPF.Cofix	多元 QPF 终余代数
+QPF.Cofix	QPF 终余代数
+CategoryTheory.Comonad.Coalgebra	余单子余代数
+CategoryTheory.Endofunctor.Coalgebra	自函子余代数
+Algebra.Extension.Cotangent	扩张的余切模
+Ideal.Cotangent	理想的余切模
+Algebra.Extension.CotangentSpace	扩张的余切空间
+IsLocalRing.CotangentSpace	局部环的余切空间
+CategoryTheory.Bicategory.Comonad	双范畴中的余单子
+IsCoatomic	余原子格
+Complex.cos	复余弦
+Complex.hasSum_cos	余弦的幂级数展开
+Bornology.IsCobounded	余有界集
+Filter.IsCobounded	滤子余有界
+CategoryTheory.Functor.CoconeTypes.IsColimit	类型余锥是余极限
+CategoryTheory.Limits.IsColimit	是余极限
+CategoryTheory.Functor.ColimitType	函子的余极限类型
+CommRingCat.Colimits.ColimitType	交换环范畴的余极限构造
+MonCat.Colimits.ColimitType	幺半群范畴的余极限构造
+RingCat.Colimits.ColimitType	环范畴的余极限构造
+AddMonoid.Coprod	加法幺半群的自由积
+Monoid.Coprod	幺半群的自由积
+Function.Coequalizer	函数余等化子
+HomotopicalAlgebra.cofibrations	余纤维化类
+HomotopicalAlgebra.cofibrantObjects	余纤维对象类
+CategoryTheory.MorphismProperty.CostructuredArrow	受限余结构箭头
+CategoryTheory.Abelian.SpectralObject.opcycles	谱对象的余闭链
+HomologicalComplex.opcycles	同调复形的余闭链
+Pell.eq_pell	佩尔方程的解（定理）
+MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto	依分布收敛的刻画
+CategoryTheory.Limits.PreservesBinaryBiproducts	保持所有二元双积
+CategoryTheory.Limits.PreservesColimits	保持所有余极限
+CategoryTheory.Limits.PreservesLimits	保持所有极限
+CategoryTheory.Limits.PreservesFilteredColimitsOfSize	保持给定大小的滤余极限
+CategoryTheory.Lax.LaxTrans.Modification	松弛变换的修饰
+CategoryTheory.Lax.OplaxTrans.Modification	松弛函子间余松弛变换的修饰
+CategoryTheory.Oplax.LaxTrans.Modification	余松弛函子间松弛变换的修饰
+CategoryTheory.Oplax.OplaxTrans.Modification	余松弛变换的修饰
+CategoryTheory.Oplax.StrongTrans.Modification	余松弛函子间强变换的修饰
+CategoryTheory.Pseudofunctor.StrongTrans.Modification	伪函子间强变换的修饰
+PNat.val	正整数的值
+ZMod.val	模 n 剩余的代表
+ValuationRing.ValueGroup	赋值环的值群
+ValuationSubring.ValueGroup	赋值子环的值群
+HahnEmbedding.IsPartial	是部分哈恩嵌入
+HahnEmbedding.Partial	部分哈恩嵌入
+AlgebraicGeometry.Scheme.PartialIso	概形的部分同构
+Order.PartialIso	序部分同构
+IsPartialOrder	偏序关系
+FirstOrder.Language.PartialEquiv	结构间的部分同构
+DirichletCharacter.Even	偶狄利克雷特征标
+Function.Even	偶函数
+FourierTransform.fourierCLM	傅里叶变换（连续线性映射）
+CategoryTheory.Abelian.image	阿贝尔范畴中的像
+CategoryTheory.Limits.IsImage	是像
+CategoryTheory.Limits.image	范畴中的像
+Finset.image	有限集的像
+OpenPartialHomeomorph.IsImage	局部同胚下是像
+PartialEquiv.IsImage	部分等价下是像
+CategoryTheory.EnrichedCat	充实范畴的范畴
+Algebra.Smooth	光滑代数
+AlgebraicGeometry.Smooth	光滑态射（概形）
+RingHom.Smooth	光滑环同态
+Matrix.mulVec_cramer	克拉默法则（向量形式）
+Order.KrullDimLE	序的克鲁尔维数不超过
+Ring.KrullDimLE	环的克鲁尔维数不超过
+CategoryTheory.Limits.ColimitPresentation.Total	余极限表示的全范畴
+Quiver.Total	箭图的全箭集
+MeasureTheory.integral_condExp_indicator	全概率公式（条件期望形式）
+FiberBundleCore.TotalSpace	纤维丛核心的全空间
+CategoryTheory.Triangulated.Octahedron'	八面体公理（变体）
+IsCofinal	是共尾集
+Order.Cofinal	共尾子集
+Projectivization.IsCollinear	射影共线
+NumberField.ComplexEmbedding.IsConj	共轭复嵌入
+Quandle.Conj	共轭拟群
+CategoryTheory.GrothendieckTopology.Cover.Arrow.Relation	覆盖箭头间的关系
+CategoryTheory.GrothendieckTopology.Cover.Relation	覆盖的关系
+CategoryTheory.Limits.Types.Pushout.Rel	类型推出的关系
+CategoryTheory.PreZeroHypercover.Relation	零超覆盖的关系
+CommRingCat.Colimits.Relation	交换环余极限的关系
+MonCat.Colimits.Relation	幺半群余极限的关系
+RingCat.Colimits.Relation	环余极限的关系
+IsRelUpperSet	是关系上集
+IsRelLowerSet	是关系下集
+LinearRecurrence.IsSolution	线性递推的解
+Module.Relations.Solution	模关系的解
+CategoryTheory.GrothendieckTopology.over	切片上的格罗滕迪克拓扑
+CategoryTheory.Sheaf.over	层限制到切片
+CategoryTheory.MorphismProperty.Under	受限余切片
+CategoryTheory.Under	余切片范畴
+Ideal.under	理想的收缩
+CategoryTheory.Limits.HasBinaryBiproducts	具有所有二元双积
+CategoryTheory.Limits.HasColimits	具有所有余极限
+CategoryTheory.HasInjectiveResolutions	具有足够单射分解
+HomologicalComplex.HasHomology	同调复形具有同调
+CategoryTheory.MorphismProperty.HasQuotient	态射性质的商
+CategoryTheory.MorphismProperty.HasCardinalLT	态射性质的基数小于
+CategoryTheory.ObjectProperty.HasCardinalLT	对象性质的基数小于
+CategoryTheory.HasProjectiveResolutions	具有足够射影分解
+CategoryTheory.Bicategory.HasLeftKanExtension	双范畴中具有左 Kan 扩张
+CategoryTheory.Limits.HasPullbacks	具有所有拉回
+CategoryTheory.MorphismProperty.HasPullbacks	态射类具有拉回
+CategoryTheory.PreZeroHypercover.HasPullbacks	零超覆盖具有拉回
+CategoryTheory.Precoverage.HasPullbacks	预覆盖具有拉回
+CategoryTheory.Presieve.HasPullbacks	预筛具有拉回
+ComplexShape.Embedding.HasLift	复形形状嵌入具有提升
+CategoryTheory.GradedObject.HasMap	分次对象具有映射
+StandardEtalePair.HasMap	标准平展对具有映射
+CochainComplex.HasMapBifunctor	上链复形具有映射双函子
+CompHausLike.HasExplicitPullbacks	具有所有显式拉回
+CategoryTheory.Limits.HasLimits	具有所有极限
+SSet.Subcomplex.Pairing.IsInner	内配对
+Submodule.IsPrimary	准素子模
+Algebra.IsGeometricallyReduced	几何既约代数
+CategoryTheory.Limits.IsTerminal.from	到终对象的态射
+CategoryTheory.Discrete.functor	离散范畴上的函子
+Monotone.functor	单调映射诱导的函子
+PresheafOfModules.Elements	模预层的元素
+WeierstrassCurve.Affine.FunctionField	椭圆曲线的函数域
+ProbabilityTheory.Kernel.IndepFun	关于核的函数独立
+IsFractional	是分式理想
+SetLike.GradedMul	子集分次乘法
+DirectSum.GAlgebra	直和分次代数
+GradedMonoid.GMonoid	分次幺半群结构
+SetLike.GradedMonoid	子集分次幺半群
+SetLike.GradedSMul	子集分次数乘
+DirectSum.GRing	直和分次环
+AlgebraicGeometry.IsSeparated	分离态射
+AlgebraicGeometry.Scheme.IsSeparated	分离概形
+CategoryTheory.ObjectProperty.IsSeparating	分离对象族
+CategoryTheory.Presieve.IsSeparatedFor	对预筛可分离
+Metric.IsSeparated	度量分离集
+SetRel.IsSeparated	关系分离集
+Matrix.SeparatingRight	矩阵右分离
+Matrix.SeparatingLeft	矩阵左分离
+MeasurableSpace.SeparatesPoints	可测空间分离点
+Subalgebra.SeparatesPoints	子代数分离点
+CategoryTheory.SimplicialObject.Split	分裂单纯对象
+Polynomial.Splits	多项式分裂
+CategoryTheory.IsSplitMono	是分裂单态射
+CategoryTheory.IsSplitEpi	是分裂满态射
+Polynomial.IsSplittingField	是分裂域
+CategoryTheory.Decomposed	分解范畴
+CategoryTheory.Factorisation	态射的分解
+DirectSum.Decomposition	直和分解
+Echelon.Decomposition	阶梯形分解
+ProbabilityTheory.meas_ge_le_variance_div_sq	切比雪夫不等式（方差形式）
+BoxIntegral.Prepartition.IsPartition	盒的划分
+BoxIntegral.TaggedPrepartition.IsPartition	带标记的盒划分
+Nat.Partition	整数分拆
+Setoid.IsPartition	集合划分
+Setoid.Partitions	划分族
+SimpleGraph.Partition	图的顶点划分
+Differentiable.apply_eq_apply_of_bounded	刘维尔定理（复分析）
+Differentiable.isConst_of_isBigO_one	刘维尔定理（有界整函数为常数）
+Liouville.transcendental	刘维尔数是超越数
+IsLiouville	刘维尔扩张（微分域）
+CategoryTheory.CreatesColimits	创造所有余极限
+CategoryTheory.CreatesLimits	创造所有极限
+CategoryTheory.Functor.Initial	初始函子
+CategoryTheory.Limits.IsInitial	是始对象
+Ordinal.IsInitial	初始序数
+CategoryTheory.ToType	具体范畴的底类型
+Multiset.ToType	多重集的元素类型
+Ordinal.ToType	序数的代表良序类型
+CategoryTheory.ProfunctorCore	剖函子核心
+Ideal.ResidueField	理想的剩余域
+AddGroup.ResiduallyFinite	加法群剩余有限
+CategoryTheory.Triangulated.TStructure.plus	有下界（t 结构）
+CochainComplex.plus	有下界（上链复形）
+HomotopyCategory.plus	有下界（同伦范畴）
+CochainComplex.Plus	有下界上链复形范畴
+DerivedCategory.Plus	有下界导出范畴
+HomotopyCategory.Plus	有下界同伦范畴
+CategoryTheory.Functor.Additive	加性函子
+IsAddCommutative	加法交换结构
+IsAddQuantale	是加法量子格
+Nat.Prime.emultiplicity_factorial	勒让德定理（重数形式）
+Nat.factorization_factorial	勒让德定理（分解形式）
+padicValNat_factorial	勒让德定理（p 进赋值形式）
+MeasureTheory.SignedMeasure.HaveLebesgueDecomposition	符号测度的勒贝格分解
+MeasureTheory.VectorMeasure.tendsto_integral_of_dominated_convergence	控制收敛定理（向量测度）
+MeasureTheory.tendsto_condExpL1_of_dominated_convergence	控制收敛定理（条件期望）
+MeasureTheory.MeasureSpace	测度空间
+AlgebraicGeometry.Scheme.Opens.ι	开子概形的包含
+AlgebraicGeometry.Scheme.homOfLE	开集包含诱导的态射
+CategoryTheory.Grothendieck.ι	格罗滕迪克构造的包含
+CategoryTheory.Limits.Fork.ι	叉的包含
+CategoryTheory.Limits.Sigma.ι	余积的包含
+CategoryTheory.Limits.colimit.ι	余极限的包含
+CategoryTheory.Limits.image.ι	像的包含
+CategoryTheory.Limits.kernel.ι	核的包含
+CategoryTheory.ObjectProperty.ι	全子范畴的包含
+CategoryTheory.homOfLE	序关系给出的态射
+CliffordAlgebra.ι	克利福德代数的包含
+SSet.Subcomplex.ι	子复形的包含
+RingHom.ContainsIdentities	环同态性质包含恒等
+Flow.IsSemiconjugacy	流的半共轭
+Function.Semiconj	函数半共轭
+LieAlgebra.IsSemisimple	半单李代数
+Module.End.IsSemisimple	半单自同态
+LinearMap.BilinForm.IsPosSemidef	半正定双线性型
+LinearMap.IsPosSemidef	半正定线性映射
+Matrix.PosSemidef	半正定矩阵
+SemiNormedGrp₁	范数不增映射的半赋范群范畴
+CategoryTheory.Over.isMono	切片中的单态射
+CategoryTheory.Simple	单对象
+Graph.Simple	是简单图
+LieAlgebra.IsSimple	单李代数
+Quiver.SingleObj	单对象箭图
+CategoryTheory.Injective	内射对象
+FirstOrder.Language.LHom.Injective	单射语言同态
+Module.Injective	内射模
+ComplexShape.Embedding	复形形状嵌入
+FirstOrder.Language.Embedding	结构嵌入
+SimpleGraph.Embedding	图嵌入
+Topology.IsEmbedding	拓扑嵌入
+CategoryTheory.Abelian.FreydMitchell.EmbeddingRing	弗雷德–米切尔嵌入环
+CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.EmbeddingRing	格罗滕迪克阿贝尔范畴的嵌入环
+CategoryTheory.MorphismProperty.monomorphisms	单态射类
+Combinatorics.Line.IsMono	单色组合线
+Combinatorics.Subspace.IsMono	单色组合子空间
+AddMonoidAlgebra.single	加法幺半群代数的单项
+DFinsupp.single	依赖有限支撑单点函数
+HomologicalComplex.single	集中于单一次数的复形
+Matrix.single	单元素矩阵
+MonoidAlgebra.single	幺半群代数的单项
+Pi.single	单点函数（积类型）
+CochainComplex.singleFunctor	上链复形单点函子
+DerivedCategory.singleFunctor	导出范畴单点函子
+AddGroupExtension.Splitting	加法群扩张的分裂
+CategoryTheory.ShortComplex.Splitting	短复形的分裂
+GroupExtension.Splitting	群扩张的分裂
+MeasureTheory.integral_tendsto_of_tendsto_of_antitone	单调收敛定理（积分形式）
+Sym2.GameAdd	无序对博弈和
+CategoryTheory.Conv	卷积幺半群
+Order.Preimage	序关系的原像
+Nat.Primrec	自然数原始递归
+FirstOrder.Language.BoundedFormula.IsAtomic	原子公式
+IsAtom	原子
+IsAtomic	原子格
+CategoryTheory.Limits.BinaryBicone.IsBilimit	二元双锥是双极限
+CategoryTheory.Limits.Bicone.IsBilimit	双锥是双极限
+Lattice.BicartSq	格中的双笛卡尔方块
+HomotopicalAlgebra.bifibrantObjects	双纤维对象类
+IsBilinearMap	是双线性映射
+Ideal.IsTwoSided	是双边理想
+CategoryTheory.Bicone	双锥范畴
+HasStrictDerivAt.to_localInverse	反函数定理（一元）
+HasStrictDerivAt.of_local_left_inverse	反函数的导数（一元）
+CoxeterSystem.IsReflection	考克斯特反射
+Submodule.reflection	关于子空间的反射
+LinearMap.IsReflective	可反射向量（根系）
+CategoryTheory.Limits.ReflectsColimits	反映所有余极限
+CategoryTheory.Limits.ReflectsLimits	反映所有极限
+CategoryTheory.Lax.OplaxTrans	松弛函子间的余松弛变换
+CategoryTheory.Oplax.OplaxTrans	余松弛变换
+AddOpposite.unop	加法对偶取回
+CategoryTheory.Functor.unop	函子取消对偶
+MulOpposite.unop	乘法对偶取回
+MvPowerSeries.IsRestricted	是受限多元幂级数
+MvPowerSeries.Restricted	受限多元幂级数
+PowerSeries.IsRestricted	是受限幂级数
+WeierstrassCurve.VariableChange	魏尔斯特拉斯曲线的变量替换
+intervalIntegral.integral_deriv_smul_comp	积分换元公式
+Subgroup.exists_mulEquiv_eq_graph	古尔萨引理（同构图形式）
+Submodule.exists_equiv_eq_graph	古尔萨引理（子模同构图形式）
+Submodule.goursat	古尔萨引理（子模）
+MvPowerSeries.HasSubst	多元幂级数可代入
+PowerSeries.HasSubst	幂级数可代入
+AddSubgroup.Commensurable	加法子群可公度
+Algebra.IsSeparable	可分代数扩张
+IsSeparable	可分元
+MeasureTheory.IsSeparable	可分测度
+TopologicalSpace.IsSeparable	可分集（拓扑）
+FirstOrder.Language.DefinableSet	可定义集（类型）
+CategoryTheory.LocalizerMorphism.Derives	局部化态射可导出
+ContextFreeGrammar.Derives	上下文无关文法推导
+Set.Countable	可数集
+HasCountableSeparatingOn	可数分离族
+MeasurableSpace.CountablySeparated	可测空间可数分离
+Filter.IsCountablyGenerated	可数生成滤子
+MeasurableSpace.CountablyGenerated	可数生成 σ 代数
+Filter.CountableGenerateSets	滤子的可数生成集
+IsCountablySpanning	可数覆盖集族
+MvPowerSeries.HasEval	多元幂级数可求值
+PowerSeries.HasEval	幂级数可求值
+BoxIntegral.Integrable	盒积分可积
+MeasureTheory.AEEqFun.Integrable	几乎处处等价类可积
+MeasureTheory.VectorMeasure.Integrable	关于向量测度可积
+AddGroup.IsSolvable	可解加法群
+Group.IsSolvable	可解群
+LieAlgebra.IsSolvable	可解李代数
+CategoryTheory.Functor.IsAccessible	可及函子
+Quiver.Reachable	箭图中可达
+SimpleGraph.Reachable	图中可达
+ContinuousLinearMap.IsInvertible	可逆连续线性映射
+Module.Invertible	可逆模
+CategoryTheory.Bicategory.IsRightAdjoint	双范畴中是右伴随
+CategoryTheory.Bicategory.RightAdjoint	双范畴中的右伴随
+CategoryTheory.Functor.IsRightAdjoint	右伴随函子
+CategoryTheory.Limits.BinaryCofan.inr	二元余扇的右包含
+CategoryTheory.Limits.PushoutCocone.inr	推出余锥的右包含
+CategoryTheory.Limits.biprod.inr	双积的右包含
+CategoryTheory.Limits.coprod.inr	二元余积的右包含
+CategoryTheory.Limits.pushout.inr	推出的右包含
+Unitization.inr	单位化的嵌入
+CategoryTheory.Arrow.RightHomotopy	箭头的右同伦
+HomotopicalAlgebra.PathObject.RightHomotopy	路径对象的右同伦
+HomotopicalAlgebra.PrepathObject.RightHomotopy	预路径对象的右同伦
+CategoryTheory.Arrow.right	箭头的终点
+CategoryTheory.StructuredArrow.right	结构箭头的目标对象
+CategoryTheory.Under.right	余切片的对象
+CategoryTheory.Bicategory.RightExtension	双范畴中的右扩张
+CategoryTheory.Functor.RightExtension	函子的右扩张
+IsRightContinuous	右连续函数
+MeasureTheory.Filtration.IsRightContinuous	右连续过滤
+QuadraticMap.Anisotropic	各向异性二次型
+RootPairing.IsAnisotropic	各向异性根配对
+CategoryTheory.PreOneHypercover.Homotopy	超覆盖间的同伦
+CategoryTheory.ShortComplex.Homotopy	短复形的同伦
+CategoryTheory.SimplicialObject.Homotopy	单纯对象的同伦
+ContinuousMap.Homotopic	连续映射同伦
+ContinuousMap.Homotopy	连续映射的同伦
+Path.Homotopic	道路同伦
+Path.Homotopy	道路的同伦
+SSet.Homotopy	单纯集的同伦
+SSet.RelativeMorphism.Homotopy	相对态射的同伦
+TopCat.Homotopy	拓扑空间范畴中的同伦
+TopPair.Homotopy	空间偶的同伦
+CategoryTheory.ShortComplex.HomotopyEquiv	短复形的同伦等价
+ContinuousMap.HomotopyEquiv	空间的同伦等价
+HomotopyEquiv	链同伦等价
+HomotopicalAlgebra.BifibrantObject.HoCat	双纤维对象的同伦范畴
+HomotopicalAlgebra.CofibrantObject.HoCat	余纤维对象的同伦范畴
+HomotopicalAlgebra.FibrantObject.HoCat	纤维对象的同伦范畴
+SSet.HomotopyCategory	单纯集的同伦范畴
+SSet.Truncated.HomotopyCategory	截断单纯集的同伦范畴
+Action.HomSubtype	作用范畴的同态子类型
+Bipointed.HomSubtype	双点类型的同态子类型
+CategoryTheory.Functor.IsIso	函子是同构
+CategoryTheory.IsIso	是同构
+CategoryTheory.IsIsomorphic	对象同构
+CategoryTheory.MorphismProperty.isomorphisms	同构类
+IsHomeomorph	是同胚
+CategoryTheory.Functor.IsHomological	同调函子
+CategoryTheory.ShortComplex.homology	短复形的同调
+EckmannHilton.IsUnital	埃克曼–希尔顿单位性
+Function.IsPeriodicPt	是周期点
+Function.periodicPts	周期点集
+Finset.sum	有限集求和
+Finsupp.sum	有限支撑函数的和
+MeasureTheory.Measure.sum	测度的和
+Multiset.sum	多重集的和
+SimpleGraph.sum	图的不交并
+SimpleGraph.Walk.IsHamiltonian	哈密顿路
+ContinuousMapZero.UniqueHom	保零连续函数演算的唯一性
+AddAction.orbitRel.Quotient	加法轨道空间
+AddCommGrpCat.Colimits.Quot	加法交换群余极限的商
+AddCon.Quotient	加法同余的商
+CategoryTheory.MorphismProperty.Q	到局部化的函子
+CategoryTheory.Quotient	商范畴
+CompareReals.Q	有理数（实数构造比较）
+Con.Quotient	同余的商
+DerivedCategory.Q	到导出范畴的函子
+DoubleCoset.Quotient	双陪集空间
+IndexedPartition.Quotient	带指标划分的商
+Module.Relations.Quotient	关系给出的商模
+ModuleCon.Quotient	模同余的商
+MulAction.orbitRel.Quotient	轨道空间
+NormedAddGroupHom.IsQuotient	赋范商映射
+Path.Homotopic.Quotient	道路同伦类
+RingCon.Quotient	环同余的商
+SMulCon.Quotient	数乘同余的商
+AddAction.QuotientAction	加法商作用
+MulAction.orbitEquivQuotientStabilizer	轨道与陪集空间的等价
+Submodule.hasQuotient	商空间（子模）
+Matroid.IsCircuit	拟阵的回路
+SimpleGraph.Walk.IsCircuit	图的回路
+Turing.TM0.Cfg	TM0 图灵机格局
+Turing.TM1.Cfg	TM1 图灵机格局
+Turing.TM2.Cfg	TM2 图灵机格局
+Turing.ToPartrec.Cfg	部分递归图灵机格局
+Equiv.Perm.IsCycle	轮换
+SimpleGraph.Walk.IsCycle	图的圈
+GenContFract.TerminatedAt	连分数在此终止
+Stream'.Seq.TerminatedAt	序列在此终止
+HomogeneousLocalization.AtPrime	齐次局部化（素理想处）
+IsLocalization.AtPrime	在素理想处的局部化
+IsLocalizedModule.AtPrime	模在素理想处的局部化
+Localization.AtPrime	素理想处的局部化环
+AddAction.IsBlock	加法作用的块
+MulAction.IsBlock	作用的块
+AddAction.BlockMem	加法作用的块成员
+IsField	是域
+Equiv.Perm.Basis	置换的基
+Filter.IsBasis	是滤子基
+LieAlgebra.Basis	李代数的基
+Matroid.IsBasis	拟阵的基
+QuaternionAlgebra.Basis	四元数代数的基
+RootPairing.Base	根系的基
+TopologicalSpace.Opens.IsBasis	开集基
+IsBaseChange	基变换
+basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix	基变换公式（矩阵）
+ENat.card	扩展自然数基数
+Finset.card	有限集的元素个数
+Fintype.card	有限类型的元素个数
+Multiset.card	多重集的元素个数
+Nat.card	自然数值基数
+Ordinal.card	序数的基数
+CategoryTheory.isCardinalPresentable	基数可表现对象类
+SSet.FundamentalGroupoid	单纯集的基本广群
+SSet.Truncated.FundamentalGroupoid	截断单纯集的基本广群
+AlgebraicGeometry.Scheme.basicOpen	概形的基本开集
+Ideal.ncard_primesOver_mul_ramificationIdxIn_mul_inertiaDegIn	基本恒等式（伽罗瓦情形）
+CategoryTheory.PreGaloisCategory.IsFundamentalGroup	伽罗瓦范畴的基本群
+CategoryTheory.CosimplicialObject.Augmented	增广余单纯对象
+CategoryTheory.SimplicialObject.Augmented	增广单纯对象
+SSet.Augmented	增广单纯集
+math:decl/Complex	复数
+AddEquiv.trans	加法等价的复合
+AddMonoidHom.comp	加法同态的复合
+AlgHom.comp	代数同态的复合
+AlgebraicGeometry.Scheme.Cover.trans	覆盖的复合
+CategoryTheory.Abelian.Ext.comp	Ext 的复合（米田积）
+CategoryTheory.Equivalence.trans	范畴等价的复合
+CategoryTheory.Functor.comp	函子的复合
+CochainComplex.HomComplex.Cochain.comp	上链的复合
+Composition	整数的有序分拆
+ContinuousLinearMap.comp	连续线性映射的复合
+ContinuousMap.comp	连续映射的复合
+Equiv.trans	等价的复合
+Function.Embedding.trans	嵌入的复合
+Functor.Comp	函子复合（编程）
+LinearEquiv.trans	线性等价的复合
+LinearMap.comp	线性映射的复合
+MonoidHom.comp	幺半群同态的复合
+MvQPF.Comp	多元 QPF 的复合
+OpenPartialHomeomorph.trans	局部同胚的复合
+OrderHom.comp	序同态的复合
+Polynomial.comp	多项式的复合
+ProbabilityTheory.Kernel.comp	核的复合
+Relation.Comp	关系的复合
+RingHom.comp	环同态的复合
+SetRel.comp	集合关系的复合
+MonoidHom.CompTriple	幺半群同态复合三元组
+HasFDerivAt.comp	链式法则（弗雷歇导数）
+deriv_comp	链式法则（一元）
+SSet.Truncated.Edge.CompStruct	截断单纯集的复合结构
+CategoryTheory.ComposableArrows.IsComplex	可复合箭头构成复形
+NumberField.InfinitePlace.IsComplex	复无穷位
+CompleteLattice.MulticoequalizerDiagram	完备格中的多重余等化子图
+SSet.Subcomplex.MulticoequalizerDiagram	子复形的多重余等化子图
+CategoryTheory.Limits.WalkingMulticospan	多重余跨度范畴
+CategoryTheory.Limits.WalkingMultispan	多重跨度范畴
+AddAction.IsMultiplyPretransitive	加法作用多重预传递
+AddAction.IsMultiplyPreprimitive	加法作用多重预本原
+IsPoly	丢番图多项式函数
+Polynomial.eval	多项式求值
+WittVector.IsPoly	维特向量的多项式函数
+CategoryTheory.Triangulated.TStructure.IsGE	大于等于（t 结构）
+CochainComplex.IsGE	大于等于（上链复形）
+DerivedCategory.IsGE	大于等于（导出范畴）
+DirichletCharacter.Odd	奇狄利克雷特征标
+Function.Odd	奇函数
+HomotopicalAlgebra.Cylinder.IsGood	好柱对象
+HomotopicalAlgebra.PathObject.IsGood	好路径对象
+Graph.IsSubgraph	是子图
+SSet.Subcomplex	单纯集的子复形
+Topology.RelCWComplex.Subcomplex	CW 复形的子复形
+IsSublattice	是子格
+PresheafOfModules.Submodule	模预层的子模
+SheafOfModules.Submodule	模层的子模
+RingFilterBasis.SubmodulesBasis	环滤子基的子模基
+Combinatorics.Subspace	组合子空间
+Projectivization.Subspace	射影子空间
+DividedPowers.IsSubDPIdeal	是子除幂理想
+DFinsupp.Lex	依赖有限支撑函数的字典序
+Finsupp.Lex	有限支撑函数的字典序
+Pi.Lex	积类型的字典序
+Sigma.Lex	和类型的字典序
+AddMonoid.ExponentExists	加法幺半群存在指数
+TopologicalSpace.UpgradedIsCompletelyMetrizableSpace	带选定度量的完全可度量化空间
+Filter.TotallyBounded	滤子完全有界
+PerfectlyNormalSpace	完满正规空间
+CauSeq.IsComplete	柯西序列完备性
+FirstOrder.Language.Theory.IsComplete	完备理论
+MeasureTheory.Measure.IsComplete	完备测度
+AbsoluteValue.Completion	绝对值完备化
+NumberField.InfinitePlace.Completion	无穷位处的完备化
+Valuation.Completion	赋值完备化
+Nat.Perfect	完全数
+Module.Presentation.tautological.R	重言表示的关系
+MvPolynomial.R	有限域上的多项式商环
+PerfectClosure.R	完满闭包关系
+Ordnode.Sized	定长树
+Set.Sized	定长集族
+NumberField.ComplexEmbedding.IsReal	实复嵌入
+NumberField.InfinitePlace.IsReal	实无穷位
+FirstOrder.Language.BoundedFormula.Realize	有界公式的实现
+FirstOrder.Language.Formula.Realize	公式的实现
+FirstOrder.Language.Sentence.Realize	句子的实现
+Ctop.Realizer	拓扑空间实现子
+Filter.Realizer	滤子实现子
+LocallyFinite.Realizer	局部有限实现子
+MeasureTheory.integral_biUnion_eq_sum_powerset	容斥原理（积分形式）
+ADEInequality.Admissible	ADE 容许三元组
+AbsoluteValue.IsAdmissible	容许绝对值
+ChainCompletePartialOrder.IsAdmissible	容许集（链完备偏序）
+SimplexCategoryGenRel.IsAdmissible	容许单纯关系列
+GenContFract.Pair	连分数的项对
+Monoid.CoprodI.Word.Pair	自由积字的分解对
+Monoid.PushoutI.NormalWord.Pair	推出群标准字的分解对
+AddOpposite.op	加法对偶
+CategoryTheory.Functor.op	对偶函子
+CategoryTheory.Limits.Cocone.op	余锥的对偶
+CategoryTheory.MorphismProperty.op	态射性质的对偶
+CategoryTheory.ShortComplex.op	短复形的对偶
+Configuration.Dual	对偶构形
+MulOpposite.op	乘法对偶
+Module.DualBases	对偶基对
+CategoryTheory.Precoverage.IsStableUnderBaseChange	预覆盖对基变换稳定
+RingHom.IsStableUnderBaseChange	环同态性质对基变换稳定
+CategoryTheory.Precoverage.IsStableUnderComposition	预覆盖对复合稳定
+RingHom.StableUnderComposition	环同态性质对复合稳定
+CategoryTheory.ObjectProperty.IsStableUnderRetracts	对象性质对收缩稳定
+Complex.hasSum_taylorSeries_log	对数的泰勒级数
+Complex.log	复对数
+Nat.log	自然数对数
+IsSymmetricAlgebra	是对称代数
+SymAlg	对称化代数
+LinearMap.IsSymm	对称半双线性映射
+Matrix.IsSymm	对称矩阵
+SetRel.IsSymm	对称关系
+Matrix.IsDiag	是对角矩阵
+Sym2.IsDiag	对角无序对
+AlgebraicTopology.AlternatingFaceMapComplex.obj	交错面映射复形
+CategoryTheory.Pseudofunctor.ObjectProperty.Obj	伪函子对象性质的对象
+MvPFunctor.Obj	多元多项式函子的对象
+PFunctor.Obj	多项式函子的对象
+CategoryTheory.Pseudofunctor.ObjectProperty	伪函子的对象性质
+ModuleCat.Derivation	模范畴中的导子
+PresheafOfModulesOfCommRing.Derivation	模预层的导子
+CategoryTheory.Projective	射影对象
+Module.Projective	射影模
+WeierstrassCurve.Projective	射影魏尔斯特拉斯曲线
+StateTransition.Respects	状态转移尊重
+CategoryTheory.Precoverage.RespectsIso	预覆盖尊重同构
+RingHom.RespectsIso	环同态性质尊重同构
+CategoryTheory.FunctorToTypes.Small	小函子
+CategoryTheory.MorphismProperty.IsSmall	小态射类
+CategoryTheory.ObjectProperty.Small	小对象性质
+CategoryTheory.Precoverage.Small	小预覆盖
+CategoryTheory.Precoverage.ZeroHypercover.Small	小零超覆盖
+AlgebraicGeometry.AffineTargetMorphismProperty.IsLocal	仿射局部的态射性质
+CategoryTheory.ObjectProperty.IsLocal	局部对象
+Ideal.IsLocal	局部理想
+ProbabilityTheory.Locally	局部成立（停时）
+RingHom.Locally	局部成立（环同态）
+AlgebraicGeometry.StructureSheaf.Localizations	结构层的局部化
+CategoryTheory.Functor.IsLocalization	局部化函子
+CategoryTheory.MorphismProperty.LeftFraction.Localization	左分式局部化
+CategoryTheory.MorphismProperty.Localization	范畴的局部化
+IsLocalization	环的局部化
+AddSubmonoid.IsLocalizationMap	加法局部化映射性质
+AddSubmonoid.LocalizationMap	加法局部化映射
+Submonoid.IsLocalizationMap	局部化映射性质
+IsLocalizedModule	是局部化模
+CategoryTheory.Presheaf.IsLocallyInjective	局部单射预层态射
+CategoryTheory.Sheaf.IsLocallyInjective	局部单射层态射
+IsLocallyInjective	局部单射映射
+Algebra.IsLocalIso	局部同构代数
+AlgebraicGeometry.IsLocalIso	概形的局部同构
+AlgebraicGeometry.Scheme.Cover.LocallyDirected	局部有向覆盖
+CategoryTheory.Functor.IsLocallyDirected	局部有向函子
+SimpleGraph.LocallyFinite	局部有限图
+IsLocalMin.fderiv_eq_zero	局部极值处导数为零
+CategoryTheory.Presheaf.IsLocallySurjective	局部满射预层态射
+CategoryTheory.Sheaf.IsLocallySurjective	局部满射层态射
+CategoryTheory.Bicategory.IsLocallyDiscrete	局部离散双范畴
+CategoryTheory.LocallyDiscrete	局部离散化
+CategoryTheory.Presheaf.IsSheaf	预层是层
+CategoryTheory.Presieve.IsSheaf	对预筛是层
+CategoryTheory.Sheaf	景上的层
+TopCat.Presheaf.IsSheaf	拓扑空间上的预层是层
+TopCat.Sheaf	拓扑空间上的层
+CategoryTheory.GrothendieckTopology.W	层化弱等价
+MvPFunctor.W	多元 W 类型
+PFunctor.W	多项式函子的 W 类型
+Field.Emb	域嵌入
+Real.Angle.coe	实数到角的映射
+SimpleGraph.Subgraph.coe	子图作为图
+TopCat.isEmbedding	拓扑空间范畴中的嵌入
+WithBotTop.coe	嵌入到添加上下界
+WithZero.coe	嵌入到添加零元
+CategoryTheory.Bicategory.IsLeftAdjoint	双范畴中是左伴随
+CategoryTheory.Bicategory.LeftAdjoint	双范畴中的左伴随
+CategoryTheory.Functor.IsLeftAdjoint	左伴随函子
+CategoryTheory.Limits.BinaryCofan.inl	二元余扇的左包含
+CategoryTheory.Limits.PushoutCocone.inl	推出余锥的左包含
+CategoryTheory.Limits.biprod.inl	双积的左包含
+CategoryTheory.Limits.coprod.inl	二元余积的左包含
+CategoryTheory.Limits.pushout.inl	推出的左包含
+CategoryTheory.Abelian.LeftResolution	阿贝尔范畴的左分解
+CategoryTheory.LocalizerMorphism.LeftResolution	局部化态射的左分解
+CategoryTheory.Arrow.LeftHomotopy	箭头的左同伦
+HomotopicalAlgebra.Cylinder.LeftHomotopy	柱对象的左同伦
+HomotopicalAlgebra.Precylinder.LeftHomotopy	预柱对象的左同伦
+SSet.Truncated.HomotopicL	截断单纯集的左同伦
+CategoryTheory.Arrow.left	箭头的起点
+CategoryTheory.CostructuredArrow.left	余结构箭头的源对象
+CategoryTheory.Over.left	切片的对象
+CategoryTheory.Bicategory.LeftExtension	双范畴中的左扩张
+CategoryTheory.Functor.LeftExtension	函子的左扩张
+AddSubgroup.LeftTransversal	加法左横截
+BoolAlg	布尔代数范畴
+BoolRing	布尔环范畴
+Polynomial.sum_sq_norm_coeff_eq_circleAverage	帕塞瓦尔恒等式（多项式）
+UnitAddTorus.hasSum_sq_mFourierCoeff	帕塞瓦尔恒等式（多维环面）
+UpperHalfPlane.hasSum_norm_sq_qExpansion_coeff_mul_exp	帕塞瓦尔恒等式（q 展开）
+MonoidWithZeroHom.ValueGroup₀	带零值群
+ValuativeRel.ValueGroupWithZero	赋值关系的带零值群
+CategoryTheory.Functor.const	常值函子
+CategoryTheory.Sheaf.IsConstant	常值层
+CategoryTheory.SimplicialObject.const	常值单纯对象
+ContinuousMap.const	常值连续映射
+Filter.Germ.IsConstant	常值芽
+Function.IsConst	常值函数
+Functor.Const	常值函子（编程）
+MvQPF.Const	常值多元 QPF
+SSet.const	常值单纯集映射
+AddGroup.IsNilpotent	幂零加法群
+IsNilpotent	幂零元
+LieModule.IsNilpotent	幂零李模
+LieRing.IsNilpotent	幂零李环
+Bundle.Trivial	平凡丛
+Hypergraph.IsTrivial	平凡超图
+LieModule.IsTrivial	是平凡李模
+Rep.IsTrivial	平凡表示（范畴）
+Representation.IsTrivial	平凡表示
+AddAction.IsTrivialBlock	加法作用的平凡块
+MulAction.IsTrivialBlock	平凡块
+AlgebraicGeometry.Flat	平坦态射（概形）
+Matroid.IsFlat	拟阵的闭集
+Module.Flat	平坦模
+RingHom.Flat	平坦环同态
+Algebra.Etale	平展代数
+AlgebraicGeometry.Etale	平展态射（概形）
+AlgebraicGeometry.Scheme.Etale	平展景
+RingHom.Etale	平展环同态
+CategoryTheory.Balanced	平衡范畴
+Ordnode.Balanced	平衡树
+RootPairing.IsBalanced	平衡根配对
+CategoryTheory.Adjunction.IsMonoidal	幺半伴随
+CategoryTheory.Equivalence.IsMonoidal	幺半等价
+CategoryTheory.MorphismProperty.IsMonoidal	幺半态射性质
+CategoryTheory.NatTrans.IsMonoidal	幺半自然变换
+CategoryTheory.ObjectProperty.IsMonoidal	幺半子范畴
+CategoryTheory.Functor.Monoidal	幺半函子
+CategoryTheory.IsGroupoid	是广群
+PowerSeries.order	幂级数的阶
+Real.linearOrder	实数的序
+Polynomial.Sequence	多项式序列
+Stream'.IsSeq	是序列
+Cardinal.ord	基数对应的初始序数
+ZFSet.IsOrdinal	ZF 集是序数
+Order.IsPFilter	是序滤子
+IsOrderConnected	序连通关系
+Set.OrdConnected	序连通集
+Function.extend	函数延拓
+HomologicalComplex.extend	复形沿嵌入延拓
+OpenPartialHomeomorph.extend	坐标卡延拓到模型空间
+AlgebraicGeometry.LocallyRingedSpace.IsOpenImmersion	局部赋环空间的开浸入
+AlgebraicGeometry.PresheafedSpace.IsOpenImmersion	预层空间的开浸入
+AlgebraicGeometry.SheafedSpace.IsOpenImmersion	层空间的开浸入
+AlgebraicGeometry.Scheme.OpenCover	概形的开覆盖
+TopologicalSpace.IsOpenCover	是开覆盖
+TopologicalSpace.OpenNhdsOf	点的开邻域
+AlgebraicGeometry.Scheme.Opens	概形的开子集
+CategoryTheory.Limits.span	跨度图
+Ideal.span	生成的理想
+IsTensorProduct	是张量积
+List.Wbtw	列表弱介于
+Algebra.WeaklyEtale	弱平展代数
+AlgebraicGeometry.WeaklyEtale	弱平展态射
+CategoryTheory.Limits.IsWeakLimit	是弱极限
+MeasureTheory.Measure.WeaklyRegular	弱正则测度
+RingTheory.Sequence.IsWeaklyRegular	弱正则序列
+SSet.Subcomplex.Pairing.WeakRankFunction	配对的弱秩函数
+SSet.Subcomplex.PairingCore.WeakRankFunction	配对核心的弱秩函数
+HomotopicalAlgebra.weakEquivalences	弱等价类
+CategoryTheory.Lax.StrongTrans	松弛函子间的强变换
+CategoryTheory.Oplax.StrongTrans	余松弛函子间的强变换
+CategoryTheory.Pseudofunctor.StrongTrans	伪函子间的强变换
+CategoryTheory.Lax.LaxTrans.StrongCore	松弛变换的强核心
+CategoryTheory.Oplax.OplaxTrans.StrongCore	余松弛变换的强核心
+Algebra.FormallySmooth	形式光滑代数
+RingHom.FormallySmooth	形式光滑环同态
+Algebra.FormallyEtale	形式平展代数
+RingHom.FormallyEtale	形式平展环同态
+AlgebraicGeometry.FormallyUnramified	形式非分歧态射
+RingHom.FormallyUnramified	形式非分歧环同态
+FreeAddGroup.IsCyclicallyReduced	自由加法群循环约化
+Structomorph	结构同胚
+intervalIntegral.integral_hasFDerivAt_of_tendsto_ae	微积分基本定理（第一部分，几乎处处形式）
+intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le	微积分基本定理（第二部分，区间形式）
+CategoryTheory.Functor.Faithful	忠实函子
+LieModule.IsFaithful	忠实李模
+RingHom.FaithfullyFlat	忠实平坦环同态
+CategoryTheory.Arrow.hom	箭头的态射
+CategoryTheory.CostructuredArrow.hom	余结构箭头的态射
+CategoryTheory.Over.hom	切片对象的态射
+CategoryTheory.StructuredArrow.hom	结构箭头的态射
+CategoryTheory.Under.hom	余切片对象的态射
+CompTriple.IsId	复合三元组为恒等
+MonoidHom.CompTriple.IsId	同态复合三元组为恒等
+CategoryTheory.CosimplicialObject.Truncated	截断余单纯对象
+CategoryTheory.SimplicialObject.Truncated	截断单纯对象
+SSet.Truncated	截断单纯集
+SimplexCategory.Truncated	截断单纯形范畴
+SSet.Edge	单纯集的边
+AddGroupExtension.Section	加法群扩张的截面
+GroupExtension.Section	群扩张的截面
+Algebra.ZariskisMainProperty.of_finiteType	扎里斯基主定理（代数形式）
+Algebra.Extension	代数扩张表示
+FiniteField.Extension	有限域扩张
+FirstOrder.Language.LHom.IsExpansionOn	语言扩充
+LieAlgebra.Extension	李代数扩张
+LieAlgebra.IsExtension	是李代数扩张
+LinearMap.IsProj	线性投影
+CategoryTheory.Functor.Elements.π	元素范畴的投影
+CategoryTheory.Limits.Cofork.π	余叉的投影
+CategoryTheory.Limits.Pi.π	积的投影
+CategoryTheory.Limits.cokernel.π	余核的投影
+CategoryTheory.Limits.limit.π	极限的投影
+ComplexShape.π	复形形状的投影
+Profinite.NobelingProof.π	诺贝林证明中的投影
+Matrix.GeneralLinearGroup.IsParabolic	一般线性群的抛物元
+Matrix.IsParabolic	抛物矩阵
+AddSubgroup.comap	加法子群的原像
+AddSubmonoid.comap	加法子幺半群的原像
+Bundle.Pullback	拉回丛
+CategoryTheory.Functor.relativelyRepresentable.pullback	相对可表示的拉回
+CategoryTheory.IsPullback	拉回方块
+CategoryTheory.MorphismProperty.Over.pullback	切片上的拉回函子
+CategoryTheory.Sieve.pullback	筛的拉回
+CategoryTheory.Square.IsPullback	方块是拉回
+Filter.comap	滤子的拉回
+Function.Pullback	函数的纤维积
+Ideal.comap	理想的原像
+MeasurableSpace.comap	拉回 σ 代数
+PrimeSpectrum.comap	素谱间的诱导映射
+Subgroup.comap	子群的原像
+Submodule.comap	子模的原像
+Submonoid.comap	子幺半群的原像
+UniformSpace.comap	拉回一致结构
+AddAction.IsTopologicallyTransitive	加法作用拓扑传递
+TopologicalAddGroup.IsSES	拓扑加法群短正合列
+IsTop	最大元
+AlgebraicGeometry.QuasiSeparated	拟分离态射
+IsQuasiSeparated	拟分离集
+CategoryTheory.ShortComplex.QuasiIso	短复形的拟同构
+HomologicalComplex.quasiIso	拟同构类
+Algebra.QuasiFinite	拟有限代数
+RingHom.QuasiFinite	拟有限环同态
+AddSubgroup.index	加法子群的指数
+CategoryTheory.GrothendieckTopology.Cover.index	覆盖的指标
+Monoid.exponent	幺半群的指数
+SSet.prodStdSimplex.pairingCore.IsIndex	配对核心的指标
+WithZero.exp	乘法化指数（添加零元）
+Antivary.sum_mul_le_sum_comp_perm_mul	排序不等式（反序形式）
+smul_add_smul_le_smul_add_smul	排序不等式（数乘形式）
+Algebra.IsPushout	代数推出
+CategoryTheory.IsPushout	推出方块
+CategoryTheory.Limits.Types.Pushout	类型的推出
+CategoryTheory.Square.IsPushout	方块是推出
+Quiver.Push	箭图的推出
+Cardinal.lift	基数的宇宙提升
+CategoryTheory.CartesianMonoidalCategory.lift	笛卡尔幺半范畴的配对映射
+CategoryTheory.Limits.Pi.lift	到积的诱导映射
+CategoryTheory.Limits.biprod.lift	到双积的诱导映射
+CategoryTheory.Limits.limit.lift	到极限的诱导映射
+CategoryTheory.Limits.prod.lift	到二元积的诱导映射
+CategoryTheory.Limits.pullback.lift	到拉回的诱导映射
+CategoryTheory.Localization.Lifting	局部化的提升
+Ordinal.lift	序数的宇宙提升
+Ordnode.Raised	树高提升
+CategoryTheory.CommSq.LiftStruct	交换方块的提升结构
+CategoryTheory.Limits.ChosenPullback.LiftStruct	选定拉回的提升结构
+DFinsupp.support	依赖有限支撑函数的支撑
+Equiv.Perm.support	置换的支撑
+FreeCommRing.IsSupported	自由交换环的支撑
+Function.support	函数的支撑
+HahnSeries.support	哈恩级数的支撑
+HomologicalComplex.IsSupported	复形支撑于
+MvPolynomial.support	多元多项式的支撑
+Polynomial.support	多项式的支撑
+SimpleGraph.Walk.support	途径经过的顶点
+Turing.PartrecToTM2.Supports	编译图灵机的支撑
+Turing.PartrecToTM2.Λ'.Supports	编译语句的支撑
+Turing.TM1.SupportsStmt	TM1 语句的支撑
+Turing.TM2.SupportsStmt	TM2 语句的支撑
+AlgebraicGeometry.IsDominant	支配态射
+AlgebraicGeometry.Scheme.RationalMap.IsDominant	支配有理映射
+exists_subset_iUnion_ball_radius_lt	收缩引理（度量球形式）
+InformationTheory.klDiv_map_le	数据处理不等式（KL 散度）
+ProbabilityTheory.bayesRisk_le_bayesRisk_map	数据处理不等式（贝叶斯风险）
+ProbabilityTheory.riskIncrease_map_le	数据处理不等式（风险增量）
+IsLocalization.IsInteger	来自原环的元素
+Valuation.integer	赋值整环
+Algebra.IsIntegral	整扩张
+AlgebraicGeometry.IsIntegral	整概形
+IsIntegral	整元
+RingHom.IsIntegral	整环同态
+WeierstrassCurve.IsIntegral	整系数魏尔斯特拉斯曲线
+IsIntegralClosure	是整闭包
+Stirling.tendsto_stirlingSeq_sqrt_pi	斯特林公式（极限形式）
+CategoryTheory.Square	交换方块图
+IsSquare	平方元
+WeierstrassCurve.Affine.Equation	仿射魏尔斯特拉斯方程
+WeierstrassCurve.Jacobian.Equation	雅可比坐标的魏尔斯特拉斯方程
+WeierstrassCurve.Projective.Equation	射影魏尔斯特拉斯方程
+Graph.Loopless	无环图
+Matroid.Loopless	无环拟阵
+PiTensorProduct.tprod	张量积的纯张量
+Representation.tprod	表示的张量积
+Cycle.Nodup	无重复循环
+Multiset.Nodup	无重复多重集
+Finite.exists_infinite_fiber	无限抽屉原理
+Set.Infinite	无限集
+AddSubgroup.map	加法子群的像
+AddSubmonoid.map	加法子幺半群的像
+AffineSubspace.map	仿射子空间的像
+Algebra.TensorProduct.map	代数张量积映射
+AlgebraicGeometry.Spec.map	谱上的诱导态射
+CategoryTheory.Limits.coprod.map	二元余积上的映射
+CategoryTheory.Limits.prod.map	二元积上的映射
+CategoryTheory.Limits.pullback.map	拉回间的映射
+CategoryTheory.Over.map	切片间的函子
+CategoryTheory.ShortComplex.map	函子作用于短复形
+Filter.map	滤子的推出
+Finset.map	有限集的嵌入像
+Ideal.map	理想的扩张
+Matrix.map	矩阵逐元素映射
+MeasureTheory.Measure.map	推出测度
+Multiset.map	多重集的映射
+MvPolynomial.map	多元多项式系数映射
+Polynomial.map	多项式系数映射
+Relation.Map	关系的像
+Subgroup.map	子群的像
+Submodule.map	子模的像
+Submonoid.map	子幺半群的像
+TensorProduct.map	张量积映射
+TopologicalSpace.Opens.map	开集的原像函子
+Units.map	单位群上的映射
+WithBot.map	添加最小元上的映射
+WithTop.map	添加最大元上的映射
+CategoryTheory.GradedObject.mapBifunctor	分次对象的映射双函子
+HomologicalComplex.mapBifunctor	复形的映射双函子
+CategoryTheory.Functor.mapCone	函子作用于锥
+IsGCDMonoid	是最大公因子幺半群
+IsBot	最小元
+IsLeast	最小元（集合中）
+CompleteDistribLattice.MinimalAxioms	完备分配格的最小公理
+CompletelyDistribLattice.MinimalAxioms	完全分配格的最小公理
+Order.Coframe.MinimalAxioms	余框架的最小公理
+Order.Frame.MinimalAxioms	框架的最小公理
+CategoryTheory.IsFiltered.IsEventuallyConstant	滤图最终恒定
+Filter.EventuallyConst	沿滤子最终恒定
+CategoryTheory.Limits.HasCokernels	有所有余核
+CategoryTheory.Limits.HasCoequalizers	有所有余等化子
+CategoryTheory.Functor.HasWeightedLimObj	函子有加权极限对象
+IsDirected	有向关系
+Orientation.oangle	向量的有向角
+CategoryTheory.Limits.HasWidePullbacks	有所有宽拉回
+CategoryTheory.GradedObject.HasTensor	分次对象有张量积
+HomologicalComplex.HasTensor	复形有张量积
+CategoryTheory.Limits.HasPushouts	有所有推出
+CategoryTheory.MorphismProperty.HasPushouts	态射类有推出
+Bornology.IsBounded	有界集（有界性结构）
+Filter.IsBounded	滤子有界
+Ordnode.Bounded	有界树
+Set.Bounded	关系下有界集
+BddOrd	有界序范畴
+CategoryTheory.Limits.HasEqualizers	有所有等化子
+AlgHom.Finite	有限代数同态
+AlgebraicGeometry.IsFinite	有限态射（概形）
+CategoryTheory.Subfunctor.IsFinite	有限子函子
+Fintype.exists_ne_map_eq_of_card_lt	抽屉原理（有限类型）
+Matroid.Finite	有限拟阵
+Module.Finite	有限模
+RingHom.Finite	有限环同态
+SSet.Finite	有限单纯集
+Set.Finite	集合有限
+SheafOfModules.Presentation.IsFinite	有限表示的模层
+Topology.RelCWComplex.Finite	有限 CW 复形
+AddSubgroup.IsFiniteRelIndex	加法子群有限相对指数
+AddSubgroup.FiniteIndex	加法子群有限指数
+AddSubgroup.IsFinitelyNormallyGenerated	加法子群有限正规生成
+MeasureTheory.IsFiniteMeasure	是有限测度
+AddGroup.FG	有限生成加法群
+AddMonoid.FG	有限生成加法幺半群
+AddSubgroup.FG	有限生成加法子群
+AddSubmonoid.FG	有限生成加法子幺半群
+Field.FG	有限生成域扩张
+FirstOrder.Language.Structure.FG	有限生成结构
+FirstOrder.Language.Substructure.FG	有限生成子结构
+Group.FG	有限生成群
+Ideal.FG	有限生成理想
+IntermediateField.FG	有限生成中间域
+ModuleCat.isFG	有限生成模类
+Monoid.FG	有限生成幺半群
+Subalgebra.FG	有限生成子代数
+Subgroup.FG	有限生成子群
+Submodule.FG	有限生成子模
+Submonoid.FG	有限生成子幺半群
+Algebra.FiniteType	有限型代数
+RingHom.FiniteType	有限型环同态
+SheafOfModules.GeneratingSections.IsFiniteType	有限型生成截面
+Topology.RelCWComplex.FiniteType	有限型 CW 复形
+SetRel.FiniteDimensional	有限维关系
+Topology.RelCWComplex.FiniteDimensional	有限维 CW 复形
+AddGroup.IsFinitelyPresented	有限表现加法群
+Algebra.FinitePresentation	有限表现代数
+Group.IsFinitelyPresented	有限表现群
+Module.FinitePresentation	有限表现模
+RingHom.FinitePresentation	有限表现环同态
+MvPFunctor.last	多元多项式函子的末分量
+RelSeries.last	关系序列的末元
+AddChar.IsPrimitive	加法特征标的本原性
+DirichletCharacter.IsPrimitive	本原狄利克雷特征标
+Polynomial.IsPrimitive	本原多项式
+CategoryTheory.EssentiallySmall	本质小范畴
+CategoryTheory.ObjectProperty.EssentiallySmall	本质小对象性质
+Algebra.EssFiniteType	本质有限型代数
+RingHom.EssFiniteType	本质有限型环同态
+MeasureTheory.Measure.IsCondKernel	测度的条件核
+ProbabilityTheory.Kernel.IsCondKernel	核的条件核
+CategoryTheory.Lax.LaxTrans	松弛变换
+CategoryTheory.Oplax.LaxTrans	余松弛函子间的松弛变换
+FirstOrder.Language.Theory.IsMaximal	极大理论
+Order.Ideal.IsMaximal	极大序理想
+IsLocalRing.maximalIdeal	局部环的极大理想
+AddAction.IsMinimal	极小加法作用
+MulAction.IsMinimal	极小作用
+WeierstrassCurve.IsMinimal	极小魏尔斯特拉斯模型
+CategoryTheory.Limits.IsLimit	是极限
+CategoryTheory.Limits.WeightedCone.IsLimit	加权锥是极限
+CategoryTheory.Limits.Types.Small.limitCone	小类型的极限锥
+AddCommGrpCat.of	构造加法交换群对象
+CategoryTheory.Cat.of	构造范畴对象
+DirectSum.of	直和的分量嵌入
+FreeAddMonoid.of	自由加法幺半群的生成元
+FreeMonoid.of	自由幺半群的生成元
+Matrix.of	由函数构造矩阵
+ModuleCat.of	构造模对象
+Rep.of	构造表示对象
+AddMonCat.FilteredColimits.M	加法幺半群滤余极限的载体
+MonCat.FilteredColimits.M	幺半群滤余极限的载体
+MvPFunctor.M	多元 M 类型
+PFunctor.M	M 类型
+OnePoint.some	单点紧化的嵌入
+Part.some	部分值的嵌入
+WithBot.some	嵌入到添加最小元
+WithTop.some	嵌入到添加最大元
+CauSeq.Completion.Cauchy	柯西序列完备化
+IsCauSeq	是柯西序列
+Algebra.IsStandardSmooth	标准光滑代数
+RingHom.IsStandardSmooth	标准光滑环同态
+Algebra.IsStandardOpenImmersion	标准开浸入代数
+RingHom.IsStandardOpenImmersion	标准开浸入环同态
+BinaryTree	二叉树
+SimpleGraph.IsTree	树（图）
+AddMonoidHom.ker	加法同态的核
+Algebra.Extension.ker	代数扩张的核
+CategoryTheory.Limits.kernel	范畴中的核
+MonoidHom.ker	群同态的核
+ProbabilityTheory.Kernel	测度核
+RingCon.ker	环同余的核
+RingHom.ker	环同态的核
+Setoid.ker	函数的核等价
+AdjoinRoot.root	添加的根
+Ideal.radical	理想的根
+LieSubalgebra.root	李代数的根
+Polynomial.IsRoot	是多项式的根
+IsRadical	根式元
+Submodule.IsLattice	格子模
+CategoryTheory.Grothendieck	格罗滕迪克构造
+CategoryTheory.Pseudofunctor.Grothendieck	伪函子的格罗滕迪克构造
+IsMoritaEquivalent	是森田等价
+Matrix.IsElliptic	椭圆矩阵
+WeierstrassCurve.IsElliptic	椭圆魏尔斯特拉斯曲线
+MeasureTheory.IsProbabilityMeasure	是概率测度
+CategoryTheory.Mod	幺半对象上的模
+AlgebraicGeometry.Scheme.Modules	概形上的模层
+AddCommGroup.ModEq	加法群中的模相等
+Nat.ModEq	同余（自然数）
+Finsupp.degree	有限支撑函数的次数
+MonomialOrder.degree	单项式序下的次数
+Polynomial.degree	多项式的次数
+SimpleGraph.degree	顶点的度数
+AddSubgroup.IsSubnormal	次正规加法子群
+Subgroup.IsSubnormal	次正规子群
+ProbabilityTheory.Kernel.HasSubgaussianMGF	核的次高斯矩母函数
+Hindman.FP_partition_regular	欣德曼定理（乘积形式）
+CauSeq.Pos	正柯西序列
+ContinuousLinearMap.IsPositive	正连续线性算子
+LinearMap.IsPositive	正线性算子
+RootPairing.Base.IsPos	正根
+LinearMap.IsOrthogonal	双线性型下正交
+QuadraticMap.IsOrtho	二次型下正交
+RootPairing.IsOrthogonal	根正交
+Submodule.IsOrtho	子空间正交
+CategoryTheory.Regular	正则范畴
+Heyting.Regular	海廷正则元
+MeasureTheory.Measure.Regular	正则测度
+Cardinal.IsRegular	正则基数
+Heyting.IsRegular	是海廷正则元
+RingTheory.Sequence.IsRegular	正则序列
+SSet.Subcomplex.Pairing.IsRegular	正则配对
+SSet.Subcomplex.PairingCore.IsRegular	正则配对核心
+CategoryTheory.IsRegularMono	是正则单态射
+CategoryTheory.IsRegularEpi	是正则满态射
+CategoryTheory.ComposableArrows.Exact	可复合箭头正合
+CategoryTheory.ShortComplex.Exact	短复形正合
+Function.Exact	映射序列正合
+AddCommGroup.DirectLimit	加法群的正向极限
+FirstOrder.Language.DirectLimit	结构的正向极限
+Module.DirectLimit	模的正向极限
+Ring.DirectLimit	环的正向极限
+Matrix.PosDef	正定矩阵
+QuadraticMap.PosDef	正定二次型
+Complex.hasSum_sin	正弦的幂级数展开
+Complex.sin	复正弦
+AddSubgroup.Normal	正规加法子群
+CategoryTheory.IsAddMonHom.Normal	加法幺半对象同态的正规性
+CategoryTheory.IsMonHom.Normal	幺半对象同态的正规性
+CategoryTheory.Subgroupoid.IsNormal	正规子广群
+Normal	正规扩张
+Order.IsNormal	正规序数函数
+HNNExtension.NormalWord	HNN 扩张的正规词
+Monoid.PushoutI.NormalWord	推出群的正规词
+IsNormalClosure	是正规闭包
+Ring.NormalClosure	环的正规闭包
+Function.eval	在点处求值
+HomologicalComplex.eval	复形的分量函子
+MvPolynomial.eval	多元多项式求值
+CategoryTheory.MorphismProperty.CodescendsAlong	态射性质沿之余下降
+RingHom.CodescendsAlong	环同态性质沿之余下降
+CategoryTheory.MorphismProperty.HasPullbacksAlong	态射类沿之有拉回
+CategoryTheory.MorphismProperty.HasPushoutsAlong	态射类沿之有推出
+SchwartzMap.tsum_eq_tsum_fourier	泊松求和公式（施瓦茨函数）
+InnerProductSpace.HarmonicOnNhd.circleAverage_poissonKernel_smul	泊松积分公式（调和函数）
+circleAverage_re_herglotzRieszKernel_mul_log	泊松积分公式（赫格洛茨–里斯核）
+ProperCone.hyperplane_separation'	法卡斯引理（变体）
+CategoryTheory.CostructuredArrow.IsUniversal	泛余结构箭头
+CategoryTheory.StructuredArrow.IsUniversal	泛结构箭头
+FirstOrder.Language.BoundedFormula.IsUniversal	全称公式
+FirstOrder.Language.Theory.IsUniversal	全称理论
+PresheafOfModulesOfCommRing.Derivation.Universal	泛导子
+SimpleGraph.IsUniversal	万有图
+CategoryTheory.IsUniversallyEffectiveEquivalenceRelation	是泛有效等价关系
+tendsto_subseq_of_frequently_bounded	波尔查诺–魏尔斯特拉斯定理（频繁有界形式）
+EuclideanGeometry.Sphere.angle_eq_pi_div_two_iff_mem_sphere_ofDiameter	泰勒斯定理（逆定理）
+Stream'	无穷流
+OpenPartialHomeomorph.MDifferentiable	局部同胚流形可微
+Fin.cons	元组添加首元
+Finset.cons	有限集添加元素
+Multiset.cons	多重集添加元素
+Stream'.Seq.cons	序列添加首元
+Algebra.IsEpi	代数满态射
+CategoryTheory.IsFiltered	滤范畴
+Finset.filter	有限集筛选
+Multiset.filter	多重集筛选
+CategoryTheory.Filtration	范畴中的滤过
+Ideal.Filtration	理想滤过
+IsFiltration	是滤过
+MeasureTheory.Filtration	概率滤过
+AddSubmonoid.IsPointed	尖锥（加法子幺半群）
+CategoryTheory.GrothendieckTopology.Point	景的点
+ConvexCone.Pointed	尖凸锥
+FormalGroup.Point	形式群的点
+Locale.PT	locale 的点
+Pointed	带点类型
+WeierstrassCurve.Affine.Point	仿射椭圆曲线上的点
+WeierstrassCurve.Jacobian.Point	雅可比坐标椭圆曲线上的点
+WeierstrassCurve.Projective.Point	射影椭圆曲线上的点
+AddSubgroup.Characteristic	特征加法子群
+Subgroup.Characteristic	特征子群
+Module.End.Eigenvalues	特征值集
+SpecialLinearGroup	特殊线性群（自同构）
+ProbabilityTheory.Indep	σ 代数独立
+ProbabilityTheory.Kernel.Indep	关于核的 σ 代数独立
+Projectivization.Independent	射影独立
+ProbabilityTheory.IndepSet	两事件独立
+ProbabilityTheory.Kernel.IndepSet	关于核的独立事件
+SimpleGraph.IsIndepSet	图的独立集
+Algebra.Generators.Ring	生成元表示的多项式环
+FirstOrder.Language.ring	环的语言
+Matroid.IsLoop	拟阵的环
+StandardEtalePair.Ring	标准平展对的环
+CategoryTheory.IsRingHom	幺半范畴中的环同态
+EuclideanGeometry.Sphere	欧氏球面
+EuclideanSpace.instIsManifoldSphere	球面流形
+Metric.sphere	度量球面
+Order.Ideal	序理想
+Order.IsIdeal	是序理想
+CategoryTheory.GrothendieckTopology.OneHypercoverFamily.IsGenerating	超覆盖族生成拓扑
+CategoryTheory.Precoverage.Generates	预覆盖生成拓扑
+AddGroup.Generators	加法群的生成元
+Algebra.Generators	代数的生成元表示
+CartanMatrix.Generators	嘉当矩阵的生成元
+Group.Generators	群的生成元
+IsFreeAddGroup.Generators	自由加法群的生成元
+IsFreeGroup.Generators	自由群的生成元
+IsFreeGroupoid.Generators	自由广群的生成元
+AddSubmonoid.IsSpanning	张成子幺半群
+Filter.GenerateSets	滤子的生成集
+Matroid.Spanning	拟阵的张成集
+SimpleGraph.Subgraph.IsSpanning	生成子图
+Submodule.span	子模的张成
+CategoryTheory.Limits.KernelFork.ofι	由包含构造核叉
+CategoryTheory.Subfunctor.IsGeneratedBy	子函子由元素生成
+Topology.IsGeneratedBy	拓扑由子空间生成
+CategoryTheory.Limits.CokernelCofork.ofπ	由投影构造余核余叉
+IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt₀	皮卡–林德勒夫定理（解的存在）
+DirectSum.IsInternal	内直和
+MeasureTheory.VectorMeasure.MutuallySingular	向量测度相互奇异
+Submodule.IsAssociatedPrime	子模的相伴素理想
+CategoryTheory.Presieve.Arrows.Compatible	箭头族相容
+CategoryTheory.Presieve.FamilyOfElements.Compatible	元素族相容
+Graph.Compatible	图相容
+SSet.horn.IsCompatible	角形相容
+Valuation.Compatible	赋值与赋值关系相容
+TensorProduct.CompatibleSMul	张量积相容数乘
+Nat.RecursiveIn	自然数相对递归
+AlgebraicGeometry.IsProper	真态射（概形）
+Order.Ideal.IsProper	真序理想
+ProbabilityTheory.Kernel.IsProper	真核
+SSet.Subcomplex.Pairing.IsProper	真配对
+SSet.Subcomplex.PairingCore.IsProper	真配对核心
+CategoryTheory.Mat_	加性包络矩阵范畴
+HomogeneousLocalization.Away	齐次局部化（离开元素）
+IsLocalization.Away	离开元素的局部化
+IsLocalizedModule.Away	模离开元素的局部化
+Localization.Away	离开元素的局部化环
+LocalizedModule.Away	离开元素的局部化模
+AddSubmonoid.LocalizationMap.AwayMap	加法离开局部化映射
+CategoryTheory.Discrete	离散范畴
+CategoryTheory.IsDiscrete	是离散范畴
+ContAction.IsDiscrete	是离散连续作用
+IsDiscrete	离散集
+ValuativeRel.IsDiscrete	离散赋值关系
+ValuativeRel.IsRankLeOne	赋值关系秩不超过一
+SSet.Subcomplex.PairingCore.RankFunction	配对核心的秩函数
+Matroid.IsRkFinite	秩有限集
+taylor_integral_remainder_of_absolutelyContinuous	积分余项泰勒定理（绝对连续形式）
+IsIntegralCurve	积分曲线（向量场）
+MaximalSpectrum.PiLocalization	极大谱的积局部化
+CategoryTheory.Functor.IsDense	稠密函子
+CategoryTheory.MonoOver.Factors	单态射穿过
+CategoryTheory.Subobject.Factors	子对象穿过
+DirichletCharacter.FactorsThrough	由模 d 的狄利克雷特征标诱导
+Function.FactorsThrough	函数穿过
+CategoryTheory.Functor.IsCartesian	笛卡尔态射（纤维范畴）
+FirstOrder.Language.Symbols	语言的符号
+Real.Angle.sign	角的符号
+SignType.sign	符号函数
+CategoryTheory.Equalizer.Presieve.Arrows.FirstObj	箭头族的第一对象
+CategoryTheory.Equalizer.Presieve.Arrows.SecondObj	箭头族的第二对象
+CategoryTheory.Equalizer.Sieve.SecondObj	筛的第二对象
+CategoryTheory.Comma.fst	逗号范畴的第一投影
+CategoryTheory.Limits.BinaryFan.fst	二元扇的第一投影
+CategoryTheory.Limits.PullbackCone.fst	拉回锥的第一投影
+CategoryTheory.Limits.biprod.fst	双积的第一投影
+CategoryTheory.Limits.pullback.fst	拉回的第一投影
+CategoryTheory.Prod.fst	积范畴的第一投影
+TrivSqZeroExt.fst	平方零扩张的第一分量
+CategoryTheory.Comma.snd	逗号范畴的第二投影
+CategoryTheory.Limits.BinaryFan.snd	二元扇的第二投影
+CategoryTheory.Limits.PullbackCone.snd	拉回锥的第二投影
+CategoryTheory.Limits.biprod.snd	双积的第二投影
+CategoryTheory.Limits.pullback.snd	拉回的第二投影
+CategoryTheory.Prod.snd	积范畴的第二投影
+CategoryTheory.Bicategory.Equivalence	双范畴中的等价
+CategoryTheory.Equivalence	范畴等价
+CategoryTheory.Functor.IsEquivalence	函子是等价
+CompositionSeries.Equivalent	合成列等价
+QuadraticMap.Equivalent	二次型等价
+AbsoluteValue.IsEquiv	等价绝对值
+CategoryTheory.EquivalenceRelation	范畴中的等价关系
+CategoryTheory.IsEquivalenceRelation	是范畴中的等价关系
+Module.DirectLimit.Eqv	模正向极限的等价关系
+PiTensorProduct.Eqv	多重张量积的等价关系
+TensorProduct.Eqv	张量积的等价关系
+Valuation.IsEquiv	等价赋值
+LinearMap.BilinForm.Isometry	双线性型等距
+QuadraticMap.Isometry	二次型等距
+LinearMap.BilinForm.IsometryEquiv	双线性型等距等价
+QuadraticMap.IsometryEquiv	二次型等距等价
+CategoryTheory.MonoOver.arrow	单态射对象的箭头
+CategoryTheory.Subobject.arrow	子对象的箭头
+MeasureTheory.AEEqFun.cast	几乎处处等价类的代表
+NNRat.cast	非负有理数的类型转换
+Algebra.SubmersivePresentation.HasCoeffs	浸没表现的系数
+PNat.Prime	素正整数
+Nat.Primes	素数类型
+FirstOrder.Language.Structure.CG	可数生成结构
+FirstOrder.Language.Substructure.CG	可数生成子结构
+IsCompactlyGenerated	紧生成格
+UCompactlyGeneratedSpace	宇宙紧生成空间
+CategoryTheory.Functor.Fiber	函子的纤维
+FiberBundleCore.Fiber	纤维丛核心的纤维
+Function.Fiber	函数的纤维
+HomotopicalAlgebra.IsFibrant	是纤维对象
+Ideal.Fiber	素理想上的纤维
+VectorBundleCore.Fiber	向量丛核心的纤维
+HomotopicalAlgebra.fibrations	纤维化类
+Relation.Fibration	关系纤维化
+AlgebraicGeometry.IsReduced	约化概形
+CoxeterSystem.IsReduced	约化字
+FreeAddGroup.IsReduced	约化加法字
+FreeAddGroup.Red	自由加法群的约化
+FreeGroup.IsReduced	约化字（自由群）
+FreeGroup.Red	自由群的约化
+IsReduced	约化环
+RootPairing.IsReduced	约化根配对
+Bundle.Pretrivialization.IsLinear	线性预平凡化
+Bundle.Trivialization.IsLinear	线性平凡化
+CategoryTheory.Functor.Linear	线性函子
+CategoryTheory.Linear	线性范畴
+IntermediateField.LinearDisjoint	中间域线性不交
+Subalgebra.LinearDisjoint	子代数线性不交
+IsLinearOrder	线性序关系
+IsLinearMap	是线性映射
+CategoryTheory.IsCardinalFiltered.exists_cardinal_directed.Diagram.IsTerminal	图的终对象（基数滤）
+CategoryTheory.Limits.IsTerminal	是终对象
+RingHom.IsStandardSmoothOfRelativeDimension	给定相对维数的标准光滑环同态
+MeasureTheory.VectorMeasure.AbsolutelyContinuous	向量测度绝对连续
+MeasureTheory.tendstoInMeasure_iff_tendsto_Lp_finite	维塔利收敛定理（有限测度）
+Function.HasTemperateGrowth	缓增函数
+Computability.Encoding	编码
+Nat.Partrec.Code	部分递归函数的代码
+Turing.ToPartrec.Code	图灵机代码
+Representation.IsIntertwiningMap	是缠绕映射
+CoxeterMatrix.Group	考克斯特群
+CategoryTheory.Join	联结范畴
+Relation.Join	关系的汇合
+AccPt	聚点
+ClusterPt	滤子的聚点
+SSet.Subcomplex.Pairing.RankFunction.Cell	秩函数的胞腔
+SSet.relativeCellComplexOfMono.Cell	单纯集相对胞腔复形的胞腔
+LinearMap.BilinForm.IsRefl	自反双线性型
+LinearMap.IsRefl	自反半双线性映射
+Module.IsReflexive	自反模
+SetRel.IsRefl	集合关系自反
+AddMonoid.End	加法幺半群的自同态幺半群
+CategoryTheory.End	对象的自同态幺半群
+Function.End	函数的自同态幺半群
+Module.End	模的自同态环
+Monoid.End	幺半群的自同态幺半群
+RootPairing.End	根配对的自同态
+RootPairing.Aut	根配对的自同构群
+CategoryTheory.Free	自由模范畴
+Module.Free	自由模
+SimpleGraph.Free	不含给定子图
+AddMagma.FreeAddSemigroup	加法原群的自由加法半群商
+IsFreeAddGroup	是自由加法群
+Quiver.FreeGroupoid	箭图的自由广群
+IsFreeGroupoid	是自由广群
+IsFreeGroup	是自由群
+Cycle.Subsingleton	至多一个元素的循环
+Filter.Subsingleton	滤子包含至多单点集
+Set.Subsingleton	至多一个元素的集合
+FDRep.finrank_hom_simple_simple	舒尔引理（表示论）
+HomologicalComplex.HasGoodTrifunctor₁₂Obj	复形的良好三元函子（前结合）
+HomologicalComplex.HasGoodTrifunctor₂₃Obj	复形的良好三元函子（后结合）
+IsWellOrder	良序关系
+TopCat.Presheaf.germ	预层的芽
+Algebra.norm	域扩张的范数
+InnerProductSpace.Core.toNorm	由内积得到的范数
+CategoryTheory.Cat	范畴的范畴
+CategoryTheory.Oplax.OplaxTrans.categoryStruct	余松弛变换的范畴结构
+CategoryTheory.Pseudofunctor.StrongTrans.categoryStruct	强变换的范畴结构
+RingHom.SurjectiveOnStalks	环同态在茎上满射
+fderiv_mul	莱布尼茨公式（弗雷歇导数）
+Algebra.Presentation	代数的表现
+Group.Presentation	群的表现
+Module.Presentation	模的表现
+Module.Relations.Solution.IsPresentation	解给出表现
+SheafOfModules.Presentation	模层的表现
+Matrix.Represents	矩阵表示线性映射
+SimpleGraph.ConnectedComponent.Represents	代表连通分支
+GromovHausdorff.GHSpace.Rep	格罗莫夫–豪斯多夫空间的代表
+Int.gcd_eq_gcd_ab	裴蜀引理（整数）
+exists_gcd_eq_mul_add_mul	裴蜀等式（环）
+AlgebraicGeometry.Scheme.Cover	概形的覆盖
+CategoryTheory.Coverage	覆盖结构
+CategoryTheory.GrothendieckTopology.Cover	格罗滕迪克拓扑的覆盖筛
+CategoryTheory.GrothendieckTopology.Covers	格罗滕迪克拓扑的覆盖关系
+Metric.IsCover	度量覆盖
+Prefunctor.IsCovering	覆盖预函子
+SetRel.IsCover	关系覆盖
+CategoryTheory.Arrow	箭头范畴
+CategoryTheory.MorphismProperty.Arrow	受限箭头范畴
+TypeVec.Arrow	类型向量间的箭头
+AlgebraicGeometry.Scheme.Cover.Over	覆盖在基上
+AlgebraicGeometry.Scheme.Over	基上的概形
+AlgebraicGeometry.Scheme.PartialMap.IsOver	部分映射在基上
+AlgebraicGeometry.Scheme.RationalMap.IsOver	有理映射在基上
+CategoryTheory.MorphismProperty.Over	受限切片范畴
+CategoryTheory.Over	切片范畴
+EuclideanGeometry.angle	三点所成的角
+InnerProductGeometry.angle	向量夹角
+IsCorner	角形（加性组合）
+IsIdempotentElem.Corner	角环
+Real.Angle	角（模 2π）
+Computation.Terminates	计算终止
+Stream'.Seq.Terminates	序列终止
+FirstOrder.Language.Sentence	句子
+Turing.TM0.Stmt	TM0 语句
+Turing.TM1.Stmt	TM1 语句
+Turing.TM2.Stmt	TM2 语句
+CategoryTheory.LocalizerMorphism.IsInduced	局部化态射诱导
+SimpleGraph.Subgraph.IsInduced	诱导子图（子图形式）
+Topology.IsInducing	诱导拓扑映射
+Graph.IsInducedSubgraph	是诱导子图
+MvFunctor.LiftP	多元谓词提升
+char_dvd_card_solutions_of_sum_lt	谢瓦莱–沃宁定理（多方程）
+AlgebraicGeometry.Scheme.Hom.isConstructible_image	谢瓦莱定理（概形）
+ChevalleyThm.chevalley_polynomialC	谢瓦莱定理（多项式形式）
+PrimeSpectrum.isConstructible_comap_image	谢瓦莱定理（素谱）
+CategoryTheory.Triangulated.SpectralObject	三角范畴中的谱对象
+IsSpectralMap	是谱映射
+cfcₙ_map_quasispectrum	谱映射定理（非含幺）
+spectrum.map_polynomial_aeval	谱映射定理（多项式）
+CochainComplex.HomComplex.Cochain.v	上链的分量
+NNReal.lintegral_mul_le_Lp_mul_Lq	赫尔德不等式（积分）
+ENNReal.HolderConjugate	扩展赫尔德共轭指数
+NNReal.HolderConjugate	非负赫尔德共轭指数
+Algebra.Transcendental	超越代数
+CategoryTheory.MorphismProperty.TransfiniteCompositionOfShape	态射类的超限复合
+AddAction.orbit	加法轨道
+LightDiagram'	轻图（变体）
+SSet.boundary	单纯形的边界
+CategoryTheory.Abelian.SpectralObject.δ	谱对象的连接态射
+CategoryTheory.CosimplicialObject.δ	余面映射
+CategoryTheory.SimplicialObject.δ	面映射
+CochainComplex.HomComplex.δ	同态复形的微分
+SimplexCategory.δ	单纯形范畴的面映射
+Action.IsContinuous	是连续作用
+CategoryTheory.Functor.IsContinuous	连续函子（景）
+Turing.ToPartrec.Cont	续延
+ConvexOn.continuousOn	凸函数的连续性
+HasFPowerSeriesOnBall.continuousOn	幂级数的连续性
+CategoryTheory.IsConnected	连通范畴
+CategoryTheory.PreGaloisCategory.IsConnected	连通对象
+SSet.IsConnected	连通单纯集
+CategoryTheory.ConnectedComponents	范畴的连通分支
+ConnectedComponents	连通分支空间
+SimpleGraph.ConnectedComponent	图的连通分支
+connectedComponent	点的连通分支
+SimpleGraph.Connected	连通图
+SimpleGraph.Subgraph.Connected	连通子图
+Set.IsPWO.pi	迪克森引理（集合形式）
+CategoryTheory.SmallObject.SuccStruct.Iteration	后继结构的迭代
+Nat.iterate	函数迭代
+SimpleGraph.Walk.IsTrail	迹（图）
+AddEquiv.symm	加法等价的逆
+AlgEquiv.symm	代数等价的逆
+CategoryTheory.Equivalence.symm	范畴等价的逆
+CategoryTheory.inv	同构的逆
+ComplexShape.symm	复形形状的反向
+ContinuousLinearEquiv.symm	连续线性等价的逆
+Equiv.symm	等价的逆
+Finset.inv	有限集取逆
+Homeomorph.symm	同胚的逆
+LinearEquiv.symm	线性等价的逆
+LinearIsometryEquiv.symm	线性等距的逆
+MeasurableEquiv.symm	可测等价的逆
+MulEquiv.symm	乘法等价的逆
+OpenPartialHomeomorph.symm	局部同胚的逆
+OrderIso.symm	序同构的逆
+PartialEquiv.symm	部分等价的逆
+RelIso.symm	关系同构的逆
+Ring.inverse	环中的逆
+RingEquiv.symm	环同构的逆
+Set.inv	集合取逆
+CategoryTheory.ChosenPullbacks	选定所有拉回
+CategoryTheory.SimplicialThickening.Path	单纯加厚的道路
+MvPFunctor.M.Path	多元 M 类型的路径
+NFA.Path	非确定自动机的路径
+PFunctor.Approx.Path	近似路径
+PFunctor.M.IsPath	M 类型的路径
+Quiver.Path	箭图的路径
+SSet.Path	单纯集的路径
+SSet.Truncated.Path	截断单纯集的路径
+SimpleGraph.Path	图的路
+SimpleGraph.Walk.IsPath	是图的路
+TopCat.Path	拓扑空间范畴的道路
+εNFA.IsPath	ε-自动机的路径
+Nat.Partrec	自然数部分递归
+NNRealRMK.integral_rieszMeasure	里斯–马尔可夫–角谷表示定理（非负）
+FiniteDimensional.of_locallyCompactSpace	里斯定理（局部紧形式）
+ModuleCat.exists_isRegular_tfae	里斯定理（正则序列）
+Polynomial.rootMultiplicity	根的重数
+IsQuantale	是量子格
+Cycle.Chain	循环链
+IsChain	链（序）
+OmegaCompletePartialOrder.Chain	ω 链
+List.NodupKeys	列表键无重复
+Multiset.NodupKeys	多重集键无重复
+Composition.length	分拆的项数
+SimpleGraph.Walk.length	途径的长度
+AddSubgroup.closure	生成的加法子群
+AddSubmonoid.closure	生成的加法子幺半群
+Matroid.closure	拟阵闭包
+Submonoid.closure	生成的子幺半群
+instIsManifoldIcc	闭区间流形
+CategoryTheory.Abelian.SpectralObject.cycles	谱对象的闭链
+CategoryTheory.ShortComplex.cycles	短复形的闭链
+CategoryTheory.GrothendieckTopology.IsClosed	闭筛
+TopologicalSpace.Closeds	闭集类型
+FreeAddGroup.Red.Step	加法字的一步约化
+FreeGroup.Red.Step	一步约化
+Complex.HadamardThreeLines.norm_le_interp_of_mem_verticalClosedStrip'	阿达马三线定理（变体）
+DividedPowers.IsDPMorphism	是除幂态射
+HasCardinalLT.Set	基数受限集合
+MeasureTheory.VectorMeasure.IntegrableOn	向量测度下集合上可积
+MeasureTheory.IsSetSemiring	是集合半环
+SetSemiring	集合半环类型
+ProbabilityTheory.Kernel.IndepSets	关于核的集族独立
+CategoryTheory.Limits.IsZero	零对象
+LieModule.Weight.IsZero	零权
+Algebra.Unramified	非分歧代数
+NumberField.InfinitePlace.IsUnramified	非分歧无穷位
+Matrix.Nonsingular	非奇异矩阵
+SSet.Nonsingular	非奇异单纯集
+WeierstrassCurve.Affine.Nonsingular	仿射曲线的非奇异点
+WeierstrassCurve.Jacobian.Nonsingular	雅可比坐标的非奇异点
+WeierstrassCurve.Projective.Nonsingular	射影曲线的非奇异点
+WeierstrassCurve.Jacobian.NonsingularLift	雅可比坐标的非奇异提升
+WeierstrassCurve.Projective.NonsingularLift	射影坐标的非奇异提升
+HomotopicalAlgebra.Cylinder.IsVeryGood	非常好柱对象
+HomotopicalAlgebra.PathObject.IsVeryGood	非常好路径对象
+AbsoluteValue.IsNontrivial	非平凡绝对值
+Valuation.IsNontrivial	非平凡赋值
+ValuativeRel.IsNontrivial	非平凡赋值关系
+SummationFilter.NeBot	非平凡求和滤子
+CategoryTheory.ObjectProperty.Nonempty	对象性质非空
+Finset.Nonempty	非空有限集
+Hypergraph.IsNonempty	非空超图
+Matroid.Nonempty	非空拟阵
+PSet.Nonempty	非空预集合
+SSet.Nonempty	非空单纯集
+Set.Nonempty	非空集合
+ZFSet.Nonempty	非空 ZF 集
+LinearMap.BilinForm.IsNonneg	非负双线性型
+LinearMap.IsNonneg	非负半双线性映射
+Zsqrtd.Nonneg	ℤ[√d] 中的非负元
+SSet.N	非退化单形
+SSet.Subcomplex.N	子复形外的非退化单形
+Configuration.Nondegenerate	非退化构形
+LinearMap.Nondegenerate	非退化半双线性映射
+Matrix.Nondegenerate	非退化矩阵
+QuadraticMap.Nondegenerate	非退化二次型
+IsNonarchimedean	非阿基米德函数
+Multiset.prod_X_add_C_eq_sum_esymm	韦达定理（初等对称多项式）
+FirstOrder.Language.Term	一阶项
+ValuedCSP.Term	约束满足问题的项
+AddAction.IsPretransitive	加法作用预传递
+MulAction.IsPretransitive	预传递作用
+CommRingCat.Colimits.Prequotient	交换环余极限的预商
+MonCat.Colimits.Prequotient	幺半群余极限的预商
+RingCat.Colimits.Prequotient	环余极限的预商
+PresheafOfModules.presheaf	模预层的底预层
+TopCat.Presheaf	拓扑空间上的预层
+TopCat.Sheaf.presheaf	层的底预层
+AddAction.IsPreprimitive	加法作用预本原
+MulAction.IsPreprimitive	预本原作用
+CategoryTheory.PreZeroHypercover.presieve₀	零超覆盖的预筛
+CategoryTheory.IsPreconnected	预连通范畴
+IsPreconnected	预连通集
+SimpleGraph.Preconnected	预连通图
+SimpleGraph.Subgraph.Preconnected	预连通子图
+CategoryTheory.Coverage.Saturate	覆盖的饱和化
+CategoryTheory.Precoverage.Saturate	预覆盖的饱和化
+AddMonoidAlgebra.Monic	首一（幺半群代数）
+MonomialOrder.Monic	首一（单项式序）
+Polynomial.Monic	首一多项式
+Dioph.pow_dioph	马季亚谢维奇定理（幂可丢番图）
+MeasureTheory.Lp.meas_ge_le_mul_pow_enorm	马尔可夫不等式（Lp 形式）
+MeasureTheory.mul_meas_ge_le_integral_of_nonneg	马尔可夫不等式（积分形式）
+MeasureTheory.mul_meas_ge_le_lintegral	马尔可夫不等式（下积分形式）
+CategoryTheory.IsSkeletonOf	是骨架
+FintypeCat.Skeleton	有限类型范畴的骨架
+Polynomial.contentIdeal_eq_top_iff_forall_gaussNorm_eq_one	高斯引理（内容理想）
+Finset.ruzsa_triangle_inequality_sub_sub_sub	鲁饶三角不等式（差集形式）
+Set.ruzsa_covering_mul	鲁饶覆盖引理（乘法）
+tendsto_integral_exp_inner_smul_cocompact	黎曼–勒贝格引理（内积形式）
+DirectSum.SetLike.IsHomogeneous	齐次元（直和）
+Ideal.IsHomogeneous	是齐次理想
+MvPolynomial.IsHomogeneous	齐次多项式
+Submodule.IsHomogeneous	是齐次子模
+AlgebraNorm	代数上的范数
+CategoryTheory.AdditiveFunctor	加性函子范畴
+Group.IsPerfect	完满群
+Equiv.Perm.IsSwap	是对换
+CategoryTheory.SymmetricRelation	范畴中的对称关系
+CategoryTheory.ReflexiveRelation	范畴中的自反关系
+RingHom.IsIntegralElem	环同态下的整元
+IsGreatest	集合的最大元
+IsMax	极大元（序）
+CauSeq	柯西序列（绝对值）
+HomotopicalAlgebra.RelativeCellComplex.Cells	相对胞腔复形的胞腔
+MeasureTheory.VectorMeasure.integral	向量测度积分
+CovBy	覆盖关系（序）
+SSet.stdSimplex.face	标准单形的面
+AbsoluteValue	环上的绝对值
+math:decl/Language	形式语言
+math:decl/Action	范畴对象上的幺半群作用
+FirstOrder.Language.Theory.Iff	理论中的语义等价
+AlgebraicGeometry.Surjective	概形的满射态射
+math:decl/Homotopy	链同伦
+math:decl/Partition	格元素的划分
+math:decl/Additive	加法化类型
+math:decl/Localization	幺半群的局部化
+math:decl/abs	绝对值函数
+Real.sin	正弦
+Real.arcsin	反正弦
+Real.sinh	双曲正弦
+Real.arsinh	反双曲正弦
+Real.log	自然对数
+Real.rpow	实数次幂
+RatFunc.eval	有理分式求值
+NormedSpace.exp	赋范代数中的指数
+Matrix.inv	矩阵的逆
+MeasureTheory.ae	几乎处处滤子
+MeasurableSet	可测集
+EuclideanGeometry.Concyclic	共圆
+fderiv	弗雷歇导数
+PMF	概率质量函数
+MonoidHom	幺半群同态
+MeasureTheory.Lp.toTemperedDistributionCLM	Lp 函数作为缓增分布
+fourierBasis	傅里叶基
+IsCompact	紧集
+Computable	可计算函数
+Turing.TM2Computable	图灵机可计算
+Nat.choose	二项式系数
+Finsupp.mapDomain	沿定义域映射
+HahnSeries.orderTop	哈恩级数的阶
+integralClosure	整闭包
+Finset.expect	有限集上的平均值
+NumberField.Units.dirichletUnitTheorem.w₀	单位定理中的选定无穷位
+Nat.unaryCast	一进制转换
+Module.compHom	沿环同态拉回的模结构
+npowRecAuto	递归定义的幂
+CategoryTheory.Limits.Cofan.inj	余扇的包含
+CategoryTheory.Limits.IsInitial.to	从始对象出发的态射
+CategoryTheory.Limits.terminal.from	到选定终对象的态射
+Fin.insertNth	元组插入
+Function.onFun	先映射再作用的函数
+math:decl/Convex	凸集
+TopologicalSpace.Compacts	紧子集类型
+MeasureTheory.MeasuredSets	模零集的可测集空间
+# 2026-12-18 规范化（agent draft, claude-opus-5-5, candidate）：证明路径与高度数星的整句名、星图 ID 消歧、同名目录区分
+math:decl/Polynomial.IsRoot	多项式的根
+math:decl/Filter.atTop	趋于正无穷
+math:decl/Filter.atBot	趋于负无穷
+math:decl/HasDerivAt	在一点的导数
+math:decl/HasFDerivAt	在一点的弗雷歇导数
+math:decl/Function.IsPeriodicPt	周期点
+math:decl/Inner	内积
+math:decl/IsUnit	可逆元
+math:decl/IsMinFilter	沿滤子的极小
+math:decl/Real.instCompleteSpace	ℝ 的完备性
+math:decl/Infinite	无限类型
+math:decl/Subgroup.subgroupOf	子群在子群中的限制
+math:decl/IsSeqCompact	序列紧集
+math:decl/Nat.Prime.sq_add_sq	费马两平方和定理
+math:decl/Polynomial.natDegree	多项式的次数（自然数值）
+math:decl/Nat.card	元素个数（自然数值）
+math:decl/Equiv.Perm	置换群
+math:decl/Polynomial.rootSet	多项式的根集
+# M002，Codex（GPT-6）依固定版源码补明范围。candidate。
+math:decl/Complex.exists_root	非常数复多项式必有根
+math:decl/FirstOrder.Language.Structure.Sigma	一阶结构族的依赖和
+math:decl/CategoryTheory.FinitaryExtensive	有限余积满足范坎彭条件的范畴
+math:decl/CategoryTheory.FinitaryPreExtensive	有限余积满足普遍性的范畴
+math:decl/ProperSpace	真度量空间
+math:decl/HasQuotient	商构造
+math:decl/Int.castRingHom	整数到环的典范同态
+math:decl/InnerProductSpace	内积空间
+math:decl/NormedSpace	赋范向量空间
+math:decl/Associated	相伴元
+math:decl/Commute	元素可交换
+math:decl/List.Vector	定长列表
+math:decl/Rat.instField	有理数域 ℚ
+math:decl/Real.instField	实数域 ℝ
+math:decl/Complex.instField	复数域 ℂ
+math:decl/Int.instCommRing	整数环 ℤ
+math:decl/Int.ModEq	整数同余
+math:decl/Nat.ModEq	自然数同余
+math:decl/ZMod.unitOfCoprime	ℤ/nℤ 的可逆元
+math:decl/Nat.totient	欧拉函数 φ
+math:decl/MeasureTheory.SigmaFinite	σ-有限测度
+math:decl/MulChar	乘法特征标
+math:decl/AddChar	加法特征标
+math:decl/StrictMono	严格单调递增
+math:decl/Function.Embedding	嵌入（单射函数）
+math:decl/IsOpen	开集
+math:decl/IsComplete	完备集
+math:decl/IsMin	极小元
+math:decl/IsLocalMin	局部极小值点
+math:decl/IsSigmaCompact	σ-紧集
+math:decl/IsLindelof	林德勒夫集
+math:decl/IsLocallyClosed	局部闭集
+math:decl/IsGalois	伽罗瓦扩张
+math:decl/IsAbelianGalois	阿贝尔扩张
+math:decl/MulChar.IsQuadratic	二次乘法特征标
+math:decl/Order.IsSuccLimit	后继极限元
+math:decl/Finset.HasAntidiagonal	反对角线结构
+math:decl/Finset.HasMulAntidiagonal	乘法反对角线结构
+math:decl/OrderedSub	有序截断减法
+math:decl/ContinuousNeg	连续取负
+math:decl/ContinuousSub	连续减法
+math:decl/ContinuousInv	连续求逆
+math:decl/MeasurableSub	可测减法
+math:decl/MeasurableNeg	可测取负
+math:decl/MeasurableInv	可测求逆
+math:decl/BoundedSub	有界减法
+math:decl/PredSubOrder	前驱即减一的序
+math:decl/SuccAddOrder	后继即加一的序
+math:decl/BoxIntegral.HasIntegral	盒积分值
+math:decl/BoxIntegral.IntegrationParams.MemBaseSet	积分参数的基集合
+math:decl/MeasureTheory.HasFiniteIntegral	积分有限
+math:decl/MeasureTheory.MemLp	属于 Lᵖ 空间
+math:decl/AddOpposite	加法反类型
+math:decl/MulOpposite	乘法反类型
+math:decl/PreOpposite	反类型的底层结构
+math:decl/Opposite	反范畴
+math:decl/NegPart	负部
+math:decl/PosPart	正部
+math:decl/LinearMap.SeparatingRight	右非退化
+math:decl/LinearMap.SeparatingLeft	左非退化
+math:decl/LinearMap.IsWeak	双线性型诱导的弱拓扑
+math:decl/LinearMap.IsSymmetric	对称算子
+math:decl/Submodule.IsTopCompl	拓扑补子模
+math:decl/Submodule.HasOrthogonalProjection	存在正交投影
+math:decl/UniformFun	一致收敛函数空间
+math:decl/Relator.LiftFun	提升函数关系
+math:decl/Partition.IsRepFun	代表元函数
+math:decl/PartialFun	偏函数范畴
+math:decl/Fin.castPred	Fin 的降位转换
+math:decl/Fin	有限序数类型
+math:decl/IsMulApplyEqComp	乘法作用与复合相容
+math:decl/MeasurableEq	对角线可测
+math:decl/RingHomInvPair	互逆环同态对
+math:decl/RingHomSurjective	满环同态
+math:decl/RingHomIsometric	等距环同态
+math:decl/OrderInfSet	部分下确界运算
+math:decl/SupClosed	对上确界封闭
+math:decl/WellQuasiOrderedLE	≤ 良拟序
+math:decl/WellQuasiOrdered	良拟序
+math:decl/HImp	海廷蕴含
+math:decl/HNot	海廷否定
+math:decl/OrderEmbedding	序嵌入
+math:decl/OrderHom	保序映射
+math:decl/OrderRingHom	保序环同态
+math:decl/Subgroup.FiniteIndex	有限指数子群
+math:decl/TopologicalSpace.PositiveCompacts	内部非空的紧集
+math:decl/NoMinOrder	无极小元的序
+math:decl/NoBotOrder	无最小元的序
+math:decl/NoTopOrder	无最大元的序
+math:decl/NoMaxOrder	无极大元的序
+math:decl/LocallyFiniteOrderTop	上方局部有限序
+math:decl/LocallyFiniteOrderBot	下方局部有限序
+math:decl/TopHom	保最大元映射
+math:decl/BotHom	保最小元映射
+math:decl/UniqueAdd	和的唯一表示
+math:decl/UniqueMul	积的唯一表示
+math:decl/HasUniqueDiv	唯一可除性
+math:decl/IsTopologicalAddTorsor	拓扑加法旋子
+math:decl/IsTopologicalTorsor	拓扑旋子
+math:decl/Module.IsTorsionFree	无挠模
+math:decl/IsAddTorsionFree	加法无挠
+math:decl/IsMulTorsionFree	乘法无挠
+math:decl/IsTorsion	挠群
+math:decl/IsAddTorsion	加法挠群
+math:decl/IsMulTorsion	乘法挠群
+math:decl/MeasurableSpace.DynkinSystem	λ-系（Dynkin 系）
+math:decl/OrzechProperty	奥热赫性质
+math:decl/MeasureTheory.Measure.OuterRegular	外正则测度
+math:decl/MeasureTheory.Measure.IsOpenPosMeasure	开集正测度
+math:decl/MeasureTheory.AnalyticSet	解析集
+math:decl/MeasureTheory.MeasurePreserving	保测映射
+math:decl/MeasureTheory.QuasiMeasurePreserving	拟保测映射
+math:decl/MeasureTheory.ComplexMeasure	复测度
+math:decl/NumberField.IsTotallyComplex	全复数域
+math:decl/TrivialStar	平凡对合
+math:decl/InvolutiveStar	对合运算
+math:decl/StarMul	乘法对合
+math:decl/StarAddMonoid	带对合的加法幺半群
+math:decl/ContinuousStar	连续对合
+math:decl/IsUniformInducing	一致诱导映射
+math:decl/IsDenseInducing	稠密诱导映射
+math:decl/IsLeftRegular	左正则元
+math:decl/IsRightRegular	右正则元
+math:decl/IsAddLeftRegular	加法左正则元
+math:decl/IsAddRightRegular	加法右正则元
+math:decl/SeparatingDual	可分离点的对偶空间
+math:decl/OreLocalization.OreSet	奥尔集
+math:decl/Convexity.IsStarConvexSet	星凸集
+math:decl/SimpleGraph.edgeSet	边集
+math:decl/Module.Basis.equivFun	坐标同构 V ≅ Kⁿ
+math:decl/Orientation	实向量空间的定向
+math:decl/ContDiff	Cⁿ 函数（n 阶连续可微）
+math:decl/MeasureTheory.Lp	Lᵖ 空间
+math:decl/MeasureTheory.Lp.simpleFunc	Lᵖ 中的简单函数
+math:decl/MeasureTheory.eLpNorm	扩展 Lᵖ 范数
+math:decl/lp.instInnerProductSpace	ℓ² 内积空间
+math:decl/MeasureTheory.L2.innerProductSpace	L² 内积空间
+math:decl/lp.completeSpace	ℓ² 的完备性
+math:decl/MeasureTheory.Lp.instCompleteSpace	L² 的完备性
+math:decl/PiLp.normedSpace	ℝⁿ 与 ℂⁿ 上的 p-范数
+math:decl/Polynomial.cyclotomic	分圆多项式
+math:decl/Polynomial.normalizedGcdMonoid	多项式环的最大公因式结构
+math:decl/Polynomial.instEuclideanDomain	域上多项式环是欧几里得整环
+math:decl/Int.euclideanDomain	ℤ 是欧几里得整环
+math:decl/MeasureTheory.Lp.fourierTransformₗᵢ	L²(ℝᵈ) 上的傅里叶变换
+math:decl/SchwartzMap.fourierTransformCLM	施瓦茨空间上的傅里叶变换
+math:decl/SchwartzMap.convolution	施瓦茨函数的卷积
+math:decl/MeasureTheory.Lp.toTemperedDistributionCLM	Lᵖ 函数作为缓增分布
+math:decl/TemperedDistribution.smulLeftCLM	乘以缓增光滑函数
+math:decl/Real.summable_one_div_nat_rpow	p 级数收敛（p > 1）
+math:decl/hensels_lemma	亨泽尔引理（p 进整数）
+math:decl/MvPolynomial.uniqueFactorizationMonoid	多元多项式环的唯一分解性
+math:decl/PadicInt	p 进整数
+math:decl/Padic	p 进数
+math:decl/AddSubgroup.dense_or_isCyclic	ℝ 的加法子群（稠密或循环）
+math:decl/setOfPred_isPreconnected_eq_of_ordered	ℝ 的连通子集
+math:decl/Convexity.StdSimplex	标准单形
+math:decl/CategoryTheory.KleisliCat	Kleisli 范畴（Cat 中的对象）
+math:decl/CategoryTheory.MonoidalCategory.InducedLawfulDayConvolutionMonoidalCategoryStructCore	诱导的 Day 卷积幺半结构
+math:decl/HeytAlg	海廷代数范畴
+math:decl/Locale	位格（locale）
+math:decl/Locale.PT	位格的点
+math:decl/ModularForm.IsCuspForm	尖形式
+math:decl/AlgebraicGeometry.IsAffineOpen	仿射开集
+math:decl/AlgebraicGeometry.Scheme.IsQuasiAffine	拟仿射概形
+math:decl/AlgebraicGeometry.IsIntegralHom	整态射
+math:decl/AlgebraicGeometry.IsAffineHom	仿射态射
+math:decl/AlgebraicGeometry.QuasiCompact	拟紧态射
+math:decl/AlgebraicGeometry.UniversallyClosed	泛闭态射
+math:decl/AlgebraicGeometry.UniversallyOpen	泛开态射
+math:decl/AlgebraicGeometry.UniversallyInjective	泛单射态射
+math:decl/AlgebraicGeometry.LocallyQuasiFinite	局部拟有限态射
+math:decl/AlgebraicGeometry.IsLocallyNoetherian	局部诺特概形
+math:decl/AlgebraicGeometry.Scheme.IsJointlySurjectivePreserving	保持联合满射
+math:decl/CategoryTheory.HasInjectiveDimensionLT	单射维数小于 n
+math:decl/CategoryTheory.HasProjectiveDimensionLT	射影维数小于 n
+math:decl/SSet.HasDimensionLT	维数小于 n 的单纯集
+math:decl/HasCardinalLT	基数小于 κ
+math:decl/CochainComplex.IsStrictlyGE	严格集中在 n 次及以上
+math:decl/CochainComplex.IsStrictlyLE	严格集中在 n 次及以下
+math:decl/CategoryTheory.PreGaloisCategory.AutGalois	伽罗瓦对象的自同构群
+math:decl/Ideal.absNorm	理想的绝对范数
+math:decl/CategoryTheory.Functor.mapIso	函子作用于同构
+math:decl/CategoryTheory.Functor.mapCocone	函子作用于余锥
+math:decl/CategoryTheory.Functor.mapTriangle	函子作用于三角形
+math:decl/CategoryTheory.Functor.CommShift	与平移交换的函子
+math:decl/CategoryTheory.Functor.PullbackObjObj	拉回对象（双函子构造）
+math:decl/CategoryTheory.CoverPreserving	保持覆盖
+math:decl/CategoryTheory.CompatiblePreserving	保持相容族
+math:decl/RingHom.LocalizationPreserves	在局部化下保持
+math:decl/ContinuousLinearMap.IsFredholm	弗雷德霍姆算子
+math:decl/ContinuousMap.UniqueHom	连续函数演算的唯一性
+math:decl/CategoryTheory.CommSq	交换方块
+math:decl/CategoryTheory.Limits.HasInitial	存在始对象
+math:decl/HomologicalComplex₂.HasTotal	存在全复形
+math:decl/CategoryTheory.ObjectProperty.HasInducedTStructure	存在诱导 t 结构
+math:decl/Submonoid.IsMulPointed	尖的子幺半群
+math:decl/PointedCone.DualFG	有限生成对偶锥
+math:decl/Pell.IsFundamental	佩尔方程的基本解
+math:decl/Valuation.IsRankOneDiscrete	秩一离散赋值
+math:decl/CoxeterSystem.IsRightDescent	右下降元
+math:decl/CoxeterSystem.IsLeftDescent	左下降元
+math:decl/CategoryTheory.SmallObject.FunctorObjIndex	小对象论证的指标集
+math:decl/ONote.FundamentalSequenceProp	基本序列性质
+math:decl/RootPairing.RootPositiveForm	根正双线性型
+math:decl/IsOpenUnits	单位群为开集
+math:decl/WeakSpace	弱拓扑空间
+math:decl/Besicovitch.BallPackage	贝西科维奇球族
+math:decl/CategoryTheory.EnrichedNatTrans	充实自然变换
+math:decl/ModN	模 n 商群
+math:decl/OnePoint	单点紧化
+math:decl/MemHolder	赫尔德连续
+math:decl/IsSimpleOrder	单序（恰有两个元素）
+math:decl/AbstractCompletion	抽象完备化
+math:decl/StrictMonoOn	集合上严格单调递增
+math:decl/OrderClosedTopology	序闭拓扑
+math:decl/IsCHSHTuple	CHSH 元组
+math:dir/Algebra/Group/Pointwise/Set	集合的逐点运算
+math:dir/Order/Interval/Set	区间
+math:dir/Order/Interval	区间与区间运算
+math:dir/Topology/Sets	拓扑中的集合族
+math:dir/Algebra/Category/Ring	环范畴
+math:dir/Algebra/Order/Ring	有序环
+math:dir/Analysis/Normed/Ring	赋范环
+math:dir/Algebra/Category	代数结构的范畴
+math:dir/CategoryTheory/Category	范畴基础
+math:dir/Order/Category	序结构的范畴
+math:dir/Topology/Category	拓扑空间的范畴
+math:dir/Algebra/Order/Module	有序模
+math:dir/Analysis/Normed/Module	赋范模
+math:dir/Topology/Algebra/Module	拓扑模
+math:dir/Algebra/Group/Pointwise/Finset	有限集的逐点运算
+math:dir/Order/Interval/Finset	有限区间
+math:dir/Analysis/Normed/Field	赋范域
+math:dir/CategoryTheory/Bicategory/Functor	双范畴间的函子
+math:dir/Data/Fin	有限序数类型
+math:dir/FieldTheory/Finite	有限域
+math:dir/Algebra/Algebra	结合代数
+math:dir/Geometry/Manifold/Algebra	流形上的代数结构
+math:dir/Topology/Algebra	拓扑代数
+math:dir/Analysis/Normed/Group	赋范群
+math:dir/MeasureTheory/Group	群上的测度
+math:dir/Topology/Algebra/Group	拓扑群
+math:dir/CategoryTheory/Bicategory/NaturalTransformation	双范畴的自然变换
+math:dir/RingTheory/Polynomial	多项式环论
+math:dir/LinearAlgebra/Matrix	矩阵与线性代数
+math:dir/CategoryTheory/Bicategory/Adjunction	双范畴中的伴随
+math:dir/RingTheory/MvPolynomial	多元多项式环论
+math:dir/Algebra/Algebra/Spectrum	代数元素的谱
+math:dir/RingTheory/Spectrum	环的谱
+math:dir/RingTheory/Spectrum/Prime	素谱
+math:dir/Combinatorics/SimpleGraph/Connectivity	图的连通性
+math:dir/Topology/Connected	拓扑连通性
+math:dir/Algebra/Category/ModuleCat/Sheaf	模层
+math:dir/Algebra/Group/Action	群作用基础
+math:dir/CategoryTheory/Action	范畴中的群作用
+math:dir/CategoryTheory/Monoidal/Action	幺半范畴的作用
+math:dir/Algebra/Group/Hom	群同态
+math:dir/Algebra/Order/Hom	有序代数同态
+math:dir/Order/Hom	序同态
+math:dir/Algebra/Module/Presentation	模的表现
+math:dir/RingTheory/Extension/Presentation	代数的表现
+math:dir/Algebra/Order	有序代数结构
+math:dir/Topology/Order	序拓扑
+math:dir/AlgebraicGeometry/Cover	概形的覆盖
+math:dir/MeasureTheory/Covering	覆盖定理（测度论）
+math:dir/AlgebraicGeometry/Sites	概形上的景
+math:dir/Analysis/Convex	凸分析
+math:dir/Geometry/Convex	凸几何
+math:dir/CategoryTheory/Limits/Preserves/Shapes	保持特殊形状的极限
+math:dir/CategoryTheory/Limits/Shapes	特殊形状的极限
+math:dir/CategoryTheory/Localization	范畴的局部化
+math:dir/RingTheory/Localization	环的局部化
+math:dir/Data/PFunctor/Multivariate	多元多项式函子
+math:dir/Data/QPF/Multivariate	多元商多项式函子
+math:dir/Geometry/Manifold/VectorBundle	光滑向量丛
+math:dir/Topology/VectorBundle	拓扑向量丛
+math:dir/MeasureTheory/Function	可测函数
+math:dir/Algebra/Homology/Embedding	复形形状的嵌入
+math:dir/CategoryTheory/Galois	伽罗瓦范畴
+math:dir/Analysis/Calculus/FDeriv	弗雷歇导数
+math:dir/Analysis/Calculus/LocalExtr	局部极值
+math:dir/NumberTheory/FLT	费马大定理（特殊指数）
+math:dir/Analysis/Real	实分析
+math:decl/CategoryTheory.Mon	幺半群对象范畴
+math:decl/CategoryTheory.Grp	群对象范畴
+math:decl/CategoryTheory.AddGrp	加法群对象范畴
+math:decl/CategoryTheory.AddMon	加法幺半群对象范畴
+math:decl/CategoryTheory.CommGrp	交换群对象范畴
+math:decl/CategoryTheory.CommMon	交换幺半群对象范畴
+math:decl/AlgebraicGeometry.Scheme.affineOpens	仿射开集全体
+math:decl/CategoryTheory.FreeMonoidalCategory.HomEquiv	自由幺半范畴的态射关系
+math:decl/CategoryTheory.Limits.CategoricalPullback.CatCommSqOver	余跨上的范畴交换方块
+math:decl/SSet.stdSimplex	标准单纯集 Δ[n]
+math:decl/Invertible	可逆（指定逆元）
+math:decl/TopologicalSpace.Opens	开集格
+math:decl/Polynomial.roots	多项式的根重集
+math:decl/NormalizedGCDMonoid	正规化最大公因子幺半群
+math:decl/StrongNormalizedGCDMonoid	强正规化最大公因子幺半群
+math:decl/CategoryTheory.IsCommMonObj	幺半群对象的交换性
+math:decl/CategoryTheory.GrothendieckTopology.Cover.Arrow	覆盖中的箭头
+math:decl/AlgebraicGeometry.IsNoetherian	诺特概形
+math:decl/CategoryTheory.HasInjectiveDimensionLE	单射维数不超过 n
+math:decl/CategoryTheory.HasProjectiveDimensionLE	射影维数不超过 n
+math:decl/CategoryTheory.Limits.HasTerminal	存在终对象
+math:decl/CategoryTheory.OverPresheafAux.OverArrows	切片预层的箭头
+math:decl/ContinuousMapZero	保零连续映射
+math:decl/Graph.IsSpanningSubgraph	生成子图（一般图）
+math:decl/IsConnected	连通集
+math:decl/LowerSet	下集
+math:decl/UpperSet	上集
+math:decl/RingHom.PropertyIsLocal	局部性质（环同态）
+math:decl/Topology.IsLower	下拓扑
+math:decl/Topology.IsUpper	上拓扑
+math:decl/Matrix.IsAdjMatrix	邻接矩阵性质
+## words
+Is
+Add	加法
+Has	具有
+Class	类
+Comm	交换
+Mul	乘法
+Space	空间
+Finite	有限
+Continuous	连续
+Map	映射
+Zero	零
+Equiv	同构
+Cat	范畴
+Non	非
+Left	左
+Unital	含幺
+Cancel	消去
+Right	右
+One	一
+Linear	线性
+Closed	闭
+Locally	局部
+Shape	形状
+Obj	对象
+Complete	完备
+Ordered	有序
+Regular	正则
+Mono	单态射
+Set	集合
+Struct	结构
+Strict	严格
+Alg	代数
+Pos	正
+Basis	基
+Semiring	半环
+Measurable	可测
+Presentation	表现
+Core	核心
+Cont	连续
+Invariant	不变
+Partial	偏
+Colimits	余极限
+Stable	稳定
+Top	最大元
+Distrib	分配
+VAdd	加法作用
+LE	小于等于
+Iso	同构
+Lattice	格
+Epi	满态射
+Sup	上确界
+Free	自由
+Mon	幺半群对象
+Pair	对
+Apply	作用
+Semigroup	半群
+Norm	范数
+Reflect	反映
+Rel	关系
+Quasi	拟
+Open	开
+Object	对象
+Inf	下确界
+Inv	逆
+Mem	属于
+Affine	仿射
+Pre	预
+Bot	最小元
+Bounded	有界
+Countable	可数
+Limit	极限
+Discrete	离散
+Property	性质
+Compact	紧
+Small	小
+Size	大小
+Strong	强
+Generated	生成
+Neg	取负
+Sub	子
+Assoc	结合
+Rank	秩
+Const	常值
+Index	指数
+Isometry	等距
+Comp	复合
+Trans	传递
+Morphism	态射
+Colimit	余极限
+Lax	松弛
+Two	二
+Semi	半
+Form	型
+Seminorm	半范数
+Subalgebra	子代数
+Smooth	光滑
+Equivalence	等价
+Creates	创造
+Fin	有限
+Reflects	反映
+Projective	射影
+Weak	弱
+Like	类
+Uniform	一致
+Series	级数
+Seminormed	半赋范
+Etale	平展
+Ord	序
+Spectral	谱
+Triple	三元组
+Pullbacks	拉回
+Exact	正合
+Filtered	滤
+Local	局部
+LT	小于
+Diagram	图表
+Unique	唯一
+Split	分裂
+Change	变换
+Quotient	商
+Simple	单
+Path	道路
+Div	除法
+Subsemiring	子半环
+Topological	拓扑
+Type	类型
+Standard	标准
+Proper	真
+Lat	格范畴
+Boolean	布尔
+Base	基
+Mod	模
+Lift	提升
+Effective	有效
+Relation	关系
+Groupoid	广群
+Injective	单射
+Day	Day
+Lawful	合规
+Composition	复合
+Nonempty	非空
+Pseudofunctor	伪函子
+Diff	可微
+MDiff	流形可微
+Decomposition	分解
+Division	除法
+Graded	分次
+Partition	划分
+Root	根
+Char	特征
+Con	同余
+Irreducible	不可约
+Flat	平坦
+Separated	分离
+Surjective	满射
+Archimedean	阿基米德
+Dist	距离
+Bialg	双代数
+Bump	鼓包
+Bundle	丛
+Resolution	分解
+Sequence	序列
+Chosen	选定
+Comon	余幺半群
+Adjoint	伴随
+Family	族
+Cocone	余锥
+Faithful	忠实
+Well	良
+Hopf	霍普夫
+Binary	二元
+Image	像
+Structure	结构
+Convolution	卷积
+Compatible	相容
+System	系统
+Succ	后继
+Strictly	严格
+Upper	上
+Functional	泛函
+Completely	完全
+Conditionally	条件
+Holder	赫尔德
+Isometric	等距
+Subring	子环
+No	无
+NF	范式
+Simplicial	单纯
+Magma	原群
+Simplex	单形
+Central	中心
+Quadratic	二次
+Reduced	约化
+Cover	覆盖
+Preserving	保持
+Weakly	弱
+Bdd	有界
+Ball	球
+Total	全
+Kan	Kan
+Braided	辫
+Cartesian	笛卡尔
+Sq	方块
+Enough	足够
+Pairing	配对
+Factorisation	分解
+Filtration	滤过
+Initial	初始
+Accessible	可达
+Dense	稠密
+Oplax	反松弛
+Grothendieck	格罗滕迪克
+Closure	闭包
+Transform	变换
+Biproduct	双积
+Unitary	酉
+Coalg	余代数
+Line	线
+Compactly	紧
+Semilattice	半格
+Convex	凸
+Derivation	导子
+EMetric	扩展度量
+Countably	可数
+Part	部分
+Model	模型
+Fundamental	基本
+Word	词
+Outer	外
+Involutive	对合
+Domain	整环
+Spectrum	谱
+Pred	前驱
+Lower	下
+Compacts	紧集
+Totally	完全
+Positive	正
+Metrizable	可度量化
+Admissible	容许
+Abstract	抽象
+Completion	完备化
+Generators	生成元
+Section	截面
+Formally	形式
+Separable	可分
+Pushout	推出
+Relative	相对
+Exists	存在
+Eq	相等
+Immersion	浸入
+Directed	有向
+Jointly	联合
+Package	包
+Bool	布尔
+Riemannian	黎曼
+Based	基于
+Differential	微分
+Enriched	充实
+Finitary	有限型
+Full	满
+Isomorphisms	同构
+Point	点
+Ind	归纳
+Terminal	终
+Empty	空
+Reflexive	自反
+Bicone	双锥
+Products	积
+Coproducts	余积
+Localized	局部化
+Fiber	纤维
+Pointed	点
+Short	短
+Chain	链
+Prop	命题
+Preorder	预序
+Coheyting	余海廷
+Subspace	子空间
+Supported	支撑
+Compl	补
+Atomic	原子
+Orthogonal	正交
+Sublattice	子格
+Fredholm	弗雷德霍姆
+Dilation	膨胀
+ESeminormed	扩展半赋范
+Tendsto	趋于
+FG	有限生成
+Floor	取整
+Frame	框架
+Generalized	广义
+Subgraph	子图
+Unity	单位
+Lindelof	林德勒夫
+Cell	胞腔
+Inner	内
+Torsion	挠
+Dedekind	戴德金
+Inducing	诱导
+Homeomorph	同胚
+Modular	模
+Torsor	旋子
+Deriv	导数
+Sigma	σ-
+Vector	向量
+Nontrivial	非平凡
+Opens	开集
+Law	律
+Trivial	平凡
+Absolute	绝对
+Value	值
+Preprimitive	预本原
+Pretransitive	预传递
+Nilpotent	幂零
+Ore	奥尔
+Characteristic	特征
+Subsemigroup	子半群
+Units	单位群
+Recurrence	递推
+Ess	本质
+Submersive	淹没
+Noetherian	诺特
+Universally	泛
+Bifunctor	双函子
+Boundaryless	无边
+Sieve	筛
+Box	盒
+Prepartition	预划分
+Trivialization	平凡化
+Canonically	典范
+Singular	奇异
+Adj	伴随
+Retract	收缩核
+Comma	逗号
+Concrete	具体
+Essentially	本质
+Extensive	可延
+Corepresentable	余可表
+Homological	同调
+Derived	导出
+Representable	可表
+Strongly	强
+Sheaf	层
+Square	方块
+Half	半
+Braiding	辫结构
+Resolutions	分解
+Lifting	提升
+Cofiltered	余滤
+Preconnected	预连通
+Rigid	刚性
+Liftable	可提升
+Bilimit	双极限
+Cospan	余跨
+Formal	形式
+Biproducts	双积
+Iteration	迭代
+Objects	对象
+Induced	诱导
+Opposite	反
+Factorization	分解
+Three	三
+Retracts	收缩核
+Fraction	分式
+Transfinite	超限
+Subcategory	子范畴
+Quotients	商
+Arrows	箭头
+Triangle	三角形
+Descent	下降
+Prefunctor	预函子
+Span	跨
+Symmetric	对称
+GE	大于等于
+Charted	带图册
+Circular	圆
+Explicit	显式
+Idempotents	幂等
+Plane	平面
+Intertwining	缠绕
+ENorm	扩展范数
+Covariant	协变
+Coxeter	考克斯特
+Realizer	实现子
+Cusp	尖点
+Densely	稠密
+Diffeomorph	微分同胚
+DPIdeal	除幂理想
+ENormed	扩展赋范
+Disconnected	不连通
+Prebundle	预丛
+Intermediate	中间
+Antidiagonal	反对角
+Step	阶梯
+Fract	小数部分
+Grade	分级
+Min	最小
+Graph	图
+Solvable	可解
+Transversal	横截
+Summable	可和
+Separating	分离
+Roots	根
+Up	上
+Abelian Group	阿贝尔群
+Normal	正规
+Lie Algebra	李代数
+Monoidal	幺半
+Complex	复形
+Additive	加性
+Pseudo	伪
+Topology	拓扑
+Euclidean	欧氏
+Data	数据
+Basic	基本
+Connected	连通
+Integral	整
+Probability	概率
+Geometry	几何
+Calculus	演算
+Fourier	傅里叶
+Triangulated	三角
+Heyting	海廷
+Separation	分离
+Analysis	分析
+Control	控制
+Embedding	嵌入
+Fun	函数
+Strict Mono	严格单调递增
+Nat Trans	自然变换
+Nat Equiv	自然同构
+Fundamental Domain	基本域
+Torsion Free	无挠
+Division Ring	除环
+Division Semiring	除半环
+Grp Cat	群范畴
+Mon Cat	幺半群范畴
+Grp Obj	群对象
+Mon Obj	幺半群对象
+Mon Hom	幺半群对象同态
+Part Ord	偏序集范畴
+Dist Lat	分配格范畴
+Top Cat	拓扑空间范畴
+Top Pair	拓扑空间对
+Top Module Cat	拓扑模范畴
+Top Comm Ring Cat	拓扑交换环范畴
+One Hypercover	1-超覆盖
+Two Square	2-方块
+Cont Diff	Cⁿ
+Cont MDiff	流形 Cⁿ
+Equiv Functor	等价函子
+One One Equiv	一一等价
+hom Equiv	态射集双射
+Hom Equiv	态射集双射
+Partial Equiv	部分双射
+Complex Measure	复测度
+Measure Preserving	保测映射
+Has Integral	可积
+Has Finite Integral	积分有限
+Ordered Sub	有序截断减法
+Over	切片
+Arrow	箭头

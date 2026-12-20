@@ -1,0 +1,815 @@
+{
+  "schema_version": "knowledge-galaxy.proof-route-stars.2",
+  "boundary": "Curated stars for named concepts and results that a proof route names and that no mathlib catalog lists. build-g4 adds each entry to G4 as an ordinary candidate star (origin proof-route-supplement): it enters the Lean anchor graph like any listed anchor, so its depth, radius and direction come only from H, D and R, never from this file. build-proof-route uses an entry directly only when the G4 dataset lists no star for its anchors. Every declaration a proof step names belongs here when no catalog lists it, auxiliary lemmas included, so that no proof star is left outside the map. Names, anchors and reasons are curated assumptions, not independent expert review.",
+  "reviewer": "agent: Claude Opus 5.5 (claude-opus-5-5), 2026-12-18; earlier entries claude-assisted-curation. Codex (GPT-6), 2026-12-18, checked candidate labels against pinned declarations. Codex (gpt-6.3-astra), 2026-12-18, added the exponent-three result only. Claude Opus 5.5 (claude-opus-5-5), 2026-12-18, added the 83 remaining step and conclusion declarations and gave route-specific lemmas names that read on their own",
+  "stars": [
+    {
+      "id": "route:solvable_by_radicals",
+      "name": "Solvability by radicals",
+      "name_zh": "根式可解",
+      "kind": "definition",
+      "anchors": ["solvableByRad"],
+      "reason": "The Abel–Ruffini statement says a root lies outside solvableByRad; G4 lists no star for it."
+    },
+    {
+      "id": "route:symmetric_group_not_solvable",
+      "name": "Symmetric group S_n is not solvable for n ≥ 5",
+      "name_zh": "对称群 Sₙ 在 n ≥ 5 时不可解",
+      "kind": "theorem",
+      "anchors": ["Equiv.Perm.not_isSolvable"],
+      "reason": "The group-theoretic fact the Abel–Ruffini proof finally appeals to; G4 lists no star for it."
+    },
+    {
+      "id": "route:galois_group_prime_degree_symmetric",
+      "name": "An irreducible polynomial over ℚ of prime degree with exactly two non-real roots has full symmetric Galois group",
+      "name_zh": "恰有两个非实根的素数次有理系数不可约多项式的伽罗瓦群是全对称群",
+      "kind": "theorem",
+      "anchors": ["Polynomial.Gal.galActionHom_bijective_of_prime_degree", "Polynomial.Gal.galActionHom_bijective_of_prime_degree'"],
+      "reason": "The Abel–Ruffini example uses this criterion over ℚ. One declaration counts exactly two non-real roots. The other bounds their number between one and three and uses conjugate pairs to get two."
+    },
+    {
+      "id": "route:sqrt_two_irrational",
+      "name": "Irrationality of √2",
+      "name_zh": "根号 2 是无理数",
+      "kind": "theorem",
+      "anchors": ["irrational_sqrt_two"],
+      "reason": "Item 1 of mathlib docs/100.yaml; G4 reads 1000.yaml, which names no declaration for it."
+    },
+    {
+      "id": "route:pi_irrational",
+      "name": "Irrationality of π",
+      "name_zh": "π 是无理数",
+      "kind": "theorem",
+      "anchors": ["irrational_pi"],
+      "reason": "Lambert's theorem, a classic result proved in mathlib; no catalog names the declaration."
+    },
+    {
+      "id": "route:euler_formula",
+      "name": "Euler's formula",
+      "name_zh": "欧拉公式",
+      "kind": "theorem",
+      "anchors": ["Complex.exp_mul_I"],
+      "reason": "e^{ix} = cos x + i sin x; no catalog names the declaration."
+    },
+    {
+      "id": "route:euler_identity",
+      "name": "Euler's identity",
+      "name_zh": "欧拉恒等式",
+      "kind": "theorem",
+      "anchors": ["Complex.exp_pi_mul_I"],
+      "reason": "e^{iπ} = −1; no catalog names the declaration."
+    },
+    {
+      "id": "route:legendre_symbol",
+      "name": "Legendre symbol",
+      "name_zh": "勒让德符号",
+      "kind": "definition",
+      "anchors": ["legendreSym"],
+      "reason": "The symbol in which quadratic reciprocity is stated; G4 only finds functions with at least 100 type uses."
+    },
+    {
+      "id": "route:quadratic_character",
+      "name": "Quadratic character",
+      "name_zh": "二次特征标",
+      "kind": "definition",
+      "anchors": ["quadraticChar"],
+      "reason": "The Legendre symbol over any finite field, through which mathlib proves quadratic reciprocity; no catalog lists it."
+    },
+    {
+      "id": "route:gauss_sum",
+      "name": "Gauss sum",
+      "name_zh": "高斯和",
+      "kind": "definition",
+      "anchors": ["gaussSum"],
+      "reason": "The classical tool of one proof of quadratic reciprocity; no catalog lists it."
+    },
+    {
+      "id": "route:bernoulli_polynomials",
+      "name": "Bernoulli polynomials",
+      "name_zh": "伯努利多项式",
+      "kind": "definition",
+      "anchors": ["Polynomial.bernoulli"],
+      "reason": "Their Fourier series give ζ(2k); G4 has Bernoulli numbers but not the polynomials."
+    },
+    {
+      "id": "route:zeta_even_integers",
+      "name": "Values of the zeta function at positive even integers",
+      "name_zh": "正偶数处的 ζ 值（欧拉公式）",
+      "kind": "theorem",
+      "anchors": ["hasSum_zeta_nat"],
+      "reason": "Euler's evaluation of ζ(2k) through Bernoulli numbers, of which the Basel problem is the case k = 1; no catalog names the declaration."
+    },
+    {
+      "id": "route:adjugate_matrix",
+      "name": "Adjugate matrix",
+      "name_zh": "伴随矩阵",
+      "kind": "definition",
+      "anchors": ["Matrix.adjugate"],
+      "reason": "A standard linear-algebra concept used by the textbook proof of Cayley–Hamilton; no catalog lists it."
+    },
+    {
+      "id": "route:characteristic_matrix",
+      "name": "Characteristic matrix",
+      "name_zh": "特征矩阵",
+      "kind": "definition",
+      "anchors": ["Matrix.charmatrix"],
+      "reason": "The matrix tI − A whose determinant is the characteristic polynomial; no catalog lists it."
+    },
+    {
+      "id": "route:gcd",
+      "name": "Greatest common divisor",
+      "name_zh": "最大公约数",
+      "kind": "definition",
+      "anchors": ["Nat.gcd"],
+      "reason": "The gcd of natural numbers, defined in the Lean core library; G4 has gcd monoids but no star for the gcd itself."
+    },
+    {
+      "id": "route:arccos",
+      "name": "Arccosine",
+      "name_zh": "反余弦",
+      "kind": "definition",
+      "anchors": ["Real.arccos"],
+      "reason": "Defines the unoriented angle used by the Pythagorean theorem in mathlib; G4 only finds functions with at least 100 type uses."
+    },
+    {
+      "id": "route:least_fixed_point",
+      "name": "Least fixed point",
+      "name_zh": "最小不动点",
+      "kind": "definition",
+      "anchors": ["OrderHom.lfp"],
+      "reason": "The Knaster–Tarski least fixed point, from which mathlib builds the Schröder–Bernstein bijection; no catalog lists it."
+    },
+    {
+      "id": "route:fermat_last_theorem_three",
+      "name": "Fermat's Last Theorem for exponent 3",
+      "name_zh": "费马大定理的三次方情形",
+      "kind": "theorem",
+      "anchors": ["fermatLastTheoremThree"],
+      "reason": "The classical exponent-three case proved by descent in Mathlib.NumberTheory.FLT.Three is the route's conclusion. It is a named result distinct from the general conjecture and has no G4 catalog anchor."
+    },
+    {
+      "id": "route:AbelRuffini.irreducible_Phi",
+      "name": "The quintic Φ is irreducible",
+      "name_zh": "五次多项式 Φ 不可约",
+      "kind": "theorem",
+      "anchors": ["AbelRuffini.irreducible_Phi"],
+      "reason": "Step 3 of the proof route abel-ruffini names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:AbelRuffini.real_roots_Phi_le",
+      "name": "The quintic Φ has at most 3 real roots",
+      "name_zh": "五次多项式 Φ 至多 3 个实根",
+      "kind": "theorem",
+      "anchors": ["AbelRuffini.real_roots_Phi_le"],
+      "reason": "Step 2 of the proof route abel-ruffini names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq",
+      "name": "Residue-class prime series as logarithmic derivatives",
+      "name_zh": "同余类素数级数的对数导数表示",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq"],
+      "reason": "Step 3 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound",
+      "name": "Residue-class prime series: lower bound near 1",
+      "name_zh": "同余类素数级数在 1 附近的下界",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound"],
+      "reason": "Step 6 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux",
+      "name": "Residue-class prime series: continuity after pole subtraction",
+      "name_zh": "同余类素数级数去掉极点后连续",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux"],
+      "reason": "Step 5 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux",
+      "name": "Residue-class prime series: pole decomposition",
+      "name_zh": "同余类素数级数的极点分离",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux"],
+      "reason": "Step 5 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div",
+      "name": "Primes in a residue class: the sum diverges",
+      "name_zh": "同余类中素数项之和发散",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div"],
+      "reason": "Step 8 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.residueClass",
+      "name": "Restricted von Mangoldt function",
+      "name_zh": "限制在同余类上的冯·曼戈尔特函数",
+      "kind": "definition",
+      "anchors": ["ArithmeticFunction.vonMangoldt.residueClass"],
+      "reason": "Step 1 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.residueClass_apply",
+      "name": "Character expansion of the residue-class weight",
+      "name_zh": "同余类权重按特征标展开",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.residueClass_apply"],
+      "reason": "Step 2 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div",
+      "name": "Higher prime powers in a residue class are summable",
+      "name_zh": "同余类中高次素数幂的贡献收敛",
+      "kind": "theorem",
+      "anchors": ["ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div"],
+      "reason": "Step 7 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Bornology.IsBounded.isCompact_closure",
+      "name": "Closure of a bounded set is compact",
+      "name_zh": "有界集的闭包是紧集",
+      "kind": "theorem",
+      "anchors": ["Bornology.IsBounded.isCompact_closure"],
+      "reason": "Step 1 of the proof route bolzano-weierstrass names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Commute.add_pow",
+      "name": "Binomial theorem for commuting elements",
+      "name_zh": "交换元的二项式定理",
+      "kind": "theorem",
+      "anchors": ["Commute.add_pow"],
+      "reason": "Step 3 of the proof route binomial-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Differentiable.apply_eq_of_tendsto_cocompact",
+      "name": "Entire function with a limit at infinity is constant",
+      "name_zh": "在无穷远收敛的整函数为常数",
+      "kind": "theorem",
+      "anchors": ["Differentiable.apply_eq_of_tendsto_cocompact"],
+      "reason": "Step 3 of the proof route fundamental-theorem-of-algebra names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:DirichletCharacter.LFunction_ne_zero_of_one_le_re",
+      "name": "Nonvanishing of L-functions",
+      "name_zh": "非主特征标的 L 函数在 1 处不为零",
+      "kind": "theorem",
+      "anchors": ["DirichletCharacter.LFunction_ne_zero_of_one_le_re"],
+      "reason": "Step 4 of the proof route dirichlet-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:FiniteField.pow_card_sub_one_eq_one",
+      "name": "a^(q−1) = 1 in a finite field",
+      "name_zh": "有限域中 a^(q−1) = 1",
+      "kind": "theorem",
+      "anchors": ["FiniteField.pow_card_sub_one_eq_one"],
+      "reason": "Step 3 of the proof route fermat-little-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:FiniteField.prod_univ_units_id_eq_neg_one",
+      "name": "Product of all units of a finite field is −1",
+      "name_zh": "有限域的单位之积为 −1",
+      "kind": "theorem",
+      "anchors": ["FiniteField.prod_univ_units_id_eq_neg_one"],
+      "reason": "Step 2 of the proof route wilson names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:GaussianInt.prime_iff_mod_four_eq_three_of_nat_prime",
+      "name": "When p stays prime in ℤ[i]",
+      "name_zh": "p 在 ℤ[i] 中为素元的条件",
+      "kind": "theorem",
+      "anchors": ["GaussianInt.prime_iff_mod_four_eq_three_of_nat_prime"],
+      "reason": "Step 3 of the proof route two-squares names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible",
+      "name": "A prime reducible in ℤ[i] is a sum of two squares",
+      "name_zh": "在 ℤ[i] 中可约的素数是两平方和",
+      "kind": "theorem",
+      "anchors": ["GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible"],
+      "reason": "Step 2 of the proof route two-squares names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:HasDerivAt.lhopital_zero_nhdsGT",
+      "name": "L'Hôpital's rule, right neighbourhood",
+      "name_zh": "洛必达法则（右邻域）",
+      "kind": "theorem",
+      "anchors": ["HasDerivAt.lhopital_zero_nhdsGT"],
+      "reason": "Step 4 of the proof route lhopital names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:HasDerivAt.lhopital_zero_right_on_Ioo",
+      "name": "L'Hôpital's rule, right side",
+      "name_zh": "洛必达法则（右侧）",
+      "kind": "theorem",
+      "anchors": ["HasDerivAt.lhopital_zero_right_on_Ioo"],
+      "reason": "Step 3 of the proof route lhopital names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:HasDerivWithinAt.lhopital_zero_nhdsWithin_convex",
+      "name": "L'Hôpital's rule within a convex set",
+      "name_zh": "洛必达法则（凸集内）",
+      "kind": "theorem",
+      "anchors": ["HasDerivWithinAt.lhopital_zero_nhdsWithin_convex"],
+      "reason": "Step 4 of the proof route lhopital names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:InnerProductGeometry.norm_sub_sq_eq_norm_sq_add_norm_sq_iff_angle_eq_pi_div_two",
+      "name": "Pythagorean theorem, vector form",
+      "name_zh": "勾股定理（向量形式）",
+      "kind": "theorem",
+      "anchors": ["InnerProductGeometry.norm_sub_sq_eq_norm_sq_add_norm_sq_iff_angle_eq_pi_div_two"],
+      "reason": "Step 3 of the proof route pythagorean-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:InnerProductSpace.Core.inner_mul_inner_self_le",
+      "name": "Cauchy–Schwarz, inner-product form",
+      "name_zh": "柯西–施瓦茨不等式（内积形式）",
+      "kind": "theorem",
+      "anchors": ["InnerProductSpace.Core.inner_mul_inner_self_le"],
+      "reason": "Step 2 of the proof route cauchy-schwarz names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:InnerProductSpace.Core.norm_inner_le_norm",
+      "name": "Cauchy–Schwarz on the core structure",
+      "name_zh": "柯西–施瓦茨不等式（核心结构）",
+      "kind": "theorem",
+      "anchors": ["InnerProductSpace.Core.norm_inner_le_norm"],
+      "reason": "Step 3 of the proof route cauchy-schwarz names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsCompact.exists_isLeast",
+      "name": "A compact set has a least element",
+      "name_zh": "紧集有最小元",
+      "kind": "theorem",
+      "anchors": ["IsCompact.exists_isLeast"],
+      "reason": "Step 2 of the proof route extreme-value names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsCompact.image_of_continuousOn",
+      "name": "Continuous image of a compact set",
+      "name_zh": "紧集的连续像是紧的",
+      "kind": "theorem",
+      "anchors": ["IsCompact.image_of_continuousOn"],
+      "reason": "Step 1 of the proof route extreme-value names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsCompact.isSeqCompact",
+      "name": "Compact sets are sequentially compact",
+      "name_zh": "紧集序列紧",
+      "kind": "theorem",
+      "anchors": ["IsCompact.isSeqCompact"],
+      "reason": "Step 2 of the proof route bolzano-weierstrass names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsLocalExtr.hasDerivAt_eq_zero",
+      "name": "Fermat's lemma",
+      "name_zh": "费马引理（极值点导数为零）",
+      "kind": "theorem",
+      "anchors": ["IsLocalExtr.hasDerivAt_eq_zero"],
+      "reason": "Step 2 of the proof route mean-value-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsPGroup.card_modEq_card_fixedPoints",
+      "name": "Fixed points of a p-group action, mod p",
+      "name_zh": "p-群作用下的不动点同余",
+      "kind": "theorem",
+      "anchors": ["IsPGroup.card_modEq_card_fixedPoints"],
+      "reason": "Step 2 of the proof route sylow-first names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsPreconnected.intermediate_value",
+      "name": "Intermediate values on a connected set",
+      "name_zh": "连通集上的介值性质",
+      "kind": "theorem",
+      "anchors": ["IsPreconnected.intermediate_value"],
+      "reason": "Step 2 of the proof route intermediate-value names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:IsSeqCompact.subseq_of_frequently_in",
+      "name": "Convergent subsequence in a sequentially compact set",
+      "name_zh": "序列紧集中取收敛子列",
+      "kind": "theorem",
+      "anchors": ["IsSeqCompact.subseq_of_frequently_in"],
+      "reason": "Step 2 of the proof route bolzano-weierstrass names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Matrix.adjugate_mul",
+      "name": "adj(A)·A = det(A)·I",
+      "name_zh": "伴随矩阵乘积公式",
+      "kind": "theorem",
+      "anchors": ["Matrix.adjugate_mul"],
+      "reason": "Step 2 of the proof route cayley-hamilton names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.Prime.irrational_sqrt",
+      "name": "Square root of a prime is irrational",
+      "name_zh": "素数的平方根是无理数",
+      "kind": "theorem",
+      "anchors": ["Nat.Prime.irrational_sqrt"],
+      "reason": "Step 3 of the proof route sqrt-two-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.Prime.not_dvd_one",
+      "name": "A prime does not divide 1",
+      "name_zh": "素数不整除 1",
+      "kind": "theorem",
+      "anchors": ["Nat.Prime.not_dvd_one"],
+      "reason": "Step 3 of the proof route infinitude-of-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.dvd_factorial",
+      "name": "Numbers up to n divide n!",
+      "name_zh": "不超过 n 的正整数整除 n!",
+      "kind": "theorem",
+      "anchors": ["Nat.dvd_factorial"],
+      "reason": "Step 2 of the proof route infinitude-of-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.minFac_prime",
+      "name": "The least factor is prime",
+      "name_zh": "最小因子是素数",
+      "kind": "theorem",
+      "anchors": ["Nat.minFac_prime"],
+      "reason": "Step 1 of the proof route infinitude-of-primes names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.prime_two",
+      "name": "2 is prime",
+      "name_zh": "2 是素数",
+      "kind": "theorem",
+      "anchors": ["Nat.prime_two"],
+      "reason": "Step 2 of the proof route sqrt-two-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.prod_primeFactorsList",
+      "name": "Product of the prime factor list",
+      "name_zh": "素因子列表之积等于 n",
+      "kind": "theorem",
+      "anchors": ["Nat.prod_primeFactorsList"],
+      "reason": "Step 2 of the proof route fundamental-theorem-of-arithmetic names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Nat.xgcdAux_val",
+      "name": "The extended algorithm returns the gcd",
+      "name_zh": "扩展欧几里得算法给出最大公约数",
+      "kind": "theorem",
+      "anchors": ["Nat.xgcdAux_val"],
+      "reason": "Step 3 of the proof route euclid-bezout names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Polynomial.differentiable",
+      "name": "Polynomials are differentiable",
+      "name_zh": "多项式可微",
+      "kind": "theorem",
+      "anchors": ["Polynomial.differentiable"],
+      "reason": "Step 1 of the proof route fundamental-theorem-of-algebra names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Polynomial.tendsto_norm_atTop",
+      "name": "|p(z)| tends to infinity",
+      "name_zh": "多项式的模趋于无穷",
+      "kind": "theorem",
+      "anchors": ["Polynomial.tendsto_norm_atTop"],
+      "reason": "Step 2 of the proof route fundamental-theorem-of-algebra names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Real.cos_pi",
+      "name": "cos π = −1",
+      "name_zh": "cos π = −1",
+      "kind": "theorem",
+      "anchors": ["Real.cos_pi"],
+      "reason": "Step 3 of the proof route euler-identity names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Real.sin_pi",
+      "name": "sin π = 0",
+      "name_zh": "sin π = 0",
+      "kind": "theorem",
+      "anchors": ["Real.sin_pi"],
+      "reason": "Step 3 of the proof route euler-identity names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Subgroup.card_eq_card_quotient_mul_card_subgroup",
+      "name": "Counting cosets",
+      "name_zh": "陪集计数公式",
+      "kind": "theorem",
+      "anchors": ["Subgroup.card_eq_card_quotient_mul_card_subgroup"],
+      "reason": "Step 3 of the proof route lagrange-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Subgroup.groupEquivQuotientProdSubgroup",
+      "name": "G ≃ (G ⧸ H) × H",
+      "name_zh": "群与陪集×子群一一对应",
+      "kind": "definition",
+      "anchors": ["Subgroup.groupEquivQuotientProdSubgroup"],
+      "reason": "Step 2 of the proof route lagrange-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Sylow.exists_subgroup_card_pow_succ",
+      "name": "From order pⁿ to pⁿ⁺¹",
+      "name_zh": "从 pⁿ 阶子群扩大到 pⁿ⁺¹ 阶",
+      "kind": "theorem",
+      "anchors": ["Sylow.exists_subgroup_card_pow_succ"],
+      "reason": "Step 3 of the proof route sylow-first names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ZMod.card",
+      "name": "ZMod n has n elements",
+      "name_zh": "ℤ/nℤ 有 n 个元素",
+      "kind": "theorem",
+      "anchors": ["ZMod.card"],
+      "reason": "Step 4 of the proof route fermat-little-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ZMod.card_units_eq_totient",
+      "name": "ZMod n has φ(n) units",
+      "name_zh": "ℤ/nℤ 的可逆元个数为 φ(n)",
+      "kind": "theorem",
+      "anchors": ["ZMod.card_units_eq_totient"],
+      "reason": "Step 1 of the proof route euler-totient names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ZMod.exists_sq_eq_neg_one_iff",
+      "name": "When −1 is a square mod p",
+      "name_zh": "−1 是模 p 平方数的条件",
+      "kind": "theorem",
+      "anchors": ["ZMod.exists_sq_eq_neg_one_iff"],
+      "reason": "Step 3 of the proof route two-squares names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:ZMod.χ₄",
+      "name": "Character mod 4",
+      "name_zh": "模 4 特征标",
+      "kind": "definition",
+      "anchors": ["ZMod.χ₄"],
+      "reason": "Step 2 of the proof route quadratic-reciprocity names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.Analysis.Real.Pi.Irrational.0.I",
+      "name": "The integral Iₙ(θ) in the irrationality of π",
+      "name_zh": "π 无理性证明中的积分 Iₙ(θ)",
+      "kind": "definition",
+      "anchors": ["_private.Mathlib.Analysis.Real.Pi.Irrational.0.I"],
+      "reason": "Step 2 of the proof route pi-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.Analysis.Real.Pi.Irrational.0.is_integer",
+      "name": "Clearing denominators gives an integer",
+      "name_zh": "有理点处的多项式值乘分母幂是整数",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.Analysis.Real.Pi.Irrational.0.is_integer"],
+      "reason": "Step 3 of the proof route pi-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.Analysis.Real.Pi.Irrational.0.sinPoly_add_cosPoly_eval",
+      "name": "The integral Iₙ(θ) as polynomial values",
+      "name_zh": "积分 Iₙ(θ) 的多项式表示",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.Analysis.Real.Pi.Irrational.0.sinPoly_add_cosPoly_eval"],
+      "reason": "Step 2 of the proof route pi-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.Analysis.Real.Pi.Irrational.0.tendsto_pow_div_factorial_at_top_aux",
+      "name": "a²ⁿ⁺¹/n! tends to 0",
+      "name_zh": "a²ⁿ⁺¹/n! 趋于 0",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.Analysis.Real.Pi.Irrational.0.tendsto_pow_div_factorial_at_top_aux"],
+      "reason": "Step 3 of the proof route pi-irrational names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.Solution'_descent_multiplicity",
+      "name": "Fermat for cubes: decrease by one",
+      "name_zh": "费马三次方 · 重数减一",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.Solution'_descent_multiplicity"],
+      "reason": "Step 9 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_Solution_multiplicity_lt",
+      "name": "Fermat for cubes: strict descent",
+      "name_zh": "费马三次方 · 严格递降",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_Solution_multiplicity_lt"],
+      "reason": "Step 10 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_cube_associated",
+      "name": "Fermat for cubes: cubes up to units",
+      "name_zh": "费马三次方 · 各因子与立方相伴",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_cube_associated"],
+      "reason": "Step 8 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_minimal",
+      "name": "Fermat for cubes: minimal multiplicity",
+      "name_zh": "费马三次方 · 选取最小重数",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.exists_minimal"],
+      "reason": "Step 6 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.formula3",
+      "name": "Fermat for cubes: recombination of cubes",
+      "name_zh": "费马三次方 · 重新组合立方",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.formula3"],
+      "reason": "Step 9 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_x_y",
+      "name": "Fermat for cubes: first pair coprime",
+      "name_zh": "费马三次方 · 第一、二因子互素",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_x_y"],
+      "reason": "Step 7 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_x_z",
+      "name": "Fermat for cubes: second pair coprime",
+      "name_zh": "费马三次方 · 第一、三因子互素",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_x_z"],
+      "reason": "Step 7 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_y_z",
+      "name": "Fermat for cubes: third pair coprime",
+      "name_zh": "费马三次方 · 第二、三因子互素",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.isCoprime_y_z"],
+      "reason": "Step 7 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.x_mul_y_mul_z_eq_u_mul_w_cube",
+      "name": "Fermat for cubes: product is a cube up to a unit",
+      "name_zh": "费马三次方 · 乘积与立方相伴",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.Solution.x_mul_y_mul_z_eq_u_mul_w_cube"],
+      "reason": "Step 7 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.a_cube_add_b_cube_eq_mul",
+      "name": "Fermat for cubes: factorization of a sum of cubes",
+      "name_zh": "费马三次方 · 立方和的三因式分解",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.a_cube_add_b_cube_eq_mul"],
+      "reason": "Step 4 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.exists_Solution_of_Solution'",
+      "name": "Fermat for cubes: normalization preserving multiplicity",
+      "name_zh": "费马三次方 · 保持重数的调整",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThreeGen.exists_Solution_of_Solution'"],
+      "reason": "Step 5 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThree_of_FermatLastTheoremThreeGen",
+      "name": "Fermat for cubes: reduction to Eisenstein integers",
+      "name_zh": "费马三次方 · 转入艾森斯坦整数环",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.FermatLastTheoremForThree_of_FermatLastTheoremThreeGen"],
+      "reason": "Step 3 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.fermatLastTheoremThree_case_1",
+      "name": "Fermat for cubes: exclusion modulo 9",
+      "name_zh": "费马三次方 · 模 9 排除第一种情形",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.fermatLastTheoremThree_case_1"],
+      "reason": "Step 1 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:Mathlib.NumberTheory.FLT.Three.0.fermatLastTheoremThree_of_three_dvd_only_c",
+      "name": "Fermat for cubes: reduction to the divisible right side",
+      "name_zh": "费马三次方 · 化为仅右端底数被 3 整除",
+      "kind": "theorem",
+      "anchors": ["_private.Mathlib.NumberTheory.FLT.Three.0.fermatLastTheoremThree_of_three_dvd_only_c"],
+      "reason": "Step 2 of the proof route fermat-three names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:exists_hasDerivAt_eq_slope",
+      "name": "Mean value theorem, HasDerivAt form",
+      "name_zh": "拉格朗日中值定理（导数形式）",
+      "kind": "theorem",
+      "anchors": ["exists_hasDerivAt_eq_slope"],
+      "reason": "Step 5 of the proof route mean-value-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:exists_hasDerivAt_eq_zero",
+      "name": "Rolle's theorem (HasDerivAt form)",
+      "name_zh": "罗尔定理（导数形式）",
+      "kind": "theorem",
+      "anchors": ["exists_hasDerivAt_eq_zero"],
+      "reason": "Step 3 of the proof route mean-value-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:exists_hasDerivAt_eq_zero'",
+      "name": "Rolle's theorem, limit form",
+      "name_zh": "罗尔定理（极限形式）",
+      "kind": "theorem",
+      "anchors": ["exists_hasDerivAt_eq_zero'"],
+      "reason": "Step 1 of the proof route lhopital names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:exists_ratio_hasDerivAt_eq_ratio_slope",
+      "name": "Cauchy's mean value theorem",
+      "name_zh": "柯西中值定理（指定导数形式）",
+      "kind": "theorem",
+      "anchors": ["exists_ratio_hasDerivAt_eq_ratio_slope"],
+      "reason": "Step 4 of the proof route mean-value-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:exists_ratio_hasDerivAt_eq_ratio_slope'",
+      "name": "Cauchy's mean value theorem, limit form",
+      "name_zh": "柯西中值定理（极限形式）",
+      "kind": "theorem",
+      "anchors": ["exists_ratio_hasDerivAt_eq_ratio_slope'"],
+      "reason": "Step 2 of the proof route lhopital names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:hasSum_one_div_nat_pow_mul_fourier",
+      "name": "Fourier series of Bernoulli polynomials",
+      "name_zh": "伯努利多项式的傅里叶级数",
+      "kind": "theorem",
+      "anchors": ["hasSum_one_div_nat_pow_mul_fourier"],
+      "reason": "Step 2 of the proof route basel-problem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le_real",
+      "name": "FTC, real-valued case",
+      "name_zh": "微积分基本定理（实值情形）",
+      "kind": "theorem",
+      "anchors": ["intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le_real"],
+      "reason": "Step 3 of the proof route fundamental-theorem-of-calculus names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:irreducible_iff_prime",
+      "name": "Irreducible iff prime",
+      "name_zh": "主理想整环中不可约即素",
+      "kind": "theorem",
+      "anchors": ["irreducible_iff_prime"],
+      "reason": "Step 1 of the proof route two-squares names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:isPreconnected_Icc",
+      "name": "Closed intervals are connected",
+      "name_zh": "闭区间连通",
+      "kind": "theorem",
+      "anchors": ["isPreconnected_Icc"],
+      "reason": "Step 1 of the proof route intermediate-value names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:matPolyEquiv",
+      "name": "Matrix polynomial equivalence",
+      "name_zh": "矩阵多项式同构",
+      "kind": "definition",
+      "anchors": ["matPolyEquiv"],
+      "reason": "Step 3 of the proof route cayley-hamilton names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:norm_eq_sqrt_re_inner",
+      "name": "Norm as the square root of the inner product",
+      "name_zh": "范数是内积的平方根",
+      "kind": "theorem",
+      "anchors": ["norm_eq_sqrt_re_inner"],
+      "reason": "Step 1 of the proof route cauchy-schwarz names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:norm_inner_le_norm",
+      "name": "Cauchy–Schwarz inequality",
+      "name_zh": "柯西–施瓦茨不等式（范数形式）",
+      "kind": "theorem",
+      "anchors": ["norm_inner_le_norm"],
+      "reason": "The conclusion of the proof route cauchy-schwarz names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:perm_of_prod_eq_prod",
+      "name": "Prime lists with equal products are permutations",
+      "name_zh": "乘积相同的素元列表互为排列",
+      "kind": "theorem",
+      "anchors": ["perm_of_prod_eq_prod"],
+      "reason": "Step 3 of the proof route fundamental-theorem-of-arithmetic names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:pow_card_eq_one",
+      "name": "g^|G| = 1 in a finite group",
+      "name_zh": "有限群元素的群阶次幂为 1",
+      "kind": "theorem",
+      "anchors": ["pow_card_eq_one"],
+      "reason": "Step 2 of the proof route fermat-little-theorem names it; no mathlib catalog lists it."
+    },
+    {
+      "id": "route:quadraticChar_odd_prime",
+      "name": "Quadratic character at an odd prime",
+      "name_zh": "奇素数处二次特征标的值",
+      "kind": "theorem",
+      "anchors": ["quadraticChar_odd_prime"],
+      "reason": "Step 3 of the proof route quadratic-reciprocity names it; no mathlib catalog lists it."
+    }
+  ]
+}
