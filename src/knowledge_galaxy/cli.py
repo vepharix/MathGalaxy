@@ -33,7 +33,7 @@ from .alignment.catalog_galaxy import anchor_list, archive_modules, build_catalo
 
 DEFAULT_FIELDS = Path("data/fields.json")
 DEFAULT_RELATIONS = Path("data/relations.json")
-DEFAULT_VIEWER_DATA = Path("apps/early/diagnostic/galaxy-data.js")
+DEFAULT_VIEWER_DATA = Path("outputs/fields-galaxy.js")
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -50,9 +50,9 @@ def build_parser() -> argparse.ArgumentParser:
     validate_math.add_argument("--dataset", type=Path, default=Path("data/mathematics"))
     validate_math.add_argument("--source-root", type=Path, help="可选：与固定提交一致的 mathlib 本地源码，用于逐字节核对")
     validate_math.add_argument("--report", type=Path, help="可选：保存 JSON 校验报告")
-    build_math = subparsers.add_parser("build-math", help="把策展数学关系适配至图引擎和诊断页面")
+    build_math = subparsers.add_parser("build-math", help="生成数学切片的布局和诊断数据")
     build_math.add_argument("--dataset", type=Path, default=Path("data/mathematics"))
-    build_math.add_argument("--viewer-data", type=Path, default=DEFAULT_VIEWER_DATA)
+    build_math.add_argument("--viewer-data", type=Path, default=Path("outputs/math-galaxy.js"))
     build_math.add_argument("--snapshot", type=Path, default=Path("outputs/math-galaxy.json"))
     build_math.add_argument("--steps", type=int, default=3500, help="优化步数；小预算只用于诊断")
     build_math.add_argument("--radius-scale", type=float, default=1.0, help="相对于原径向跨度的比例；默认 1，受控对照可用 0.5")
@@ -199,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
             _write_json(args.snapshot, result)
         print(
             f"Knowledge Galaxy 图构建完成：{len(result['nodes'])} 个节点；"
-            f"诊断数据：{args.viewer_data}；请打开 apps/early/diagnostic/index.html"
+            f"诊断数据：{args.viewer_data}"
         )
         return 0
     except (ValueError, OSError, json.JSONDecodeError) as error:

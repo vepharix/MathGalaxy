@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "knowledge-galaxy"
 version = "1.1.0"
-description = "Deterministic knowledge graph engine, mathematical concept alignment and diagnostic viewer"
+description = "Deterministic knowledge graph engine, mathematical concept alignment and 3D star map"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26"]
 

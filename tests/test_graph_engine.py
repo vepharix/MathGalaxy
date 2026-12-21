@@ -43,8 +43,6 @@ from knowledge_galaxy.graph_engine.relatedness import (
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS_PATH = ROOT / "data/fields.json"
 RELATIONS_PATH = ROOT / "data/relations.json"
-VIEWER_INDEX = ROOT / "apps/early/diagnostic/index.html"
-VIEWER_SCRIPT = ROOT / "apps/early/diagnostic/app.js"
 PROVENANCE = "unit-test-assumption"
 
 
@@ -307,25 +305,12 @@ class GraphEngineTests(unittest.TestCase):
         self.assertEqual(undated.coordinates, dated.coordinates)
         self.assertEqual(undated.coordinates, localized.coordinates)
 
-    def test_diagnostic_viewer_uses_output_coordinates_and_connectivity_size(self) -> None:
-        script = VIEWER_SCRIPT.read_text(encoding="utf-8")
-        index = VIEWER_INDEX.read_text(encoding="utf-8")
-        radius_function = script[script.index("function nodeRadius"):script.index("function nodeColor")]
-        self.assertIn("connectivityNormalized", radius_function)
-        self.assertNotIn("scopeNormalized", radius_function)
-        self.assertIn("node.coordinate", script)
-        self.assertIn("camera.distance - rotated.z", script)
-        self.assertIn("camera.pitch + dy", script)
-        self.assertIn('id="show-labels"', index)
-        self.assertIn('id="use-chinese-names"', index)
-        self.assertIn("function displayName", script)
-        self.assertIn("node.nameZh", script)
-        self.assertIn('id="auto-rotate"', index)
+    def test_hierarchy_is_independent_of_visual_settings(self) -> None:
         hierarchy_source = (ROOT / "src/knowledge_galaxy/graph_engine/hierarchy.py").read_text(encoding="utf-8").lower()
         for visual_term in ("palette", "rgb", "hex", "material"):
             self.assertNotIn(visual_term, hierarchy_source)
 
-    def test_end_to_end_data_and_direct_viewer(self) -> None:
+    def test_end_to_end_data_export(self) -> None:
         graph = load_knowledge_graph(FIELDS_PATH, RELATIONS_PATH)
         snapshot = build_graph(
             graph,
@@ -352,11 +337,7 @@ class GraphEngineTests(unittest.TestCase):
             source = data_script.read_text(encoding="utf-8")
             encoded = source.removeprefix("window.KNOWLEDGE_GALAXY_SNAPSHOT = ").removesuffix(";\n")
             loaded = json.loads(encoded)
-            html = VIEWER_INDEX.read_text(encoding="utf-8")
             self.assertEqual(loaded["nodes"][0]["coordinate"], payload["nodes"][0]["coordinate"])
-            self.assertIn("Diagnostic Viewer", html)
-            self.assertIn("galaxy-data.js", html)
-            self.assertIn("app.js", html)
 
     def _graph(
         self,
